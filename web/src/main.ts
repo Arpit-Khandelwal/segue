@@ -17,7 +17,6 @@ const ROUTES = 3;
 /** Example pairs. A third value turns on "Line of descent only" for that example. */
 const EXAMPLES: [string, string, boolean?][] = [
   ["Johann Sebastian Bach", "Daft Punk"],
-  ["Nadia Boulanger", "Björk"],
   ["Wolfgang Amadeus Mozart", "Björk", true],
   ["Robert Johnson", "Radiohead"],
   ["Ravi Shankar", "Nirvana"],
