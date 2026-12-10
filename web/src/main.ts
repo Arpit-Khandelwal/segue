@@ -147,7 +147,7 @@ async function findThread(scroll = true): Promise<void> {
   if (!from || !to) {
     clear(out);
     out.append(h("p", { class: "error" }, "Pick both artists from the suggestions, then find the thread."));
-    track("thread_incomplete", { missing: !from ? "from" : "to", typed: ($(!from ? "#from" : "#to") as HTMLInputElement).value });
+    track("thread_incomplete", { missing: !from ? "from" : "to", typed_length: ($(!from ? "#from" : "#to") as HTMLInputElement).value.trim().length });
     (!from ? fromPicker : toPicker).focus();
     return;
   }
