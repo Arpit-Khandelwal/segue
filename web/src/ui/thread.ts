@@ -1,4 +1,4 @@
-import type { ArtistCard, Hop, Thread } from "../types";
+import type { ArtistCard, GenreEnd, Hop, Thread } from "../types";
 import { h, commonsThumb, lifespan, listenUrl, plainDesc, wikidataUrl } from "./dom";
 
 const PROPERTY: Record<string, string> = {
@@ -44,8 +44,8 @@ export function describeHop(hop: Hop, names: Map<string, string>): string {
 function citation(hop: Hop): HTMLElement {
   if (hop.type === "SAMPLED" && hop.track) {
     const search = `https://www.wikidata.org/w/index.php?search=${encodeURIComponent(hop.track)}`;
-    return h("p", { class: "hop-cite is-uncited" },
-      h("a", { href: search, target: "_blank", rel: "noopener" }, "Wikidata track statement"), " (samples from work, P5707)");
+    return h("p", { class: "hop-cite" },
+      h("a", { href: search, target: "_blank", rel: "noopener" }, "Wikidata track record"), " (samples from work, P5707)");
   }
   const statement = `${wikidataUrl(hop.from)}#${PROPERTY[hop.type] ?? ""}`;
   if (hop.cite) {
@@ -56,11 +56,18 @@ function citation(hop: Hop): HTMLElement {
       h("a", { href: hop.url || statement, target: "_blank", rel: "noopener" }, hop.cite),
     );
   }
+  if (hop.type === "MEMBER_OF") {
+    return h(
+      "p",
+      { class: "hop-cite" },
+      h("a", { href: statement, target: "_blank", rel: "noopener" }, "Wikidata band line-up record"),
+    );
+  }
   return h(
     "p",
     { class: "hop-cite is-uncited" },
     h("a", { href: statement, target: "_blank", rel: "noopener" }, "Wikidata statement"),
-    hop.type === "INFLUENCED_BY" || hop.type === "STUDENT_OF" ? ", no reference given" : "",
+    ", no reference given",
   );
 }
 
@@ -105,6 +112,50 @@ function hopRow(hop: Hop, names: Map<string, string>): HTMLElement {
   );
 }
 
+/** The last link of a thread that ends at a genre: the artist's own genre statement. */
+function genreRows(last: ArtistCard, genre: GenreEnd): HTMLElement[] {
+  const statement = `${wikidataUrl(last.qid)}#P136`;
+  return [
+    h(
+      "li",
+      { class: "hop edge-genre" },
+      h("span", { class: "hop-line", "aria-hidden": "true" }),
+      h(
+        "div",
+        { class: "hop-body" },
+        h("p", { class: "hop-text" }, `${last.name} plays ${genre.name}.`),
+        h(
+          "p",
+          { class: "hop-cite is-uncited" },
+          h("a", { href: statement, target: "_blank", rel: "noopener" }, "Wikidata statement"),
+          " (genre, P136)",
+        ),
+      ),
+    ),
+    h(
+      "li",
+      { class: "stop stop-genre" },
+      h("span", { class: "stop-no", "aria-hidden": "true" }),
+      h("span", { class: "stop-photo", "aria-hidden": "true" }),
+      h(
+        "div",
+        { class: "stop-body" },
+        h("h3", { class: "stop-name" }, genre.name),
+        h(
+          "p",
+          { class: "stop-meta" },
+          `Genre. Wikidata tags ${genre.artists.toLocaleString()} artists in this graph with it.`,
+        ),
+        h(
+          "p",
+          { class: "stop-links" },
+          h("a", { href: wikidataUrl(genre.qid), target: "_blank", rel: "noopener" }, genre.qid),
+        ),
+      ),
+    ),
+  ];
+}
+
 export function renderThread(thread: Thread, onOpen: (qid: string) => void): HTMLElement {
   const names = new Map(thread.nodes.map((n) => [n.qid, n.name]));
   const list = h("ol", { class: "thread", "aria-label": `Thread of ${thread.nodes.length} artists` });
@@ -113,13 +164,33 @@ export function renderThread(thread: Thread, onOpen: (qid: string) => void): HTM
     const hop = thread.rels[i];
     if (hop) list.append(hopRow(hop, names));
   });
+  const last = thread.nodes[thread.nodes.length - 1];
+  if (thread.genre && last) list.append(...genreRows(last, thread.genre));
   return list;
+}
+
+/**
+ * How each step is documented. Only influence and teacher statements can carry a
+ * published reference; a band line-up or a sample is itself a record.
+ */
+export function evidence(thread: Thread): { cited: number; records: number; uncited: number } {
+  const cited = thread.rels.filter((r) => r.cite).length;
+  const records = thread.rels.filter((r) => !r.cite && (r.type === "MEMBER_OF" || r.type === "SAMPLED")).length;
+  return { cited, records, uncited: thread.rels.length - cited - records };
 }
 
 export function threadSummary(thread: Thread): string {
   const hops = thread.rels.length;
-  const cited = thread.rels.filter((r) => r.cite).length;
-  return `${hops} ${hops === 1 ? "step" : "steps"}, ${cited} with a cited source`;
+  const { cited, records, uncited } = evidence(thread);
+  const steps = `${hops} ${hops === 1 ? "step" : "steps"}`;
+  const last = thread.nodes[thread.nodes.length - 1];
+  const to = thread.genre && last ? ` to ${thread.genre.name} by way of ${last.name}` : "";
+  const parts = [
+    cited ? `${cited} with a published source` : "",
+    records ? `${records} from line-up or track records` : "",
+    uncited ? `${uncited} uncited` : "",
+  ].filter(Boolean);
+  return `${steps}${to}: ${parts.join(", ")}`;
 }
 
 /** Plain-text running order for a radio script or DJ notes: one stop per line, each segue with its source. */
@@ -130,7 +201,9 @@ export function setListText(thread: Thread): string {
     const pick = card.work ? ` (play: ${card.work})` : "";
     lines.push(`${i + 1}. ${card.name}${pick}`);
     const hop = thread.rels[i];
-    if (hop) lines.push(`   ${describeHop(hop, names)} [${hop.cite ? `Source: ${hop.cite}` : "Wikidata"}]`);
+    if (hop) lines.push(`   ${describeHop(hop, names)} [${hop.cite ? `Source: ${hop.cite}` : hop.type === "MEMBER_OF" || hop.type === "SAMPLED" ? "Wikidata record" : "Wikidata, no reference given"}]`);
   });
+  const last = thread.nodes[thread.nodes.length - 1];
+  if (thread.genre && last) lines.push(`   ${last.name} plays ${thread.genre.name}. [Wikidata]`);
   return lines.join("\n");
 }

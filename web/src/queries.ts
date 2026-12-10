@@ -25,6 +25,23 @@ const CARD = `n {.qid, .name, .kind, .born, .died, .country, .image, .desc, .wor
 const HOP = `{type: type(r), from: startNode(r).qid, to: endNode(r).qid, cite: r.cite, url: r.url,
          start: r.start, end: r.end, track: r.track, sampledTrack: r.sampledTrack}`;
 
+/** How many of a genre's best-known artists are tried as destinations. */
+export const GENRE_DESTINATIONS = 60;
+
+/** The step pattern and its per-hop rules, shared by both thread queries. */
+function stepPattern(opts: ThreadOptions, exemptTarget: boolean): string {
+  const chosen = opts.lineage ? opts.types.filter((t) => DESCENT.includes(t)) : opts.types;
+  const types = (chosen.length ? chosen : ["INFLUENCED_BY"]).join("|");
+  const step = opts.lineage ? `(x)<-[r:${types}]-(y)` : `(x)-[r:${types}]-(y)`;
+  const exempt = exemptTarget ? " OR y.qid = $to" : "";
+  const rules: string[] = [];
+  if (opts.maxDegree !== null) rules.push(exempt ? `(y.degree <= $maxDegree${exempt})` : "y.degree <= $maxDegree");
+  if (opts.before !== null) rules.push(exempt ? `(y.born < $before${exempt})` : "y.born < $before");
+  if (opts.citedOnly) rules.push("r.sourced = true");
+  const where = rules.length ? ` WHERE ${rules.join(" AND ")}` : "";
+  return `(${step}${where}){1,12}`;
+}
+
 /**
  * The core query: the shortest documented thread(s) between two artists.
  * Relationships are walked in either direction. Every rule sits in the quantified
@@ -32,19 +49,34 @@ const HOP = `{type: type(r), from: startNode(r).qid, to: endNode(r).qid, cite: r
  * SHORTEST k would drop routes after they were chosen and return fewer than k.
  */
 export function threadQuery(opts: ThreadOptions): string {
-  const chosen = opts.lineage ? opts.types.filter((t) => DESCENT.includes(t)) : opts.types;
-  const types = (chosen.length ? chosen : ["INFLUENCED_BY"]).join("|");
-  const step = opts.lineage ? `(x)<-[r:${types}]-(y)` : `(x)-[r:${types}]-(y)`;
-  const rules: string[] = [];
-  if (opts.maxDegree !== null) rules.push("(y.degree <= $maxDegree OR y.qid = $to)");
-  if (opts.before !== null) rules.push("(y.born < $before OR y.qid = $to)");
-  if (opts.citedOnly) rules.push("r.sourced = true");
-  const where = rules.length ? ` WHERE ${rules.join(" AND ")}` : "";
   return `MATCH (a:Artist {qid: $from}), (b:Artist {qid: $to})
 MATCH p = SHORTEST ${opts.routes}
-  (a) (${step}${where}){1,12} (b)
+  (a) ${stepPattern(opts, true)} (b)
 RETURN [n IN nodes(p) | ${CARD}] AS nodes,
        [r IN relationships(p) | ${HOP}] AS rels`;
+}
+
+/**
+ * "Is there a path from Bach to techno?" The destination is a :Genre, so the walk
+ * may end at any artist Wikidata tags with it. The best-known ${GENRE_DESTINATIONS} are tried:
+ * one shortest thread to each, then the shortest few of those, better-documented
+ * threads first among equals. The destination must obey the scenic and era rules
+ * itself, so the pattern needs no exemption.
+ */
+export function genreThreadQuery(opts: ThreadOptions): string {
+  const ends: string[] = ["b <> a"];
+  if (opts.maxDegree !== null) ends.push("b.degree <= $maxDegree");
+  if (opts.before !== null) ends.push("b.born < $before");
+  return `MATCH (a:Artist {qid: $from})
+MATCH (b:Artist)-[:PLAYS]->(g:Genre {qid: $to}) WHERE ${ends.join(" AND ")}
+WITH a, b, g ORDER BY b.sitelinks DESC LIMIT ${GENRE_DESTINATIONS}
+MATCH p = SHORTEST 1
+  (a) ${stepPattern(opts, false)} (b)
+RETURN [n IN nodes(p) | ${CARD}] AS nodes,
+       [r IN relationships(p) | ${HOP}] AS rels,
+       g {.qid, .name, .artists} AS genre
+ORDER BY length(p), size([r IN relationships(p) WHERE r.sourced = true]) DESC, b.sitelinks DESC
+LIMIT ${opts.routes}`;
 }
 
 export const ARTIST_QUERY = `MATCH (n:Artist {qid: $qid})

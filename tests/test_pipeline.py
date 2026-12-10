@@ -35,6 +35,19 @@ def test_cited_maps_source_label_and_url() -> None:
     assert bg.cited(url_only, {})["cite"] == "allmusic.com"
 
 
+def test_a_bare_id_or_wikipedia_is_not_a_source() -> None:
+    unlabelled = {"statedIn": "http://www.wikidata.org/entity/Q1128537"}
+    assert bg.cited(unlabelled, {"Q1128537": "Q1128537"}) == {"cite": "", "url": ""}
+    imported = {"statedIn": "http://www.wikidata.org/entity/Q328"}
+    assert bg.cited(imported, {"Q328": "English Wikipedia"}) == {"cite": "", "url": ""}
+    assert bg.cited({"refUrl": "https://en.wikipedia.org/wiki/Bach"}, {}) == {"cite": "", "url": ""}
+
+
+def test_names_resolve_without_accents_case_or_the() -> None:
+    assert segue.fold("The Beatles") == segue.fold("beatles") == "beatles"
+    assert segue.fold("Beyoncé") == "beyonce"
+
+
 def test_compact_drops_empty_fields() -> None:
     assert bg.compact({"a": 1, "b": "", "c": None, "d": [], "e": 0}) == {"a": 1, "e": 0}
 

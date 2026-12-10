@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import shutil
+import re
 import urllib.parse
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
@@ -117,14 +118,28 @@ def source_labels() -> dict[str, str]:
     return {qid(r["s"]): r.get("sLabel", "") for r in load("sources")}
 
 
+QID_ONLY = re.compile(r"^Q\d+$")
+UNCITED = {"cite": "", "url": ""}
+
+
 def cited(row: dict, labels: dict[str, str]) -> dict:
     """The reference a statement cites: the work it was "stated in", else the
-    site its "reference URL" points at."""
+    site its "reference URL" points at.
+
+    Two kinds of reference do not count as a source. A work with no label comes
+    back from Wikidata as its bare ID ("Q1128537"), which tells a reader nothing.
+    And Wikipedia citing itself ("imported from English Wikipedia", or a
+    wikipedia.org URL) is not a published source for the claim.
+    """
     stated = qid(row["statedIn"]) if row.get("statedIn") else ""
     url = row.get("refUrl", "")
     label = labels.get(stated, "")
+    if QID_ONLY.match(label):
+        label = ""
     if not label and url:
         label = urllib.parse.urlparse(url).netloc.removeprefix("www.")
+    if "wikipedia" in label.lower():
+        return dict(UNCITED)
     return {"cite": label, "url": url}
 
 
@@ -134,7 +149,7 @@ LIST_OF_STUDENTS = "list of students of "
 def wrong_list(cite: str, teacher: str) -> bool:
     """True when a teacher statement cites a list of some *other* teacher's students.
 
-    Wikidata has 101 "student of Nadia Boulanger" statements whose reference is
+    Wikidata has 175 "student of Nadia Boulanger" statements whose reference is
     "list of students of Frédéric Chopin" (Q723387). Shown as a source, that would
     be a receipt that contradicts the step, so the step counts as uncited instead.
     """
@@ -168,12 +183,25 @@ def build_rels(artists: dict[str, dict]) -> list[dict]:
             ref = {"cite": "", "url": ""}
         add("STUDENT_OF", qid(row["a"]), qid(row["b"]), {"pid": "P1066", **ref})
     print(f"dropped {mismatched} teacher references that cite another teacher's list of students")
+    # A musician who left and rejoined has one statement per stint. One edge per pair
+    # keeps the whole span: earliest start, latest end, and no end if a stint is open.
+    spans: dict[tuple[str, str], dict] = {}
     for name, pid in (("edges_member", "P463"), ("edges_haspart", "P527")):
         for row in load(name):
-            add("MEMBER_OF", qid(row["a"]), qid(row["b"]), {
-                "pid": pid, "cite": "", "url": "",
-                "start": year(row.get("start")), "end": year(row.get("end")),
-            })
+            a, b = qid(row["a"]), qid(row["b"])
+            start, end = year(row.get("start")), year(row.get("end"))
+            span = spans.setdefault((a, b), {"pid": pid, "starts": [], "ends": [], "open": False})
+            if start is not None:
+                span["starts"].append(start)
+                span["open"] = span["open"] or end is None
+            if end is not None:
+                span["ends"].append(end)
+    for (a, b), span in spans.items():
+        start = min(span["starts"], default=None)
+        end = None if span["open"] else max(span["ends"], default=None)
+        if start is not None and end is not None and end < start:
+            start = end = None  # contradictory years are worse than none
+        add("MEMBER_OF", a, b, {"pid": span["pid"], "cite": "", "url": "", "start": start, "end": end})
     for row in load("edges_sample"):
         add("SAMPLED", qid(row["a"]), qid(row["b"]), {
             "pid": "P5707", "cite": "", "url": "",
@@ -277,7 +305,7 @@ VECTOR_INDEX = (
     % EMBED_DIM
 )
 
-# `sourced` marks a step that passes "Cited sources only": an influence or teacher
+# `sourced` marks a step that passes "No uncited claims": an influence or teacher
 # statement with a reference, or a band membership or sample (a record in itself).
 # It is precomputed so the rule is an equality, `r.sourced = true`, which Relate
 # applies while it searches for shortest paths. The same rule written as

@@ -11,6 +11,8 @@ import type { WorkerRequest, WorkerResponse, GraphBundle } from "./types";
 const ctx = self as unknown as DedicatedWorkerGlobalScope;
 const BATCH = 1000;
 const STATEMENT_TIMEOUT_MS = 8000;
+/** A genre is offered as a destination once this many artists carry it. */
+const MIN_GENRE_ARTISTS = 5;
 
 let db: RelateDb | null = null;
 
@@ -122,9 +124,13 @@ async function load(url: string): Promise<void> {
     kind: a.k,
     sitelinks: a.s ?? 0,
   }));
-  post({ kind: "ready", names, artists: bundle.artists.length, rels: bundle.rels.length });
+  const genres = bundle.genres
+    .filter((g) => g.a >= MIN_GENRE_ARTISTS)
+    .map((g) => ({ qid: g.q, name: g.n, born: null, kind: "genre", sitelinks: g.a, artists: g.a }));
+  post({ kind: "ready", names, genres, artists: bundle.artists.length, rels: bundle.rels.length });
 
-  // Phase 2: genres, used by artist pages and "sounds like".
+  // Phase 2: genres, used by genre destinations, artist pages and "sounds like".
+  // No await from here on, so a query sent meanwhile waits until the genres are in.
   mustRun("UNWIND $rows AS r CREATE (:Genre {qid: r.q, name: r.n, artists: r.a})", { rows: bundle.genres });
   loadRels(["PLAYS", "SUBGENRE_OF"], "Adding genres");
 }

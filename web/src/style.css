@@ -379,6 +379,24 @@ main {
   --edge: var(--green);
 }
 
+.edge-genre {
+  --edge: var(--ink);
+}
+
+.edge-genre .hop-line {
+  background: repeating-linear-gradient(to bottom, var(--edge) 0 6px, transparent 6px 12px);
+}
+
+.stop-genre .stop-photo {
+  display: block;
+  background: repeating-linear-gradient(135deg, var(--ink) 0 6px, var(--pink) 6px 12px);
+}
+
+.stop-genre .stop-name {
+  color: var(--pink);
+  mix-blend-mode: multiply;
+}
+
 .edge-sample {
   --edge: var(--violet);
 }

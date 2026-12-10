@@ -1,4 +1,4 @@
-name: Deploy the browser app to GitHub Pages
+name: Test the store, then deploy the browser app
 
 on:
   push:
@@ -33,7 +33,7 @@ jobs:
           path: web/dist
 
   deploy:
-    needs: build
+    needs: [build, test]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -50,4 +50,4 @@ jobs:
       - run: uv sync
       - run: uv run pytest -q
       - name: The committed store answers the headline question
-        run: uv run python pipeline/segue.py thread "Johann Sebastian Bach" "Daft Punk"
+        run: uv run python pipeline/segue.py thread "Bach" techno

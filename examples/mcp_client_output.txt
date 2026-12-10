@@ -1,13 +1,21 @@
 tools: find_artist, thread, roots, sounds_like, cypher
 
+>>> thread({"source": "Bach", "target": "techno"})
+3 steps: Johann Sebastian Bach > The Beatles > Paul McCartney > The Fireman  {'cited': 1, 'record': 2, 'uncited': 0}
+  - Johann Sebastian Bach influenced The Beatles  [Paul McCartney: Many Years from Now]  (Q1299)-[:INFLUENCED_BY]->(Q1339)
+  - Paul McCartney played in The Beatles (1960-1970)  [Wikidata band line-up record]  (Q2599)-[:MEMBER_OF]->(Q1299)
+  - Paul McCartney played in The Fireman  [Wikidata band line-up record]  (Q2599)-[:MEMBER_OF]->(Q1629902)
+  - The Fireman plays techno  [Wikidata genre statement (P136)]
+{"found": true}
+
 >>> thread({"source": "Johann Sebastian Bach", "target": "Daft Punk", "cited_only": true})
-6 steps: Johann Sebastian Bach > The Beatles > George Harrison > Traveling Wilburys > Jeff Lynne > Electric Light Orchestra > Daft Punk
-  - Johann Sebastian Bach influenced The Beatles  [Paul McCartney: Many Years from Now]  (Q1299 -> Q1339)
-  - George Harrison played in The Beatles (1958-1970)  [Wikidata statement, no reference given]  (Q2643 -> Q1299)
-  - George Harrison played in Traveling Wilburys  [Wikidata statement, no reference given]  (Q2643 -> Q332399)
-  - Jeff Lynne played in Traveling Wilburys (1988-1991)  [Wikidata statement, no reference given]  (Q314358 -> Q332399)
-  - Jeff Lynne played in Electric Light Orchestra  [Wikidata statement, no reference given]  (Q314358 -> Q218255)
-  - Daft Punk sampled Electric Light Orchestra: 'Face to Face' uses 'Evil Woman'  [Wikidata statement, no reference given]  (Q185828 -> Q218255)
+6 steps: Johann Sebastian Bach > The Beatles > George Harrison > Traveling Wilburys > Jeff Lynne > Electric Light Orchestra > Daft Punk  {'cited': 1, 'record': 5, 'uncited': 0}
+  - Johann Sebastian Bach influenced The Beatles  [Paul McCartney: Many Years from Now]  (Q1299)-[:INFLUENCED_BY]->(Q1339)
+  - George Harrison played in The Beatles (1958-1970)  [Wikidata band line-up record]  (Q2643)-[:MEMBER_OF]->(Q1299)
+  - George Harrison played in Traveling Wilburys  [Wikidata band line-up record]  (Q2643)-[:MEMBER_OF]->(Q332399)
+  - Jeff Lynne played in Traveling Wilburys (1988-1991)  [Wikidata band line-up record]  (Q314358)-[:MEMBER_OF]->(Q332399)
+  - Jeff Lynne played in Electric Light Orchestra  [Wikidata band line-up record]  (Q314358)-[:MEMBER_OF]->(Q218255)
+  - Daft Punk sampled Electric Light Orchestra: 'Face to Face' uses 'Evil Woman'  [Wikidata track record]  (Q185828)-[:SAMPLED]->(Q218255)
 {"found": true}
 
 >>> thread({"source": "Daft Punk", "target": "Johann Sebastian Bach", "lineage": true})

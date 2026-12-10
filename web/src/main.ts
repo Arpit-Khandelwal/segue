@@ -1,6 +1,6 @@
 import "./style.css";
 import { GraphClient } from "./client";
-import { EDGE_TYPES, threadQuery, type EdgeType, type ThreadOptions } from "./queries";
+import { EDGE_TYPES, GENRE_DESTINATIONS, genreThreadQuery, threadQuery, type EdgeType, type ThreadOptions } from "./queries";
 import type { NameEntry, Thread } from "./types";
 import { $, h, clear } from "./ui/dom";
 import { createPicker, type Picker } from "./ui/picker";
@@ -13,21 +13,28 @@ const GRAPH_URL = new URL(`${import.meta.env.BASE_URL}graph.json`, location.href
 const SCENIC_MAX_DEGREE = 25;
 const ROUTES = 3;
 
-/** Pairs offered as starting points; resolved by exact name once the graph loads. */
-/** Example pairs. A third value turns on "Line of descent only" for that example. */
-const EXAMPLES: [string, string, boolean?][] = [
-  ["Johann Sebastian Bach", "Daft Punk"],
-  ["Wolfgang Amadeus Mozart", "Björk", true],
-  ["Robert Johnson", "Radiohead"],
-  ["Ravi Shankar", "Nirvana"],
-  ["Nina Simone", "Kendrick Lamar"],
-  ["Lata Mangeshkar", "The Beatles"],
-  ["Fela Kuti", "Beyoncé"],
+/**
+ * Example threads, resolved by exact name once the graph loads. The destination may
+ * be a genre. `lineage` turns on "Line of descent only" for that example.
+ */
+const EXAMPLES: { from: string; to: string; lineage?: boolean }[] = [
+  { from: "Johann Sebastian Bach", to: "techno" },
+  { from: "Johann Sebastian Bach", to: "Daft Punk" },
+  { from: "Wolfgang Amadeus Mozart", to: "Björk", lineage: true },
+  { from: "Jascha Heifetz", to: "Itzhak Perlman" },
+  { from: "Luciano Pavarotti", to: "Queen" },
+  { from: "Ravi Shankar", to: "Nirvana" },
+  { from: "Nina Simone", to: "Kendrick Lamar" },
+  { from: "Lata Mangeshkar", to: "The Beatles" },
+  { from: "Fela Kuti", to: "Beyoncé" },
 ];
+/** Runs by itself on a first visit, so the page opens on an answer. */
+const OPENING = EXAMPLES[0];
 
 const client = new GraphClient();
 const byQid = new Map<string, NameEntry>();
 const byName = new Map<string, NameEntry>();
+const genreByName = new Map<string, NameEntry>();
 let fromPicker: Picker;
 let toPicker: Picker;
 let routes: Thread[] = [];
@@ -120,7 +127,7 @@ function showRoute(index: number): void {
   );
 }
 
-async function findThread(): Promise<void> {
+async function findThread(scroll = true): Promise<void> {
   const from = fromPicker.value();
   const to = toPicker.value();
   const out = $("#thread-out");
@@ -135,16 +142,27 @@ async function findThread(): Promise<void> {
     out.append(h("p", { class: "error" }, "Those are the same artist. Pick two different ones."));
     return;
   }
+  if (from.kind === "genre") {
+    clear(out);
+    out.append(h("p", { class: "error" }, "A thread starts at an artist. A genre can only be the destination."));
+    return;
+  }
   history.replaceState(null, "", `?from=${from.qid}&to=${to.qid}`);
+  const toGenre = to.kind === "genre";
   const opts = readOptions();
-  const query = threadQuery(opts);
+  const query = toGenre ? genreThreadQuery(opts) : threadQuery(opts);
   const params: Record<string, unknown> = { from: from.qid, to: to.qid };
   if (opts.maxDegree !== null) params.maxDegree = opts.maxDegree;
   if (opts.before !== null) params.before = opts.before;
   clear(out);
   out.append(h("p", { class: "muted" }, "Walking the graph…"));
   const result = await client.query(query, params);
-  showQuery("The thread: shortest documented paths", query, result.elapsedMs, params);
+  showQuery(
+    toGenre ? `The thread to a genre: shortest paths to its ${GENRE_DESTINATIONS} best-known artists` : "The thread: shortest documented paths",
+    query,
+    result.elapsedMs,
+    params,
+  );
   clear(out);
   if (result.error) {
     out.append(h("p", { class: "error" }, `Relate could not run this query: ${result.error}`));
@@ -152,19 +170,20 @@ async function findThread(): Promise<void> {
   }
   routes = result.rows as unknown as Thread[];
   if (!routes.length) {
+    const what = toGenre ? `an artist who plays ${to.name}` : to.name;
     out.append(
       h(
         "p",
         { class: "empty" },
         opts.lineage
-          ? `No line of descent from ${from.name} to ${to.name} within 12 steps. Try swapping them, or turn off “Line of descent only”.`
-          : `No documented thread within 12 steps with these rules. Segue would rather say so than guess. Loosen a rule (scenic route, cited only, era) or add relationship types.`,
+          ? `No line of descent from ${from.name} to ${what} within 12 steps. ${toGenre ? "Turn" : "Try swapping them, or turn"} off “Line of descent only”.`
+          : `No documented thread within 12 steps with these rules. Segue would rather say so than guess. Loosen a rule (scenic route, no uncited claims, era) or add relationship types.`,
       ),
     );
     return;
   }
   showRoute(0);
-  $("#results").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  if (scroll) $("#results").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
 }
 
 function openArtist(qid: string): void {
@@ -183,31 +202,28 @@ function openArtist(qid: string): void {
   });
 }
 
+function resolveExample(example: (typeof EXAMPLES)[number]): { from: NameEntry; to: NameEntry } | null {
+  const from = byName.get(example.from);
+  const to = byName.get(example.to) ?? genreByName.get(example.to);
+  return from && to ? { from, to } : null;
+}
+
+function runExample(example: (typeof EXAMPLES)[number], scroll = true): void {
+  const pair = resolveExample(example);
+  if (!pair) return;
+  fromPicker.set(pair.from);
+  toPicker.set(pair.to);
+  ($("#opt-lineage") as HTMLInputElement).checked = example.lineage ?? false;
+  void findThread(scroll);
+}
+
 function mountExamples(): void {
   const list = $("#examples");
-  for (const [a, b, lineage = false] of EXAMPLES) {
-    const from = byName.get(a);
-    const to = byName.get(b);
-    if (!from || !to) continue;
+  for (const example of EXAMPLES) {
+    if (!resolveExample(example)) continue;
+    const label = `${example.from} to ${example.to}${example.lineage ? ", line of descent" : ""}`;
     list.append(
-      h(
-        "li",
-        {},
-        h(
-          "button",
-          {
-            type: "button",
-            class: "example",
-            onclick: () => {
-              fromPicker.set(from);
-              toPicker.set(to);
-              ($("#opt-lineage") as HTMLInputElement).checked = lineage;
-              void findThread();
-            },
-          },
-          lineage ? `${a} to ${b}, line of descent` : `${a} to ${b}`,
-        ),
-      ),
+      h("li", {}, h("button", { type: "button", class: "example", onclick: () => runExample(example) }, label)),
     );
   }
 }
@@ -229,7 +245,7 @@ async function boot(): Promise<void> {
   const bar = $("#load-bar");
   const stage = $("#load-stage");
   try {
-    const { names, artists, rels } = await client.load(GRAPH_URL, (s, done, total) => {
+    const { names, genres, artists, rels } = await client.load(GRAPH_URL, (s, done, total) => {
       stage.textContent = s;
       bar.style.transform = `scaleX(${total ? done / total : 0})`;
     });
@@ -238,11 +254,15 @@ async function boot(): Promise<void> {
       byQid.set(entry.qid, entry);
       if (!byName.has(entry.name)) byName.set(entry.name, entry);
     }
+    for (const genre of genres) {
+      byQid.set(genre.qid, genre);
+      genreByName.set(genre.name, genre);
+    }
     $("#load").hidden = true;
     $("#app").removeAttribute("aria-busy");
     $("#graph-size").textContent = `${artists.toLocaleString()} artists and bands, ${rels.toLocaleString()} relationships`;
     fromPicker = createPicker($("#from") as HTMLInputElement, names, () => toPicker.focus());
-    toPicker = createPicker($("#to") as HTMLInputElement, names, () => void findThread());
+    toPicker = createPicker($("#to") as HTMLInputElement, names, () => void findThread(), genres);
     mountExamples();
     consoleHandle = mountConsole(client, $("#console"));
 
@@ -253,6 +273,9 @@ async function boot(): Promise<void> {
       fromPicker.set(from);
       toPicker.set(to);
       void findThread();
+    } else {
+      // A first visit opens on the question Segue was built to answer, without scrolling the page.
+      runExample(OPENING, false);
     }
   } catch (err) {
     stage.textContent = `The graph did not load: ${err instanceof Error ? err.message : String(err)}. Reload the page to try again.`;

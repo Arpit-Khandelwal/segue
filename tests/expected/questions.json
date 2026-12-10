@@ -1,5 +1,25 @@
 [
   {
+    "kind": "artist to genre",
+    "question": "Is there a path from Bach to techno?",
+    "call": {
+      "source": "Bach",
+      "target": "techno"
+    },
+    "expect": {
+      "found": true,
+      "steps": 3,
+      "artists": [
+        "Johann Sebastian Bach",
+        "The Beatles",
+        "Paul McCartney",
+        "The Fireman"
+      ],
+      "genre": "The Fireman plays techno",
+      "first_hop_source": "Paul McCartney: Many Years from Now"
+    }
+  },
+  {
     "kind": "shortest thread",
     "question": "How is Johann Sebastian Bach connected to Daft Punk?",
     "call": {
@@ -18,8 +38,8 @@
     }
   },
   {
-    "kind": "cited steps only",
-    "question": "The same, but every influence or teacher step must cite a published source.",
+    "kind": "no uncited claims",
+    "question": "The same, but no uncited claims: an influence or teacher step must cite a published source.",
     "call": {
       "source": "Johann Sebastian Bach",
       "target": "Daft Punk",
@@ -28,7 +48,8 @@
     "expect": {
       "found": true,
       "steps": 6,
-      "first_hop_source": "Paul McCartney: Many Years from Now"
+      "first_hop_source": "Paul McCartney: Many Years from Now",
+      "uncited": 0
     }
   },
   {
@@ -106,6 +127,19 @@
     "expect": {
       "found": true,
       "steps": 3
+    }
+  },
+  {
+    "kind": "forgiving names",
+    "question": "How is beatles connected to Beyonce? (no 'The', no accent)",
+    "call": {
+      "source": "beatles",
+      "target": "Beyonce"
+    },
+    "expect": {
+      "found": true,
+      "first": "The Beatles",
+      "last": "Beyoncé"
     }
   }
 ]

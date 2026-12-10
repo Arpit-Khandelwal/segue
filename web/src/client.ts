@@ -1,7 +1,7 @@
 import type { NameEntry, QueryResult, WorkerResponse } from "./types";
 
 type Progress = (stage: string, done: number, total: number) => void;
-type Loaded = { names: NameEntry[]; artists: number; rels: number };
+type Loaded = { names: NameEntry[]; genres: NameEntry[]; artists: number; rels: number };
 
 const STOPPED: QueryResult = {
   rows: [],
@@ -32,7 +32,7 @@ export class GraphClient {
       worker.onmessage = (event: MessageEvent<WorkerResponse>) => {
         const msg = event.data;
         if (msg.kind === "progress") this.onProgress(msg.stage, msg.done, msg.total);
-        else if (msg.kind === "ready") resolve({ names: msg.names, artists: msg.artists, rels: msg.rels });
+        else if (msg.kind === "ready") resolve({ names: msg.names, genres: msg.genres, artists: msg.artists, rels: msg.rels });
         else if (msg.kind === "failed") reject(new Error(msg.message));
         else if (msg.kind === "result") {
           this.pending.get(msg.id)?.(msg.result);

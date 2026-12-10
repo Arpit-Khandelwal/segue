@@ -2,6 +2,7 @@ import type { NameEntry } from "../types";
 import { h, clear } from "./dom";
 
 const MAX_SUGGESTIONS = 8;
+const MAX_GENRES = 2;
 
 function fold(s: string): string {
   return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -13,16 +14,28 @@ export interface Picker {
   focus(): void;
 }
 
+function meta(entry: NameEntry): string {
+  if (entry.kind === "genre") return `genre, ${entry.artists ?? 0} artists`;
+  if (entry.kind === "group") return "band";
+  return entry.born ? String(entry.born) : "";
+}
+
 /**
  * An accessible combobox over the artist names. Matching runs in JS over a
  * prebuilt index; better-known artists (more Wikipedia sitelinks) rank first.
+ * With `genres`, up to two matching genres lead the list, so a thread can end
+ * at a genre ("techno") as well as at an artist.
  */
 export function createPicker(
   input: HTMLInputElement,
   names: NameEntry[],
   onPick: (entry: NameEntry) => void,
+  genres: NameEntry[] = [],
 ): Picker {
   const folded = names.map((n) => ({ entry: n, key: fold(n.name) }));
+  const foldedGenres = [...genres]
+    .sort((a, b) => (b.artists ?? 0) - (a.artists ?? 0))
+    .map((g) => ({ entry: g, key: fold(g.name) }));
   const list = h("ul", { class: "suggest", role: "listbox", id: `${input.id}-list` });
   input.after(list);
   input.setAttribute("role", "combobox");
@@ -57,7 +70,7 @@ export function createPicker(
         "li",
         { id, role: "option", class: i === active ? "is-active" : "", "aria-selected": String(i === active) },
         h("span", { class: "suggest-name" }, entry.name),
-        h("span", { class: "suggest-meta" }, entry.kind === "group" ? "band" : entry.born ? String(entry.born) : ""),
+        h("span", { class: "suggest-meta" }, meta(entry)),
       );
       li.addEventListener("mousedown", (e) => {
         e.preventDefault();
@@ -80,7 +93,11 @@ export function createPicker(
       else if (key.includes(q)) contains.push(entry);
       if (starts.length >= MAX_SUGGESTIONS) break;
     }
-    options = [...starts, ...contains].slice(0, MAX_SUGGESTIONS);
+    const genreHits = foldedGenres
+      .filter(({ key }) => key.startsWith(q) || key.includes(` ${q}`))
+      .slice(0, MAX_GENRES)
+      .map(({ entry }) => entry);
+    options = [...genreHits, ...starts, ...contains].slice(0, MAX_SUGGESTIONS);
     active = options.length ? 0 : -1;
     render();
   });

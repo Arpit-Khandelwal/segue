@@ -36,8 +36,9 @@ export interface NameEntry {
   qid: string;
   name: string;
   born: number | null;
-  kind: string;
+  kind: string; // "person", "group", or "genre" for a destination genre
   sitelinks: number;
+  artists?: number; // genres only: how many artists Wikidata tags with it
 }
 
 export interface QueryResult {
@@ -56,7 +57,7 @@ export type WorkerRequest =
 
 export type WorkerResponse =
   | { kind: "progress"; stage: string; done: number; total: number }
-  | { kind: "ready"; names: NameEntry[]; artists: number; rels: number }
+  | { kind: "ready"; names: NameEntry[]; genres: NameEntry[]; artists: number; rels: number }
   | { kind: "failed"; message: string }
   | { kind: "result"; id: number; result: QueryResult }
   | { kind: "trapped" };
@@ -85,7 +86,14 @@ export interface Hop {
   sampledTrack: string | null;
 }
 
+export interface GenreEnd {
+  qid: string;
+  name: string;
+  artists: number;
+}
+
 export interface Thread {
   nodes: ArtistCard[];
   rels: Hop[];
+  genre?: GenreEnd | null; // set when the destination was a genre: the last artist plays it
 }
