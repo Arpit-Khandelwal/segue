@@ -106,7 +106,23 @@ cd web && npm install && npm run dev      # http://localhost:5173
 
 ### 3. With the Relate CLI
 
-`segue.rl` is a standard Relate single-file store, so the [Relate CLI](https://relatedb.ai/) opens it as it is (see `relate --help` for the query and shell commands). Relate's own `relate serve --mcp` can also serve it to agents, as an alternative to the tool-shaped server below.
+`segue.rl` is a standard Relate single-file store, so the [Relate CLI](https://relatedb.ai/) opens it as it is. Checked with Relate 1.6.0 (`brew install relatedb/tap/relate`):
+
+```bash
+relate --read-only -d segue.rl --markdown "MATCH (a:Artist {name: 'Johann Sebastian Bach'}), (b:Artist {name: 'Daft Punk'})
+  MATCH p = SHORTEST 1 (a) ((x)-[r:INFLUENCED_BY|MEMBER_OF|STUDENT_OF|SAMPLED]-(y)){1,12} (b)
+  RETURN [n IN nodes(p) | n.name] AS thread"
+# ["Johann Sebastian Bach", "The Beatles", "Electric Light Orchestra", "Daft Punk"]
+
+relate --read-only -d segue.rl "CREATE (:Artist {name: 'x'})"
+# semantic error: WriteOnReadOnlyAccessDatabase: No write operations are allowed on this database. ...
+```
+
+Relate's own MCP server works on it too, read-only, with its generic `read_cypher` and `get_schema` tools. Use it next to, or instead of, the tool-shaped server below:
+
+```bash
+relate serve --database segue.rl --mcp stdio --read-only
+```
 
 ### 4. From an AI agent, over MCP
 
