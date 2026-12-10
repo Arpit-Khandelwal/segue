@@ -1,9 +1,11 @@
 // Product analytics: what visitors ask Segue and how the engine answers.
 //
-// The domain's Google tag (GA4, injected by Cloudflare's tag gateway) already loads on
-// the live site and sends page views; this module only adds events to its queue. It
-// never configures the tag, so page views are not counted twice. Where no tag loads
-// (localhost, the GitHub Pages mirror), events sit in an unused array and go nowhere.
+// Events go to Segue's own Google Analytics 4 property. Its tag loads from the
+// domain's first-party tag path (/codt/, Cloudflare's Google tag gateway), and only on
+// the live host: on localhost and the GitHub Pages mirror nothing is sent. Every
+// event names Segue's property in send_to, so none reach the other site's tag that the
+// zone's gateway injects on every subdomain. (That tag can't be switched off per page:
+// its opt-out flag silences this tag too, since both load through the same gateway.)
 //
 // What is sent: artist and genre names and Wikidata IDs, which rules were on, step
 // counts, Relate's timings, clicks and errors. Never the text typed into the Cypher
@@ -19,6 +21,9 @@ declare global {
 }
 
 const MAX_TEXT = 100; // GA4 drops parameter values longer than 100 characters
+const GA_ID = "G-NK2CPS7NJG"; // the Segue property
+const LIVE_HOST = "segue.arpitkhandelwal.com";
+const TAG_PATH = "/codt/"; // the zone's first-party tag path
 
 function gtag(..._args: unknown[]): void {
   // gtag.js reads the `arguments` object itself, not an array copy of it.
@@ -40,7 +45,7 @@ function clean(props: Props): Record<string, string | number> {
 /** Record one event. Telemetry must never break the app, so every failure is swallowed. */
 export function track(name: string, props: Props = {}): void {
   try {
-    gtag("event", name, clean(props));
+    gtag("event", name, { ...clean(props), send_to: GA_ID });
   } catch {
     // analytics is best effort
   }
@@ -60,8 +65,24 @@ function linkKind(a: HTMLAnchorElement): string {
   return "other";
 }
 
-/** Outbound clicks, uncaught errors and how long the visit lasted. */
+/** Load Segue's tag on the live host. Elsewhere events stay in an unread array. */
+function loadTag(): void {
+  if (location.hostname !== LIVE_HOST) return;
+  gtag("js", new Date());
+  gtag("config", GA_ID);
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = `${TAG_PATH}?id=${GA_ID}`;
+  document.head.append(script);
+}
+
+/** Load the tag, then record outbound clicks, uncaught errors and visit length. */
 export function installGlobalTelemetry(): void {
+  try {
+    loadTag();
+  } catch {
+    // analytics is best effort
+  }
   document.addEventListener(
     "click",
     (e) => {
