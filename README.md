@@ -8,7 +8,7 @@ Relate, compiled to WebAssembly, runs the whole graph inside your browser tab. T
 
 Segue builds the *Music Genealogy* idea from [relate-ideas](https://github.com/jexp/relate-ideas): "is there a path from Bach to techno? Yes, and the query proves it."
 
-<!-- demo-gif -->
+![Bach to Daft Punk in three documented steps, with the Cypher Relate ran beside them](docs/thread.png)
 
 ## Use case
 
