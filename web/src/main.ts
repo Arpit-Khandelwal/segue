@@ -6,7 +6,7 @@ import { $, h, clear } from "./ui/dom";
 import { createPicker, type Picker } from "./ui/picker";
 import { renderThread, setListText, threadSummary } from "./ui/thread";
 import { renderArtist } from "./ui/artist";
-import { mountConsole } from "./ui/console";
+import { mountConsole, type ConsoleHandle } from "./ui/console";
 
 // Absolute, because the worker resolves relative URLs against its own script.
 const GRAPH_URL = new URL(`${import.meta.env.BASE_URL}graph.json`, location.href).href;
@@ -29,6 +29,8 @@ const byName = new Map<string, NameEntry>();
 let fromPicker: Picker;
 let toPicker: Picker;
 let routes: Thread[] = [];
+let consoleHandle: ConsoleHandle | null = null;
+let lastQuery: { query: string; params?: Record<string, unknown> } | null = null;
 
 function readOptions(): ThreadOptions {
   const types = EDGE_TYPES.map((e) => e.type).filter(
@@ -40,14 +42,30 @@ function readOptions(): ThreadOptions {
     maxDegree: ($("#opt-scenic") as HTMLInputElement).checked ? SCENIC_MAX_DEGREE : null,
     citedOnly: ($("#opt-cited") as HTMLInputElement).checked,
     lineage: ($("#opt-lineage") as HTMLInputElement).checked,
+    before: ($("#opt-era") as HTMLInputElement).checked ? eraYear() : null,
   };
+}
+
+function eraYear(): number {
+  const year = Number(($("#opt-era-year") as HTMLInputElement).value);
+  return Number.isFinite(year) && year > 0 ? Math.round(year) : 1980;
 }
 
 function showQuery(title: string, query: string, ms: number, params?: Record<string, unknown>): void {
   $("#query-title").textContent = title;
   $("#query-text").textContent = query;
   $("#query-params").textContent = params ? `params ${JSON.stringify(params)}` : "";
-  $("#query-time").textContent = `${ms.toFixed(1)} ms in Relate (WebAssembly)`;
+  $("#query-time").textContent = `${ms.toFixed(1)} ms in Relate (WebAssembly), measured by the engine`;
+  lastQuery = { query, params };
+  $("#query-edit").hidden = false;
+}
+
+function selectTab(id: string): void {
+  document.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((t) => {
+    const on = t.dataset.tab === id;
+    t.setAttribute("aria-selected", String(on));
+    $(`#${t.dataset.tab}`).hidden = !on;
+  });
 }
 
 function showRoute(index: number): void {
@@ -120,6 +138,7 @@ async function findThread(): Promise<void> {
   const query = threadQuery(opts);
   const params: Record<string, unknown> = { from: from.qid, to: to.qid };
   if (opts.maxDegree !== null) params.maxDegree = opts.maxDegree;
+  if (opts.before !== null) params.before = opts.before;
   clear(out);
   out.append(h("p", { class: "muted" }, "Walking the graph…"));
   const result = await client.query(query, params);
@@ -137,7 +156,7 @@ async function findThread(): Promise<void> {
         { class: "empty" },
         opts.lineage
           ? `No line of descent from ${from.name} to ${to.name} within 12 steps. Try swapping them, or turn off “Line of descent only”.`
-          : `No documented thread within 12 steps with these rules. Turn off “Scenic route” or “Cited sources only”, or add relationship types.`,
+          : `No documented thread within 12 steps with these rules. Segue would rather say so than guess. Loosen a rule (scenic route, cited only, era) or add relationship types.`,
       ),
     );
     return;
@@ -191,16 +210,16 @@ function mountExamples(): void {
 }
 
 function mountTabs(): void {
-  const tabs = document.querySelectorAll<HTMLButtonElement>("[data-tab]");
-  tabs.forEach((tab) =>
-    tab.addEventListener("click", () => {
-      tabs.forEach((t) => {
-        const on = t === tab;
-        t.setAttribute("aria-selected", String(on));
-        $(`#${t.dataset.tab}`).hidden = !on;
-      });
-    }),
+  document.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((tab) =>
+    tab.addEventListener("click", () => selectTab(tab.dataset.tab ?? "tab-thread")),
   );
+  $("#query-edit").addEventListener("click", () => {
+    if (!lastQuery || !consoleHandle) return;
+    ($("#artist-dialog") as HTMLDialogElement).close();
+    selectTab("console");
+    consoleHandle.load(lastQuery.query, lastQuery.params);
+    $("#console").scrollIntoView({ block: "start" });
+  });
 }
 
 async function boot(): Promise<void> {
@@ -222,7 +241,7 @@ async function boot(): Promise<void> {
     fromPicker = createPicker($("#from") as HTMLInputElement, names, () => toPicker.focus());
     toPicker = createPicker($("#to") as HTMLInputElement, names, () => void findThread());
     mountExamples();
-    mountConsole(client, $("#console"));
+    consoleHandle = mountConsole(client, $("#console"));
 
     const params = new URLSearchParams(location.search);
     const from = byQid.get(params.get("from") ?? "");

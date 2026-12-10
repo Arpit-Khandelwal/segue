@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "segue": {
+      "command": "uv",
+      "args": ["run", "python", "pipeline/mcp_server.py"]
+    }
+  }
+}

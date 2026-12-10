@@ -5,7 +5,7 @@
     uv run python pipeline/segue.py roots "Daft Punk"
     uv run python pipeline/segue.py cypher "MATCH (a:Artist) RETURN count(a) AS artists"
 
-Opens the store read-only in spirit: nothing here writes.
+Opens the store read-only: Relate refuses any write.
 """
 
 from __future__ import annotations
@@ -34,17 +34,38 @@ RETURN generation, count(DISTINCT anc) AS total, collect(DISTINCT anc.name)[..8]
 ORDER BY generation
 """
 
+SOUNDS_LIKE = """
+MATCH (n:Artist {qid: $qid})
+MATCH (m:Artist)
+  SEARCH m IN (VECTOR INDEX artist_sound FOR n.sound LIMIT 11)
+  SCORE AS similarity
+WITH n, m, similarity WHERE m <> n
+OPTIONAL MATCH p = SHORTEST 1 (n)-[:INFLUENCED_BY|MEMBER_OF|STUDENT_OF|SAMPLED]-{1,4}(m)
+RETURN m.qid AS qid, m.name AS name, round(similarity, 3) AS similarity, length(p) AS hops
+ORDER BY similarity DESC
+"""
+
+
+def open_store() -> relate.Connection:
+    if not STORE.exists():
+        sys.exit("segue.rl not found. Run: uv run python pipeline/build_graph.py")
+    return relate.connect(str(STORE), read_only=True)
+
 
 DESCENT_TYPES = "INFLUENCED_BY|STUDENT_OF|SAMPLED"
 
 
-def thread_query(routes: int, scenic: bool, cited: bool, lineage: bool = False) -> str:
+def thread_query(routes: int, scenic: bool, cited: bool, lineage: bool = False, before: bool = False) -> str:
     """Shortest documented paths. With lineage, every step must run forward in
-    time: from an artist to someone they influenced, taught or were sampled by."""
+    time: from an artist to someone they influenced, taught or were sampled by.
+    Every rule sits inside the quantified path pattern, so it applies during the
+    search; a WHERE after SHORTEST k would drop chosen routes and return fewer."""
     step = f"(x)<-[r:{DESCENT_TYPES}]-(y)" if lineage else f"(x)-[r:{EDGE_TYPES}]-(y)"
     rules = []
     if scenic:
         rules.append("(y.degree <= $maxDegree OR y.qid = $to)")
+    if before:
+        rules.append("(y.born < $before OR y.qid = $to)")
     if cited:
         rules.append("(r.cite IS NOT NULL OR type(r) IN ['MEMBER_OF', 'SAMPLED'])")
     where = f" WHERE {' AND '.join(rules)}" if rules else ""
@@ -130,9 +151,7 @@ def main() -> None:
     c = sub.add_parser("cypher", help="run any Cypher statement")
     c.add_argument("query")
     args = parser.parse_args()
-    if not STORE.exists():
-        sys.exit("segue.rl not found. Run: uv run python pipeline/build_graph.py")
-    db = relate.connect(str(STORE))
+    db = open_store()
     {"thread": cmd_thread, "roots": cmd_roots, "cypher": cmd_cypher}[args.cmd](db, args)
 
 

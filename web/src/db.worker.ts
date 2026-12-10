@@ -17,11 +17,21 @@ function post(msg: WorkerResponse): void {
   ctx.postMessage(msg);
 }
 
-function run(query: string, params?: Record<string, unknown>) {
+function run(query: string, params?: Record<string, unknown>, readOnly = false) {
   if (!db) throw new Error("The graph is still loading.");
   const started = performance.now();
-  const envelope = JSON.parse(db.execute(query, params ? JSON.stringify(params) : null));
-  return { ...envelope, elapsedMs: performance.now() - started };
+  // readOnly runs this one statement under read access: a write is refused, not applied.
+  const options = readOnly ? { readOnly: true } : null;
+  const envelope = JSON.parse(db.execute(query, params ? JSON.stringify(params) : null, options));
+  const roundTripMs = performance.now() - started;
+  // Relate's own timing from the envelope; the stopwatch adds JSON encoding on both sides.
+  return {
+    ...envelope,
+    elapsedMs: typeof envelope.elapsed_ms === "number" ? envelope.elapsed_ms : roundTripMs,
+    planMs: envelope.plan_ms ?? null,
+    executeMs: envelope.execute_ms ?? null,
+    roundTripMs,
+  };
 }
 
 function mustRun(query: string, params?: Record<string, unknown>): void {
@@ -130,7 +140,7 @@ ctx.onmessage = async (event: MessageEvent<WorkerRequest>) => {
   }
   if (msg.kind === "query") {
     try {
-      const result = run(msg.query, msg.params);
+      const result = run(msg.query, msg.params, msg.readOnly ?? false);
       post({ kind: "result", id: msg.id, result });
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err);

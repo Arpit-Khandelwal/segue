@@ -1,18 +1,35 @@
 import type { NameEntry, QueryResult, WorkerResponse } from "./types";
 
 type Progress = (stage: string, done: number, total: number) => void;
+type Loaded = { names: NameEntry[]; artists: number; rels: number };
 
-/** A small promise wrapper over the Relate worker. */
+const STOPPED: QueryResult = {
+  rows: [],
+  error: "Stopped. Relate is reloading the graph in a fresh worker, ready again in a few seconds.",
+  elapsedMs: 0,
+};
+
+/** A small promise wrapper over the Relate worker, with a Stop that really stops. */
 export class GraphClient {
-  private worker = new Worker(new URL("./db.worker.ts", import.meta.url), { type: "module" });
+  private worker: Worker | null = null;
   private nextId = 1;
   private pending = new Map<number, (r: QueryResult) => void>();
+  private url = "";
+  private ready: Promise<Loaded> | null = null;
   onProgress: Progress = () => undefined;
 
-  load(url: string, onProgress: Progress): Promise<{ names: NameEntry[]; artists: number; rels: number }> {
+  load(url: string, onProgress: Progress): Promise<Loaded> {
+    this.url = url;
     this.onProgress = onProgress;
+    this.ready = this.spawn();
+    return this.ready;
+  }
+
+  private spawn(): Promise<Loaded> {
+    const worker = new Worker(new URL("./db.worker.ts", import.meta.url), { type: "module" });
+    this.worker = worker;
     return new Promise((resolve, reject) => {
-      this.worker.onmessage = (event: MessageEvent<WorkerResponse>) => {
+      worker.onmessage = (event: MessageEvent<WorkerResponse>) => {
         const msg = event.data;
         if (msg.kind === "progress") this.onProgress(msg.stage, msg.done, msg.total);
         else if (msg.kind === "ready") resolve({ names: msg.names, artists: msg.artists, rels: msg.rels });
@@ -22,16 +39,32 @@ export class GraphClient {
           this.pending.delete(msg.id);
         }
       };
-      this.worker.onerror = (e) => reject(new Error(e.message || "The graph worker stopped."));
-      this.worker.postMessage({ kind: "load", url });
+      // A WebAssembly trap kills the worker: answer what was waiting and start a fresh one.
+      worker.onerror = (e) => {
+        e.preventDefault();
+        reject(new Error(e.message || "The graph worker stopped."));
+        this.restart();
+      };
+      worker.postMessage({ kind: "load", url: this.url });
     });
   }
 
-  query(query: string, params?: Record<string, unknown>): Promise<QueryResult> {
+  /** Terminate the worker mid-query (the only way to stop WebAssembly) and reload. */
+  restart(): Promise<Loaded> {
+    this.worker?.terminate();
+    for (const resolve of this.pending.values()) resolve(STOPPED);
+    this.pending.clear();
+    this.ready = this.spawn();
+    return this.ready;
+  }
+
+  /** Queries from the app. Visitor-typed Cypher goes through `readOnly`. */
+  async query(query: string, params?: Record<string, unknown>, readOnly = false): Promise<QueryResult> {
+    await this.ready;
     const id = this.nextId++;
     return new Promise((resolve) => {
       this.pending.set(id, resolve);
-      this.worker.postMessage({ kind: "query", id, query, params });
+      this.worker?.postMessage({ kind: "query", id, query, params, readOnly });
     });
   }
 }

@@ -44,12 +44,15 @@ export interface QueryResult {
   columns?: string[];
   rows: Record<string, unknown>[];
   error: string | null;
-  elapsedMs: number;
+  elapsedMs: number; // Relate's elapsed_ms for the statement
+  planMs?: number | null;
+  executeMs?: number | null;
+  roundTripMs?: number; // worker stopwatch, including JSON encoding
 }
 
 export type WorkerRequest =
   | { kind: "load"; url: string }
-  | { kind: "query"; id: number; query: string; params?: Record<string, unknown> };
+  | { kind: "query"; id: number; query: string; params?: Record<string, unknown>; readOnly?: boolean };
 
 export type WorkerResponse =
   | { kind: "progress"; stage: string; done: number; total: number }

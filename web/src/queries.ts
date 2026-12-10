@@ -15,6 +15,7 @@ export interface ThreadOptions {
   maxDegree: number | null; // null: any artist may be a stop
   citedOnly: boolean;
   lineage: boolean; // only walk forward in time: from an influence to the artists it shaped
+  before: number | null; // only stop at artists born or formed before this year
 }
 
 /** Edge types that carry a direction of musical descent (the later artist points at the earlier one). */
@@ -26,8 +27,9 @@ const HOP = `{type: type(r), from: startNode(r).qid, to: endNode(r).qid, cite: r
 
 /**
  * The core query: the shortest documented thread(s) between two artists.
- * Relationships are walked in either direction; the quantified path pattern's
- * inline WHERE keeps the "scenic route" and "cited only" rules on every hop.
+ * Relationships are walked in either direction. Every rule sits in the quantified
+ * path pattern's inline WHERE, so it is applied during the search: a filter after
+ * SHORTEST k would drop routes after they were chosen and return fewer than k.
  */
 export function threadQuery(opts: ThreadOptions): string {
   const chosen = opts.lineage ? opts.types.filter((t) => DESCENT.includes(t)) : opts.types;
@@ -35,6 +37,7 @@ export function threadQuery(opts: ThreadOptions): string {
   const step = opts.lineage ? `(x)<-[r:${types}]-(y)` : `(x)-[r:${types}]-(y)`;
   const rules: string[] = [];
   if (opts.maxDegree !== null) rules.push("(y.degree <= $maxDegree OR y.qid = $to)");
+  if (opts.before !== null) rules.push("(y.born < $before OR y.qid = $to)");
   if (opts.citedOnly) rules.push("(r.cite IS NOT NULL OR type(r) IN ['MEMBER_OF', 'SAMPLED'])");
   const where = rules.length ? ` WHERE ${rules.join(" AND ")}` : "";
   return `MATCH (a:Artist {qid: $from}), (b:Artist {qid: $to})

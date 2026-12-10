@@ -37,7 +37,7 @@ interface Similar {
 interface Actions {
   open: (qid: string) => void;
   threadFrom: (qid: string, name: string) => void;
-  showQuery: (title: string, query: string, ms: number) => void;
+  showQuery: (title: string, query: string, ms: number, params?: Record<string, unknown>) => void;
 }
 
 type GNode = SimulationNodeDatum & { id: string; name: string; centre: boolean; weight: number };
@@ -207,5 +207,5 @@ export async function renderArtist(client: GraphClient, qid: string, target: HTM
     generations("Whom they shaped", branches.rows as unknown as Generation[], "Nobody in the graph names them as an influence or teacher yet.", actions.open),
     soundsLike(similar.rows as unknown as Similar[], actions.open),
   );
-  actions.showQuery("Sounds like: vector search, then a graph check", SOUNDS_LIKE_QUERY, similar.elapsedMs);
+  actions.showQuery("Sounds like: vector search, then a graph check", SOUNDS_LIKE_QUERY, similar.elapsedMs, { qid });
 }

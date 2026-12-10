@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "shortest thread",
+    "question": "How is Johann Sebastian Bach connected to Daft Punk?",
+    "call": {"source": "Johann Sebastian Bach", "target": "Daft Punk"},
+    "expect": {"found": true, "steps": 3, "artists": ["Johann Sebastian Bach", "The Beatles", "Electric Light Orchestra", "Daft Punk"]}
+  },
+  {
+    "kind": "cited steps only",
+    "question": "The same, but every influence or teacher step must cite a published source.",
+    "call": {"source": "Johann Sebastian Bach", "target": "Daft Punk", "cited_only": true},
+    "expect": {"found": true, "steps": 6, "first_hop_source": "Paul McCartney: Many Years from Now"}
+  },
+  {
+    "kind": "line of descent",
+    "question": "Did Bach shape Daft Punk, with every step running forward in time?",
+    "call": {"source": "Johann Sebastian Bach", "target": "Daft Punk", "lineage": true},
+    "expect": {"found": true}
+  },
+  {
+    "kind": "unanswerable",
+    "question": "Did Daft Punk shape Bach?",
+    "call": {"source": "Daft Punk", "target": "Johann Sebastian Bach", "lineage": true},
+    "expect": {"found": false}
+  },
+  {
+    "kind": "era rule",
+    "question": "Bach to Daft Punk through artists born or formed before 1975.",
+    "call": {"source": "Johann Sebastian Bach", "target": "Daft Punk", "before_year": 1975},
+    "expect": {"found": true, "steps": 3}
+  }
+]

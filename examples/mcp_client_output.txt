@@ -1,0 +1,17 @@
+tools: find_artist, thread, roots, sounds_like, cypher
+
+>>> thread({"source": "Johann Sebastian Bach", "target": "Daft Punk", "cited_only": true})
+6 steps: Johann Sebastian Bach > The Beatles > George Harrison > Traveling Wilburys > Jeff Lynne > Electric Light Orchestra > Daft Punk
+  - Johann Sebastian Bach influenced The Beatles  [Paul McCartney: Many Years from Now]  (Q1299 -> Q1339)
+  - George Harrison played in The Beatles (1958-1970)  [Wikidata statement, no reference given]  (Q2643 -> Q1299)
+  - George Harrison played in Traveling Wilburys  [Wikidata statement, no reference given]  (Q2643 -> Q332399)
+  - Jeff Lynne played in Traveling Wilburys (1988-1991)  [Wikidata statement, no reference given]  (Q314358 -> Q332399)
+  - Jeff Lynne played in Electric Light Orchestra  [Wikidata statement, no reference given]  (Q314358 -> Q218255)
+  - Daft Punk sampled Electric Light Orchestra: 'Face to Face' uses 'Evil Woman'  [Wikidata statement, no reference given]  (Q185828 -> Q218255)
+{"found": true}
+
+>>> thread({"source": "Daft Punk", "target": "Johann Sebastian Bach", "lineage": true})
+{"found": false, "answer": "No documented thread from Daft Punk to Johann Sebastian Bach within 12 steps under these rules."}
+
+>>> cypher({"query": "CREATE (:Artist {name: 'Nobody'})"})
+{"error": "semantic error: WriteOnReadOnlyAccessDatabase: No write operations are allowed on this database. The database is in read-only mode on this Neo4j instance."}

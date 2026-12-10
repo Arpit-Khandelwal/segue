@@ -4,7 +4,9 @@ Pick any two musicians and Segue finds the chain of documented relationships bet
 
 **Try it with nothing to install: https://segue.arpitkhandelwal.com** (mirror: https://arpit-khandelwal.github.io/segue/)
 
-Relate, compiled to WebAssembly, runs the whole graph inside your browser tab. The same graph also ships in this repo as one file, [`segue.rl`](segue.rl), which you can open with the Relate CLI, Python, or an AI agent over MCP.
+Relate, compiled to WebAssembly, runs the whole graph inside your browser tab. The same graph also ships in this repo as one file, [`segue.rl`](segue.rl), which you can query from Python, the Relate CLI, or an AI agent through the [MCP server](#4-from-an-ai-agent-over-mcp) in this repo.
+
+Segue builds the *Music Genealogy* idea from [relate-ideas](https://github.com/jexp/relate-ideas): "is there a path from Bach to techno? Yes, and the query proves it."
 
 <!-- demo-gif -->
 
@@ -35,21 +37,24 @@ Two rules keep it honest:
 
 ## How it uses Relate
 
-- **Mode: single file** (`segue.rl`). The browser app loads an in-memory copy exported from that file.
-- **Why this mode:** the graph is a finished dataset that people should be able to pass around. A single `.rl` file is one artifact a judge, teacher or agent can download, query with the CLI or Python, and delete afterwards. In memory, it would vanish when the app stops. As a directory, it would be harder to hand to someone. The browser needs no persistence: it rebuilds the same graph in a few seconds from `graph.json`, which [`build_graph.py`](pipeline/build_graph.py) exports *from* `segue.rl`. So the CLI, Python and the browser all read the same graph.
+- **Mode: single file** (`segue.rl`). The Python CLI, the MCP server and CI open it directly, read-only. The browser app loads an in-memory copy exported from it.
+- **Why this mode:** the graph is a finished dataset that people should be able to pass around. A single `.rl` file is one artifact a judge, teacher or agent can download, query with the CLI or Python, and delete afterwards. In memory, it would vanish when the app stops. As a directory, it would be harder to hand to someone. The browser needs no persistence: it rebuilds the same graph in a few seconds from `graph.json`, which [`build_graph.py`](pipeline/build_graph.py) exports *from* `segue.rl`. So the CLI, Python and the browser all read the same graph. (Relate's WASM build 1.6.0 opens `opfs://` stores; opening a `.rl` file from bytes landed after that release, so the browser rebuilds from `graph.json` instead.)
 - **What the graph models:** 10,625 `:Artist` nodes (8,457 people and 2,168 bands) and 422 `:Genre` nodes. They're joined by 4,009 influence, 5,184 teacher, 6,098 band-membership and 99 sample relationships, plus 17,135 genre links and 415 sub-genre links. 8,664 artists carry a 24-dimension `sound` vector with a vector index on it. Every artist keeps its Wikidata ID (`qid`), so any node can be traced back to its source.
 
 What Relate does in each view:
 
 | View | Relate feature | Query |
 | --- | --- | --- |
-| Find a thread | `SHORTEST k` path selector over a **quantified path pattern** with an inline `WHERE` on every hop, so "Scenic route" (skip hub artists with more than 25 links) and "Cited sources only" apply to each step, not after the fact. "Line of descent only" flips the step pattern to a directed `(x)<-[:INFLUENCED_BY\|STUDENT_OF\|SAMPLED]-(y)`, so every step runs forward in time | [`threadQuery`](web/src/queries.ts) |
+| Find a thread | `SHORTEST k` path selector over a **quantified path pattern** with an inline `WHERE` on every hop, so "Scenic route" (skip hub artists with more than 25 links) and "Cited sources only" apply to each step, not after the fact. "Only stops born or formed before" adds `y.born < $before` per hop. Every rule lives inside the pattern, so it is applied during the search; a `WHERE` after `SHORTEST k` would drop chosen routes and return fewer than k. "Line of descent only" flips the step pattern to a directed `(x)<-[:INFLUENCED_BY\|STUDENT_OF\|SAMPLED]-(y)`, so every step runs forward in time | [`threadQuery`](web/src/queries.ts) |
 | Who shaped them / whom they shaped | Variable-length directed patterns `-[:INFLUENCED_BY\|STUDENT_OF]->{1,3}`, grouped by generation | [`ROOTS_QUERY`](web/src/queries.ts) |
 | Sounds like | `CREATE VECTOR INDEX` plus the `SEARCH` clause over a 24-dimension genre embedding, then a `SHORTEST 1` check: is the similar artist also *documented* as connected within 4 steps? | [`SOUNDS_LIKE_QUERY`](web/src/queries.ts) |
-| Cypher console | Any Cypher you type, run by Relate in a Web Worker in the tab | [`console.ts`](web/src/ui/console.ts) |
+| Cypher console | Any Cypher you type, run by Relate in a Web Worker under `execute(query, params, { readOnly: true })`, with an 8-second statement timeout and a Stop button that terminates the worker and starts a fresh one. "Edit this query" opens any answer's exact Cypher and parameters here | [`console.ts`](web/src/ui/console.ts) |
+| Agent tools | The same queries over MCP, against `segue.rl` opened with `read_only=True` | [`mcp_server.py`](pipeline/mcp_server.py) |
 | Terminal | The Python package (`relate-db`), in-process, against `segue.rl` | [`segue.py`](pipeline/segue.py) |
 
-The app shows the exact Cypher behind every answer, with Relate's timing, in the dark panel beside the results.
+The app shows the exact Cypher behind every answer, with the engine's own `elapsed_ms`, in the dark panel beside the results. "Edit this query in the console" opens it there with its parameters.
+
+In the browser, Segue follows the rules of Relate's own web integration ([relate-contrib](https://github.com/relatedb/relate-contrib)): the engine runs in a dedicated worker, the page renders while the graph loads, visitor-typed Cypher runs read-only with a statement timeout and a Stop control, and a stopped or crashed worker is replaced by a fresh one.
 
 ## Setup and run
 
@@ -89,19 +94,42 @@ cd web && npm install && npm run dev      # http://localhost:5173
 
 ### 3. With the Relate CLI
 
-```bash
-brew install relatedb/tap/relate          # or: curl -sSfL https://relatedb.ai/install.sh | bash
-relate -d segue.rl "MATCH (a:Artist {name: 'Kraftwerk'})<-[:INFLUENCED_BY]-(heir) RETURN heir.name LIMIT 10"
-relate query -d segue.rl                  # interactive shell
-```
+`segue.rl` is a standard Relate single-file store, so the [Relate CLI](https://relatedb.ai/) opens it as it is (see `relate --help` for the query and shell commands). Relate's own `relate serve --mcp` can also serve it to agents, as an alternative to the tool-shaped server below.
 
 ### 4. From an AI agent, over MCP
 
-```bash
-relate serve --database segue.rl --mcp 7475   # prints a token
+[`pipeline/mcp_server.py`](pipeline/mcp_server.py) serves `segue.rl` to any MCP host over stdio, with Relate running in-process and the store opened read-only. The repo's [`.mcp.json`](.mcp.json) registers it, so Claude Code picks it up when started in this folder. For Claude Desktop or Cursor, add:
+
+```json
+{ "mcpServers": { "segue": { "command": "uv", "args": ["--directory", "/path/to/segue", "run", "python", "pipeline/mcp_server.py"] } } }
 ```
 
-Point Claude Code, Cursor or any MCP host at `http://127.0.0.1:7475` with that token. Then ask something like "Build me a six-song radio segue from Nina Simone to Kendrick Lamar where every transition cites a source." The agent can write the same `SHORTEST` query this app uses.
+| Tool | What it answers |
+| --- | --- |
+| `thread(source, target, routes, scenic, cited_only, lineage, before_year)` | The shortest documented chain, with every hop's sentence, both Wikidata IDs and its source. Says so when there is none |
+| `roots(name)` | Who shaped an artist, by generation |
+| `sounds_like(name)` | Exact vector search over the genre embedding, plus whether a documented thread exists within 4 steps |
+| `find_artist(name)` | Name lookup when a label doesn't match |
+| `cypher(query, params)` | Any read-only Cypher. Writes are refused by Relate |
+
+Then ask: *"Build me a radio segue from Johann Sebastian Bach to Daft Punk where every transition cites its source."* [`examples/mcp_client.py`](examples/mcp_client.py) makes the same calls an agent would, over stdio. Its real output is in [`examples/mcp_client_output.txt`](examples/mcp_client_output.txt):
+
+```text
+>>> thread({"source": "Johann Sebastian Bach", "target": "Daft Punk", "cited_only": true})
+6 steps: Johann Sebastian Bach > The Beatles > George Harrison > Traveling Wilburys > Jeff Lynne > Electric Light Orchestra > Daft Punk
+  - Johann Sebastian Bach influenced The Beatles  [Paul McCartney: Many Years from Now]  (Q1299 -> Q1339)
+  - George Harrison played in The Beatles (1958-1970)  [Wikidata statement, no reference given]  (Q2643 -> Q1299)
+  ...
+  - Daft Punk sampled Electric Light Orchestra: 'Face to Face' uses 'Evil Woman'  [Wikidata statement, no reference given]  (Q185828 -> Q218255)
+
+>>> thread({"source": "Daft Punk", "target": "Johann Sebastian Bach", "lineage": true})
+{"found": false, "answer": "No documented thread from Daft Punk to Johann Sebastian Bach within 12 steps under these rules."}
+
+>>> cypher({"query": "CREATE (:Artist {name: 'Nobody'})"})
+{"error": "semantic error: WriteOnReadOnlyAccessDatabase: No write operations are allowed on this database. ..."}
+```
+
+An agent gets receipts it can quote, and a plain "no" when the graph has no answer, instead of a plausible guess.
 
 ### Rebuild the graph from Wikidata (optional)
 
@@ -110,8 +138,56 @@ Point Claude Code, Cursor or any MCP host at `http://127.0.0.1:7475` with that t
 ```bash
 uv run python pipeline/build_graph.py --export   # data/raw -> segue.rl -> web/public/graph.json
 uv run python pipeline/fetch_wikidata.py         # re-fetch data/raw from the Wikidata SPARQL endpoint (about 15 minutes)
-uv run pytest -q                                 # tests, including the thread query on a small Relate graph
+uv run pytest -q                                 # unit tests, plus the question set below against segue.rl
 ```
+
+## How the data got in
+
+```mermaid
+flowchart LR
+  W[Wikidata SPARQL] -->|"P737 P1066 P463 P527 P5707<br/>+ references"| R[data/raw/*.json]
+  R -->|"filter: music occupation or band,<br/>6+ Wikipedia editions,<br/>main connected component"| B[build_graph.py]
+  B -->|"constraints first,<br/>batched UNWIND, vector index"| S[(segue.rl)]
+  S -->|export| G[web/public/graph.json]
+  S --> P[segue.py CLI]
+  S --> M[mcp_server.py]
+  G --> X[Relate WASM in the browser]
+```
+
+| Stage | Count |
+| --- | --- |
+| Relationship statements fetched (influence 8,738, teacher 20,356, membership 62,926, band parts 43,794, samples 175) | 135,989 |
+| Entities seen in those statements | 100,321 |
+| ... in 6 or more Wikipedia editions | 29,094 |
+| ... with a music occupation, or a band, in the main connected component | **10,625 artists** |
+| Relationships kept, deduplicated per pair, cited version preferred | 15,390 artist-to-artist, 17,550 genre |
+
+The data model:
+
+```mermaid
+graph LR
+  A((Artist)) -- INFLUENCED_BY<br/>cite, url --> A
+  A -- STUDENT_OF<br/>cite, url --> A
+  A -- "MEMBER_OF<br/>start, end" --> A
+  A -- "SAMPLED<br/>track, sampledTrack" --> A
+  A -- PLAYS --> G((Genre))
+  G -- SUBGENRE_OF --> G
+```
+
+`Artist {qid, name, kind, born, died, country, desc, image, work, sitelinks, degree, sound: VECTOR<FLOAT32>(24)}`, unique on `qid`. `Genre {qid, name, artists}`.
+
+The fetcher identifies itself with a project User-Agent, stays within the query service's limit of five parallel queries, caches every batch so a rerun never asks twice, and backs off when the endpoint is busy.
+
+What went wrong on the way, and the fix:
+
+- **Big names were missing.** Beyoncé and Radiohead have no English label on Wikidata, only a multilingual (`mul`) one. The label pass now asks for `en,mul`.
+- **Empty citations counted as cited.** An empty `cite` string passed `IS NOT NULL`. Empty strings become `null` at build time.
+- **SPARQL timeouts.** The full queries timed out. They are split per property, cached per batch, and retried with backoff.
+- **"Scenic route" did nothing at first.** It skipped artists with 60+ links, but 99% of artists have 22 or fewer. The threshold is 25.
+
+## Tests and a fixed question set
+
+[`tests/expected/questions.json`](tests/expected/questions.json) holds questions with the answers `segue.rl` must give: a shortest thread, a cited-only thread, a line of descent, an era rule, and one **unanswerable** question (did Daft Punk shape Bach?) where the right answer is "no documented thread". [`tests/test_store.py`](tests/test_store.py) asks them through the MCP tool itself, and checks that the store refuses writes. CI runs them on every push.
 
 ## Where the data lives
 
@@ -123,6 +199,9 @@ Data comes from [Wikidata](https://www.wikidata.org/) under CC0. An artist is in
 
 ## Limits, stated plainly
 
+- Only 464 of the 4,009 influence relationships cite a source, and 1,016 of 5,184 teacher relationships do. Segue shows the rest as uncited rather than hiding them.
+- "Sounds like" is an exact top-k vector search over genre tags, not audio. It suggests and never counts as a documented step.
+- The era rule uses an artist's birth or founding year, not the date of the relationship.
 - Wikidata's coverage is uneven. Western classical, rock and hip-hop are well documented, while many scenes are thin. A missing thread means "not documented in Wikidata", not "not connected".
 - Most influence statements have no reference attached. Segue shows those as uncited, and the "Cited sources only" switch filters them out.
 - Sample data in Wikidata is sparse (a few hundred track-level statements).

@@ -947,3 +947,57 @@ main {
     transition: none !important;
   }
 }
+
+/* ---------- era rule, editable query, console parameters ---------- */
+
+.chk.era label {
+  cursor: pointer;
+}
+
+.chk input.year-input {
+  width: 4.6rem;
+  height: auto;
+  font: 600 var(--step--1) / 1 var(--mono);
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid var(--ink);
+  padding: 0.15rem 0.2rem;
+}
+
+.btn-on-ink {
+  margin-top: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.btn-on-ink:hover {
+  background: var(--pink);
+  color: var(--paper);
+}
+
+.cypher-params {
+  width: 100%;
+  font: 400 0.85rem / 1.4 var(--mono);
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid var(--ink);
+  padding: 0.4rem 0.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.console-actions .btn-small[hidden] {
+  display: none;
+}
+
+.params-label {
+  display: block;
+  margin-top: 1.4rem;
+}
+
+.about h3 {
+  margin: 2.4rem 0 0.4rem;
+  font: 700 var(--step-2, 1.9rem) / 1.05 var(--display);
+  letter-spacing: 0.01em;
+}
