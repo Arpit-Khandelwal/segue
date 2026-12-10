@@ -2,7 +2,7 @@
 
 Pick any two musicians and Segue finds the chain of documented relationships between them: who influenced whom, who taught whom, who played in which band, who sampled whom. Every step shows its source.
 
-**Try it with nothing to install: https://arpit-khandelwal.github.io/segue/**
+**Try it with nothing to install: https://segue.arpitkhandelwal.com** (mirror: https://arpit-khandelwal.github.io/segue/)
 
 Relate, compiled to WebAssembly, runs the whole graph inside your browser tab. The same graph also ships in this repo as one file, [`segue.rl`](segue.rl), which you can open with the Relate CLI, Python, or an AI agent over MCP.
 
@@ -55,7 +55,7 @@ The app shows the exact Cypher behind every answer, with Relate's timing, in the
 
 ### 1. In the browser (no install)
 
-Open **https://arpit-khandelwal.github.io/segue/**, wait a few seconds while Relate loads the graph, and pick two artists. Or click one of the example pairs.
+Open **https://segue.arpitkhandelwal.com**, wait a few seconds while Relate loads the graph, and pick two artists. Or click one of the example pairs.
 
 ### 2. On your machine
 
