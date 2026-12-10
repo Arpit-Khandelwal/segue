@@ -5,6 +5,7 @@
 
 import init, { RelateDb } from "@relate/relate-wasm";
 import wasmUrl from "@relate/relate-wasm/relate_bg.wasm?url";
+import { isWasmTrap } from "@relate/relate-wasm/trap.js";
 import type { WorkerRequest, WorkerResponse, GraphBundle } from "./types";
 
 const ctx = self as unknown as DedicatedWorkerGlobalScope;
@@ -144,7 +145,11 @@ ctx.onmessage = async (event: MessageEvent<WorkerRequest>) => {
       post({ kind: "result", id: msg.id, result });
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err);
-      post({ kind: "result", id: msg.id, result: { columns: [], rows: [], error: message, elapsedMs: 0 } });
+      // A trapped instance cannot be used again: tell the page to replace this worker.
+      const trapped = isWasmTrap(err);
+      const error = trapped ? `Relate stopped on this query (${message}). Reloading the graph in a fresh worker.` : message;
+      post({ kind: "result", id: msg.id, result: { columns: [], rows: [], error, elapsedMs: 0 } });
+      if (trapped) post({ kind: "trapped" });
     }
   }
 };

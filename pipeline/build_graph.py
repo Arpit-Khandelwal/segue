@@ -128,6 +128,19 @@ def cited(row: dict, labels: dict[str, str]) -> dict:
     return {"cite": label, "url": url}
 
 
+LIST_OF_STUDENTS = "list of students of "
+
+
+def wrong_list(cite: str, teacher: str) -> bool:
+    """True when a teacher statement cites a list of some *other* teacher's students.
+
+    Wikidata has 101 "student of Nadia Boulanger" statements whose reference is
+    "list of students of Frédéric Chopin" (Q723387). Shown as a source, that would
+    be a receipt that contradicts the step, so the step counts as uncited instead.
+    """
+    return cite.startswith(LIST_OF_STUDENTS) and cite[len(LIST_OF_STUDENTS):] != teacher
+
+
 def build_rels(artists: dict[str, dict]) -> list[dict]:
     """Documented artist-to-artist edges. One edge per (type, a, b); keep the best citation."""
     labels = source_labels()
@@ -146,8 +159,15 @@ def build_rels(artists: dict[str, dict]) -> list[dict]:
     for name in ("edges_influence_person", "edges_influence_group"):
         for row in load(name):
             add("INFLUENCED_BY", qid(row["a"]), qid(row["b"]), {"pid": "P737", **cited(row, labels)})
+    mismatched = 0
     for row in load("edges_student"):
-        add("STUDENT_OF", qid(row["a"]), qid(row["b"]), {"pid": "P1066", **cited(row, labels)})
+        ref = cited(row, labels)
+        teacher = artists.get(qid(row["b"]), {}).get("name", "")
+        if wrong_list(ref["cite"], teacher):
+            mismatched += 1
+            ref = {"cite": "", "url": ""}
+        add("STUDENT_OF", qid(row["a"]), qid(row["b"]), {"pid": "P1066", **ref})
+    print(f"dropped {mismatched} teacher references that cite another teacher's list of students")
     for name, pid in (("edges_member", "P463"), ("edges_haspart", "P527")):
         for row in load(name):
             add("MEMBER_OF", qid(row["a"]), qid(row["b"]), {

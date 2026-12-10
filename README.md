@@ -56,6 +56,18 @@ The app shows the exact Cypher behind every answer, with the engine's own `elaps
 
 In the browser, Segue follows the rules of Relate's own web integration ([relate-contrib](https://github.com/relatedb/relate-contrib)): the engine runs in a dedicated worker, the page renders while the graph loads, visitor-typed Cypher runs read-only with a statement timeout and a Stop control, and a stopped or crashed worker is replaced by a fresh one.
 
+## Why a graph, and why Relate
+
+Could plain code answer the same question? [`examples/baseline_without_graph.py`](examples/baseline_without_graph.py) loads the same data into Python dicts and finds a route with a hand-written breadth-first search, then times Relate on `segue.rl` for the same pairs (median of 7 runs, on a laptop):
+
+| Question | Hand-written BFS | Relate `SHORTEST 3` |
+| --- | --- | --- |
+| Bach to Daft Punk, any documented step | 1 route, 3 steps, 0.5 ms | 3 routes (3, 4, 4 steps), 0.4 ms |
+| Bach to Daft Punk, cited sources only | 1 route, 6 steps, 0.3 ms | 3 routes (6, 7, 7 steps), 0.7 ms |
+| Mozart to Björk, line of descent only | 1 route, 6 steps, 0.6 ms | 1 route (6 steps), 0.3 ms |
+
+Speed is not the difference: both answer in under a millisecond. What differs is where the rules live. The BFS is about 40 lines, returns a single route, and every rule (cited only, forward in time, the era limit, the hub filter) is an `if` inside the loop. Three alternative routes would need Yen's algorithm on top. In Relate each rule is one condition in the path pattern's `WHERE`, `SHORTEST 3` returns the alternatives, and the query is the same text in the browser, the Python CLI and the agent tools. Visitors can open it and change a rule in the console.
+
 ## Setup and run
 
 ### 1. In the browser (no install)
@@ -199,7 +211,8 @@ Data comes from [Wikidata](https://www.wikidata.org/) under CC0. An artist is in
 
 ## Limits, stated plainly
 
-- Only 464 of the 4,009 influence relationships cite a source, and 1,016 of 5,184 teacher relationships do. Segue shows the rest as uncited rather than hiding them.
+- Only 464 of the 4,009 influence relationships cite a source, and 920 of 5,184 teacher relationships do. Segue shows the rest as uncited rather than hiding them.
+- Wikidata is not always right about its own sources. 101 "student of Nadia Boulanger" statements give "list of students of Frédéric Chopin" as their reference. A receipt that contradicts its step is worse than none, so the build counts a teacher step as uncited when it cites another teacher's list of students.
 - "Sounds like" is an exact top-k vector search over genre tags, not audio. It suggests and never counts as a documented step.
 - The era rule uses an artist's birth or founding year, not the date of the relationship.
 - Wikidata's coverage is uneven. Western classical, rock and hip-hop are well documented, while many scenes are thin. A missing thread means "not documented in Wikidata", not "not connected".

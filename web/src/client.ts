@@ -37,7 +37,7 @@ export class GraphClient {
         else if (msg.kind === "result") {
           this.pending.get(msg.id)?.(msg.result);
           this.pending.delete(msg.id);
-        }
+        } else if (msg.kind === "trapped") void this.restart();
       };
       // A WebAssembly trap kills the worker: answer what was waiting and start a fresh one.
       worker.onerror = (e) => {

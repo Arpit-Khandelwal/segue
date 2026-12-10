@@ -58,7 +58,8 @@ export type WorkerResponse =
   | { kind: "progress"; stage: string; done: number; total: number }
   | { kind: "ready"; names: NameEntry[]; artists: number; rels: number }
   | { kind: "failed"; message: string }
-  | { kind: "result"; id: number; result: QueryResult };
+  | { kind: "result"; id: number; result: QueryResult }
+  | { kind: "trapped" };
 
 export interface ArtistCard {
   qid: string;

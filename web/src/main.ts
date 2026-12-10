@@ -14,8 +14,11 @@ const SCENIC_MAX_DEGREE = 25;
 const ROUTES = 3;
 
 /** Pairs offered as starting points; resolved by exact name once the graph loads. */
-const EXAMPLES: [string, string][] = [
+/** Example pairs. A third value turns on "Line of descent only" for that example. */
+const EXAMPLES: [string, string, boolean?][] = [
   ["Johann Sebastian Bach", "Daft Punk"],
+  ["Nadia Boulanger", "Björk"],
+  ["Wolfgang Amadeus Mozart", "Björk", true],
   ["Robert Johnson", "Radiohead"],
   ["Ravi Shankar", "Nirvana"],
   ["Nina Simone", "Kendrick Lamar"],
@@ -183,7 +186,7 @@ function openArtist(qid: string): void {
 
 function mountExamples(): void {
   const list = $("#examples");
-  for (const [a, b] of EXAMPLES) {
+  for (const [a, b, lineage = false] of EXAMPLES) {
     const from = byName.get(a);
     const to = byName.get(b);
     if (!from || !to) continue;
@@ -199,10 +202,11 @@ function mountExamples(): void {
             onclick: () => {
               fromPicker.set(from);
               toPicker.set(to);
+              ($("#opt-lineage") as HTMLInputElement).checked = lineage;
               void findThread();
             },
           },
-          `${a} to ${b}`,
+          lineage ? `${a} to ${b}, line of descent` : `${a} to ${b}`,
         ),
       ),
     );

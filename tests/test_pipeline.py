@@ -89,3 +89,9 @@ def test_lineage_only_walks_forward_in_time(tiny_db: relate.Connection) -> None:
     assert len(forward) == 1
     backward = list(tiny_db.execute(segue.thread_query(1, False, False, lineage=True), {"from": "Q3", "to": "Q1"}))
     assert backward == []
+
+
+def test_a_list_of_another_teachers_students_is_not_a_source() -> None:
+    assert bg.wrong_list("list of students of Frédéric Chopin", "Nadia Boulanger")
+    assert not bg.wrong_list("list of students of Frédéric Chopin", "Frédéric Chopin")
+    assert not bg.wrong_list("Grove Music Online", "Nadia Boulanger")
