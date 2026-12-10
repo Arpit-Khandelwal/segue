@@ -257,11 +257,16 @@ VECTOR_INDEX = (
     % EMBED_DIM
 )
 
+# `sourced` marks a step that passes "Cited sources only": an influence or teacher
+# statement with a reference, or a band membership or sample (a record in itself).
+# It is precomputed so the rule is an equality, `r.sourced = true`, which Relate
+# applies while it searches for shortest paths. The same rule written as
+# `r.cite IS NOT NULL OR type(r) IN [...]` took 2-3 s on Bach to Daft Punk.
 REL_PROPS = {
-    "INFLUENCED_BY": "{pid: r.pid, cite: r.cite, url: r.url, source: 'wikidata'}",
-    "STUDENT_OF": "{pid: r.pid, cite: r.cite, url: r.url, source: 'wikidata'}",
-    "MEMBER_OF": "{pid: r.pid, start: r.start, end: r.end, source: 'wikidata'}",
-    "SAMPLED": "{pid: r.pid, track: r.track, sampledTrack: r.sampledTrack, source: 'wikidata'}",
+    "INFLUENCED_BY": "{pid: r.pid, cite: r.cite, url: r.url, sourced: r.cite IS NOT NULL, source: 'wikidata'}",
+    "STUDENT_OF": "{pid: r.pid, cite: r.cite, url: r.url, sourced: r.cite IS NOT NULL, source: 'wikidata'}",
+    "MEMBER_OF": "{pid: r.pid, start: r.start, end: r.end, sourced: true, source: 'wikidata'}",
+    "SAMPLED": "{pid: r.pid, track: r.track, sampledTrack: r.sampledTrack, sourced: true, source: 'wikidata'}",
 }
 
 

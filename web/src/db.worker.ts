@@ -45,13 +45,13 @@ function inBatches<T>(rows: T[], size: number, fn: (chunk: T[]) => void): void {
 
 const REL_LOADERS: Record<string, string> = {
   INFLUENCED_BY:
-    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:INFLUENCED_BY {cite: r.c, url: r.u}]->(b)",
+    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:INFLUENCED_BY {cite: r.c, url: r.u, sourced: r.c IS NOT NULL}]->(b)",
   STUDENT_OF:
-    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:STUDENT_OF {cite: r.c, url: r.u}]->(b)",
+    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:STUDENT_OF {cite: r.c, url: r.u, sourced: r.c IS NOT NULL}]->(b)",
   MEMBER_OF:
-    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:MEMBER_OF {start: r.s, end: r.e}]->(b)",
+    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:MEMBER_OF {start: r.s, end: r.e, sourced: true}]->(b)",
   SAMPLED:
-    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:SAMPLED {track: r.k, sampledTrack: r.m}]->(b)",
+    "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (b:Artist {qid: r.b}) CREATE (a)-[:SAMPLED {track: r.k, sampledTrack: r.m, sourced: true}]->(b)",
   PLAYS:
     "UNWIND $rows AS r MATCH (a:Artist {qid: r.a}), (g:Genre {qid: r.b}) CREATE (a)-[:PLAYS]->(g)",
   SUBGENRE_OF:

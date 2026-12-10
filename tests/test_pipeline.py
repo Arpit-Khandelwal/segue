@@ -44,7 +44,7 @@ def test_thread_query_adds_rules_only_when_asked() -> None:
     assert "WHERE" not in plain.split("MATCH p")[1].split("RETURN")[0]
     strict = segue.thread_query(3, scenic=True, cited=True)
     assert "SHORTEST 3" in strict
-    assert "$maxDegree" in strict and "r.cite IS NOT NULL" in strict
+    assert "$maxDegree" in strict and "r.sourced = true" in strict
 
 
 def test_describe_reads_in_thread_order() -> None:
@@ -62,9 +62,9 @@ def tiny_db() -> relate.Connection:
                (kw:Artist {qid: 'Q2', name: 'Kraftwerk', degree: 3}),
                (dp:Artist {qid: 'Q3', name: 'Daft Punk', degree: 1}),
                (hub:Artist {qid: 'Q4', name: 'Hub', degree: 500}),
-               (kw)-[:INFLUENCED_BY {cite: 'AllMusic'}]->(bach),
-               (dp)-[:INFLUENCED_BY {cite: 'AllMusic'}]->(kw),
-               (dp)-[:INFLUENCED_BY]->(hub), (hub)-[:INFLUENCED_BY]->(bach)
+               (kw)-[:INFLUENCED_BY {cite: 'AllMusic', sourced: true}]->(bach),
+               (dp)-[:INFLUENCED_BY {cite: 'AllMusic', sourced: true}]->(kw),
+               (dp)-[:INFLUENCED_BY {sourced: false}]->(hub), (hub)-[:INFLUENCED_BY {sourced: false}]->(bach)
         """
     )
     return db

@@ -38,7 +38,7 @@ export function threadQuery(opts: ThreadOptions): string {
   const rules: string[] = [];
   if (opts.maxDegree !== null) rules.push("(y.degree <= $maxDegree OR y.qid = $to)");
   if (opts.before !== null) rules.push("(y.born < $before OR y.qid = $to)");
-  if (opts.citedOnly) rules.push("(r.cite IS NOT NULL OR type(r) IN ['MEMBER_OF', 'SAMPLED'])");
+  if (opts.citedOnly) rules.push("r.sourced = true");
   const where = rules.length ? ` WHERE ${rules.join(" AND ")}` : "";
   return `MATCH (a:Artist {qid: $from}), (b:Artist {qid: $to})
 MATCH p = SHORTEST ${opts.routes}

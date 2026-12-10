@@ -67,7 +67,7 @@ def thread_query(routes: int, scenic: bool, cited: bool, lineage: bool = False, 
     if before:
         rules.append("(y.born < $before OR y.qid = $to)")
     if cited:
-        rules.append("(r.cite IS NOT NULL OR type(r) IN ['MEMBER_OF', 'SAMPLED'])")
+        rules.append("r.sourced = true")
     where = f" WHERE {' AND '.join(rules)}" if rules else ""
     return f"""
 MATCH (a:Artist {{qid: $from}}), (b:Artist {{qid: $to}})
