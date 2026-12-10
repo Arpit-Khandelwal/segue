@@ -4,9 +4,10 @@ import { EDGE_TYPES, GENRE_DESTINATIONS, genreThreadQuery, threadQuery, type Edg
 import type { NameEntry, Thread } from "./types";
 import { $, h, clear } from "./ui/dom";
 import { createPicker, type Picker } from "./ui/picker";
-import { renderThread, setListText, threadSummary } from "./ui/thread";
+import { evidence, renderThread, setListText, threadSummary } from "./ui/thread";
 import { renderArtist } from "./ui/artist";
 import { mountConsole, type ConsoleHandle } from "./ui/console";
+import { installGlobalTelemetry, sinceStart, track } from "./telemetry";
 
 // Absolute, because the worker resolves relative URLs against its own script.
 const GRAPH_URL = new URL(`${import.meta.env.BASE_URL}graph.json`, location.href).href;
@@ -40,6 +41,10 @@ let toPicker: Picker;
 let routes: Thread[] = [];
 let consoleHandle: ConsoleHandle | null = null;
 let lastQuery: { query: string; params?: Record<string, unknown> } | null = null;
+/** Where the next thread request came from, for analytics. */
+type Origin = "form" | "example" | "opening" | "link" | "artist";
+let nextOrigin: Origin = "form";
+let answered = false;
 
 function readOptions(): ThreadOptions {
   const types = EDGE_TYPES.map((e) => e.type).filter(
@@ -70,6 +75,7 @@ function showQuery(title: string, query: string, ms: number, params?: Record<str
 }
 
 function selectTab(id: string): void {
+  track("tab_view", { tab: id });
   document.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((t) => {
     const on = t.dataset.tab === id;
     t.setAttribute("aria-selected", String(on));
@@ -92,7 +98,10 @@ function showRoute(index: number): void {
           role: "tab",
           class: i === index ? "route-tab is-on" : "route-tab",
           "aria-selected": String(i === index),
-          onclick: () => showRoute(i),
+          onclick: () => {
+            track("route_switch", { route: i + 1, steps: r.rels.length });
+            showRoute(i);
+          },
         },
         `Route ${i + 1}`,
         h("span", { class: "route-len" }, `${r.rels.length} steps`),
@@ -115,8 +124,10 @@ function showRoute(index: number): void {
             try {
               await navigator.clipboard.writeText(`${setListText(thread)}\n\n${location.href}`);
               btn.textContent = "Copied set list";
+              track("set_list_copy", { steps: thread.rels.length, to_genre: Boolean(thread.genre) });
             } catch {
               btn.textContent = "Copy failed: select the text instead";
+              track("set_list_copy_failed");
             }
           },
         },
@@ -128,12 +139,15 @@ function showRoute(index: number): void {
 }
 
 async function findThread(scroll = true): Promise<void> {
+  const origin = nextOrigin;
+  nextOrigin = "form";
   const from = fromPicker.value();
   const to = toPicker.value();
   const out = $("#thread-out");
   if (!from || !to) {
     clear(out);
     out.append(h("p", { class: "error" }, "Pick both artists from the suggestions, then find the thread."));
+    track("thread_incomplete", { missing: !from ? "from" : "to", typed: ($(!from ? "#from" : "#to") as HTMLInputElement).value });
     (!from ? fromPicker : toPicker).focus();
     return;
   }
@@ -157,6 +171,21 @@ async function findThread(scroll = true): Promise<void> {
   clear(out);
   out.append(h("p", { class: "muted" }, "Walking the graph…"));
   const result = await client.query(query, params);
+  const asked = {
+    origin,
+    from_qid: from.qid,
+    from_name: from.name,
+    to_qid: to.qid,
+    to_name: to.name,
+    to_kind: to.kind,
+    types: opts.types.length,
+    scenic: opts.maxDegree !== null,
+    no_uncited: opts.citedOnly,
+    lineage: opts.lineage,
+    before: opts.before,
+    engine_ms: result.elapsedMs,
+    round_trip_ms: result.roundTripMs,
+  };
   showQuery(
     toGenre ? `The thread to a genre: shortest paths to its ${GENRE_DESTINATIONS} best-known artists` : "The thread: shortest documented paths",
     query,
@@ -166,9 +195,11 @@ async function findThread(scroll = true): Promise<void> {
   clear(out);
   if (result.error) {
     out.append(h("p", { class: "error" }, `Relate could not run this query: ${result.error}`));
+    track("thread_error", { ...asked, error: result.error });
     return;
   }
   routes = result.rows as unknown as Thread[];
+  if (!routes.length) track("thread_none", asked);
   if (!routes.length) {
     const what = toGenre ? `an artist who plays ${to.name}` : to.name;
     out.append(
@@ -182,11 +213,26 @@ async function findThread(scroll = true): Promise<void> {
     );
     return;
   }
+  const best = evidence(routes[0]);
+  track("thread_found", {
+    ...asked,
+    routes: routes.length,
+    steps: routes[0].rels.length,
+    cited: best.cited,
+    records: best.records,
+    uncited: best.uncited,
+    via: routes[0].nodes[routes[0].nodes.length - 1]?.name,
+  });
+  if (!answered) {
+    answered = true;
+    track("first_answer", { ms_since_load: sinceStart(), origin });
+  }
   showRoute(0);
   if (scroll) $("#results").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
 }
 
 function openArtist(qid: string): void {
+  track("artist_open", { qid, name: byQid.get(qid)?.name });
   const dialog = $("#artist-dialog") as HTMLDialogElement;
   const body = $("#artist-body");
   if (!dialog.open) dialog.showModal();
@@ -195,6 +241,7 @@ function openArtist(qid: string): void {
     threadFrom: (q) => {
       const entry = byQid.get(q);
       if (entry) fromPicker.set(entry);
+      track("artist_start_thread", { qid, name: entry?.name });
       dialog.close();
       toPicker.focus();
     },
@@ -208,9 +255,11 @@ function resolveExample(example: (typeof EXAMPLES)[number]): { from: NameEntry; 
   return from && to ? { from, to } : null;
 }
 
-function runExample(example: (typeof EXAMPLES)[number], scroll = true): void {
+function runExample(example: (typeof EXAMPLES)[number], scroll = true, origin: Origin = "example"): void {
   const pair = resolveExample(example);
   if (!pair) return;
+  if (origin === "example") track("example_click", { from: example.from, to: example.to, lineage: example.lineage });
+  nextOrigin = origin;
   fromPicker.set(pair.from);
   toPicker.set(pair.to);
   ($("#opt-lineage") as HTMLInputElement).checked = example.lineage ?? false;
@@ -234,6 +283,7 @@ function mountTabs(): void {
   );
   $("#query-edit").addEventListener("click", () => {
     if (!lastQuery || !consoleHandle) return;
+    track("query_edit_open", { title: $("#query-title").textContent });
     ($("#artist-dialog") as HTMLDialogElement).close();
     selectTab("console");
     consoleHandle.load(lastQuery.query, lastQuery.params);
@@ -250,6 +300,13 @@ async function boot(): Promise<void> {
       bar.style.transform = `scaleX(${total ? done / total : 0})`;
     });
     client.onProgress = () => undefined; // genre loading continues quietly in the worker
+    track("graph_loaded", {
+      ms_since_load: sinceStart(),
+      artists,
+      rels,
+      cores: navigator.hardwareConcurrency,
+      memory_gb: (navigator as Navigator & { deviceMemory?: number }).deviceMemory,
+    });
     for (const entry of names) {
       byQid.set(entry.qid, entry);
       if (!byName.has(entry.name)) byName.set(entry.name, entry);
@@ -261,8 +318,14 @@ async function boot(): Promise<void> {
     $("#load").hidden = true;
     $("#app").removeAttribute("aria-busy");
     $("#graph-size").textContent = `${artists.toLocaleString()} artists and bands, ${rels.toLocaleString()} relationships`;
-    fromPicker = createPicker($("#from") as HTMLInputElement, names, () => toPicker.focus());
-    toPicker = createPicker($("#to") as HTMLInputElement, names, () => void findThread(), genres);
+    fromPicker = createPicker($("#from") as HTMLInputElement, names, (e) => {
+      track("pick", { field: "from", qid: e.qid, name: e.name, kind: e.kind });
+      toPicker.focus();
+    });
+    toPicker = createPicker($("#to") as HTMLInputElement, names, (e) => {
+      track("pick", { field: "to", qid: e.qid, name: e.name, kind: e.kind });
+      void findThread();
+    }, genres);
     mountExamples();
     consoleHandle = mountConsole(client, $("#console"));
 
@@ -272,12 +335,15 @@ async function boot(): Promise<void> {
     if (from && to) {
       fromPicker.set(from);
       toPicker.set(to);
+      nextOrigin = "link";
+      track("shared_link_open", { from: from.name, to: to.name });
       void findThread();
     } else {
       // A first visit opens on the question Segue was built to answer, without scrolling the page.
-      runExample(OPENING, false);
+      runExample(OPENING, false, "opening");
     }
   } catch (err) {
+    track("graph_load_failed", { message: err instanceof Error ? err.message : String(err), ms_since_load: sinceStart() });
     stage.textContent = `The graph did not load: ${err instanceof Error ? err.message : String(err)}. Reload the page to try again.`;
     stage.classList.add("error");
   }
@@ -287,6 +353,12 @@ $("#thread-form").addEventListener("submit", (e) => {
   e.preventDefault();
   void findThread();
 });
+document.querySelectorAll<HTMLInputElement>(".rules input").forEach((input) =>
+  input.addEventListener("change", () =>
+    track("rule_toggle", { rule: input.id, on: input.type === "checkbox" ? input.checked : null, value: input.type === "number" ? Number(input.value) : null }),
+  ),
+);
 $("#artist-close").addEventListener("click", () => ($("#artist-dialog") as HTMLDialogElement).close());
+installGlobalTelemetry();
 mountTabs();
 void boot();

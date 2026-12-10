@@ -270,6 +270,10 @@ What went wrong on the way, and the fix:
 
 [`tests/expected/questions.json`](tests/expected/questions.json) holds nine questions with the answers `segue.rl` must give: Bach to techno, a shortest thread, a thread with no uncited claims, two lines of descent, a teacher chain, an era rule, forgiving names ("beatles" to "Beyonce"), and one **unanswerable** question (did Daft Punk shape Bach?) where the right answer is "no documented thread". [`tests/test_store.py`](tests/test_store.py) asks them through the MCP tool itself, and checks that the store refuses writes, that no source is a bare ID or Wikipedia, and that no membership ends before it starts. CI runs them on every push, and the site only deploys when they pass.
 
+## What the live site records
+
+Queries run in the visitor's tab and never leave it. The live site sends usage events to Google Analytics 4 and Cloudflare Web Analytics, so I can see what people ask: artists and genres picked, which rules were on, steps and evidence counts per thread, Relate's `elapsed_ms`, clicks on examples, sources and listen links, console runs (length and outcome only, never the query text), worker restarts and errors. All of it is in [`web/src/telemetry.ts`](web/src/telemetry.ts) and its callers. The Python CLI, the MCP server and the tests send nothing.
+
 ## Where the data lives
 
 - **[`segue.rl`](segue.rl)**: the persistent Relate store. One file, committed to this repo.

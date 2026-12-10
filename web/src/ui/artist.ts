@@ -11,6 +11,7 @@ import {
 import type { ArtistCard } from "../types";
 import { h, clear, commonsThumb, lifespan, listenUrl, plainDesc, wikidataUrl } from "./dom";
 import { EDGE_CLASS } from "./thread";
+import { track } from "../telemetry";
 
 interface Neighbour {
   qid: string;
@@ -173,6 +174,16 @@ export async function renderArtist(client: GraphClient, qid: string, target: HTM
   ]);
   clear(target);
   const row = info.rows[0];
+  track("artist_loaded", {
+    qid,
+    name: (row?.artist as ArtistCard | undefined)?.name,
+    neighbours: nbrs.rows.length,
+    root_generations: roots.rows.length,
+    branch_generations: branches.rows.length,
+    similar: similar.rows.length,
+    similar_connected: similar.rows.filter((r) => r.hops != null).length,
+    engine_ms: info.elapsedMs + nbrs.elapsedMs + roots.elapsedMs + branches.elapsedMs + similar.elapsedMs,
+  });
   if (info.error || !row) {
     target.append(h("p", { class: "error" }, info.error ?? "This artist is not in the graph."));
     return;

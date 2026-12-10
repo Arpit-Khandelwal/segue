@@ -1,4 +1,5 @@
 import type { NameEntry, QueryResult, WorkerResponse } from "./types";
+import { track } from "./telemetry";
 
 type Progress = (stage: string, done: number, total: number) => void;
 type Loaded = { names: NameEntry[]; genres: NameEntry[]; artists: number; rels: number };
@@ -37,11 +38,15 @@ export class GraphClient {
         else if (msg.kind === "result") {
           this.pending.get(msg.id)?.(msg.result);
           this.pending.delete(msg.id);
-        } else if (msg.kind === "trapped") void this.restart();
+        } else if (msg.kind === "trapped") {
+          track("engine_trap");
+          void this.restart();
+        }
       };
       // A WebAssembly trap kills the worker: answer what was waiting and start a fresh one.
       worker.onerror = (e) => {
         e.preventDefault();
+        track("worker_error", { message: e.message });
         reject(new Error(e.message || "The graph worker stopped."));
         this.restart();
       };
@@ -51,6 +56,7 @@ export class GraphClient {
 
   /** Terminate the worker mid-query (the only way to stop WebAssembly) and reload. */
   restart(): Promise<Loaded> {
+    track("worker_restart", { pending: this.pending.size });
     this.worker?.terminate();
     for (const resolve of this.pending.values()) resolve(STOPPED);
     this.pending.clear();

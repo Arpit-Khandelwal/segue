@@ -79,7 +79,7 @@
           </div>
           <aside class="query-card" aria-label="The query Relate ran">
             <h2 id="query-title" class="query-title">The Cypher behind each answer</h2>
-            <pre id="query-text" class="query-text">Every view here is one Cypher query, run by Relate compiled to WebAssembly in this tab. No server is involved.</pre>
+            <pre id="query-text" class="query-text">Every view here is one Cypher query, run by Relate compiled to WebAssembly in this tab. Queries never leave your browser.</pre>
             <p id="query-params" class="query-meta"></p>
             <p id="query-time" class="query-meta"></p>
             <button type="button" id="query-edit" class="btn-small btn-on-ink" hidden>Edit this query in the console</button>
@@ -104,6 +104,8 @@
         <p>Segue builds the <em>Music Genealogy</em> idea from <a href="https://github.com/jexp/relate-ideas">relate-ideas</a>: “is there a path from Bach to techno? Yes, and the query proves it.” Every answer here is a query you can read, change and run again: press “Edit this query in the console” under any result.</p>
         <h3>Use it from an AI agent</h3>
         <p>The same graph ships as one file, <code>segue.rl</code>, in the <a href="https://github.com/Arpit-Khandelwal/segue">repository</a>. Its MCP server opens that file read-only and gives an agent five tools: <code>thread</code>, <code>roots</code>, <code>sounds_like</code>, <code>find_artist</code> and read-only <code>cypher</code>. Each hop comes back with both Wikidata IDs and its source, and a question with no documented answer gets a plain “no documented thread”, so the agent has nothing to make up.</p>
+        <h3>What this site records</h3>
+        <p>Queries run in your tab and never leave it. To learn what people ask, the site sends usage events to Google Analytics and Cloudflare Web Analytics: which artists and genres you pick, which rules are on, how many steps a thread has and how long Relate took, clicks on examples, sources and listen links, and errors. Text typed into the Cypher console is never sent, only its length and whether it ran. The <code>segue.rl</code> tools in the repository (the Python CLI and the MCP server) send nothing.</p>
         <h3>How the data got in</h3>
         <p>136,000 relationship statements from the Wikidata SPARQL endpoint, filtered to 10,625 musicians and bands that appear in at least six Wikipedia editions and sit in one connected graph. Constraints first, then batched writes into Relate, then a vector index. The repository has the raw query results, so the whole build reruns offline.</p>
       </section>

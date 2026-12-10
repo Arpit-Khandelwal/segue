@@ -1,6 +1,7 @@
 import type { GraphClient } from "../client";
 import { CONSOLE_EXAMPLES } from "../queries";
 import { h, clear } from "./dom";
+import { track } from "../telemetry";
 
 const MAX_ROWS = 200;
 
@@ -59,17 +60,28 @@ export function mountConsole(client: GraphClient, root: HTMLElement): ConsoleHan
     stopBtn.hidden = false;
     // Visitor-typed Cypher runs read-only: Relate refuses any write instead of applying it.
     const result = await client.query(editor.value, params, true);
+    // The query text stays in the tab: only its size, shape and outcome are recorded.
+    const shape = {
+      length: editor.value.length,
+      has_params: Boolean(paramsInput.value.trim()),
+      shortest: /\bSHORTEST\b/i.test(editor.value),
+      vector_search: /\bSEARCH\b/i.test(editor.value),
+      engine_ms: result.elapsedMs,
+    };
     runBtn.disabled = false;
     stopBtn.hidden = true;
     clear(output);
     if (result.error) {
       status.textContent = "";
       const readOnly = /read access mode/i.test(result.error);
+      const kind = readOnly || /read.?only/i.test(result.error) ? "write_refused" : /timed? ?out|timeout/i.test(result.error) ? "timeout" : /Stopped/.test(result.error) ? "stopped" : /syntax|semantic/i.test(result.error) ? "invalid" : "other";
+      track("console_run", { ...shape, outcome: kind });
       output.append(
         h("pre", { class: "error" }, readOnly ? `This console is read-only, so Relate refused the write.\n${result.error}` : result.error),
       );
       return;
     }
+    track("console_run", { ...shape, outcome: "rows", rows: result.rows.length });
     const rows = result.rows.slice(0, MAX_ROWS);
     const cols = result.columns ?? Object.keys(rows[0] ?? {});
     const split = result.planMs != null && result.executeMs != null ? ` (plan ${result.planMs.toFixed(1)}, execute ${result.executeMs.toFixed(1)})` : "";
@@ -129,6 +141,7 @@ export function mountConsole(client: GraphClient, root: HTMLElement): ConsoleHan
                   type: "button",
                   class: "linkish",
                   onclick: () => {
+                    track("console_example", { label: ex.label });
                     editor.value = ex.query;
                     paramsInput.value = "";
                     void run();
@@ -146,6 +159,7 @@ export function mountConsole(client: GraphClient, root: HTMLElement): ConsoleHan
   runBtn.addEventListener("click", () => void run());
   stopBtn.addEventListener("click", () => {
     status.textContent = "Stopping…";
+    track("console_stop");
     void client.restart().then(() => {
       status.textContent = "Stopped. The graph is reloaded and ready.";
     });
