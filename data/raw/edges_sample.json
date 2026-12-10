@@ -1,0 +1,1402 @@
+[
+{
+"w1": "http://www.wikidata.org/entity/Q5428425",
+"w2": "http://www.wikidata.org/entity/Q3061621",
+"a": "http://www.wikidata.org/entity/Q185828",
+"b": "http://www.wikidata.org/entity/Q218255",
+"w1Label": "Face to Face",
+"w2Label": "Evil Woman"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q17505379",
+"w2": "http://www.wikidata.org/entity/Q17045086",
+"a": "http://www.wikidata.org/entity/Q2121062",
+"b": "http://www.wikidata.org/entity/Q1440195",
+"w1Label": "Wanderlust",
+"w2Label": "Precious Little Diamond"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q5977272",
+"w2": "http://www.wikidata.org/entity/Q7997905",
+"a": "http://www.wikidata.org/entity/Q1535899",
+"b": "http://www.wikidata.org/entity/Q1103063",
+"w1Label": "I Got 5 On It",
+"w2Label": "Why You Treat Me So Bad"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q112838671",
+"w2": "http://www.wikidata.org/entity/Q1655199",
+"a": "http://www.wikidata.org/entity/Q26703294",
+"b": "http://www.wikidata.org/entity/Q714",
+"w1Label": "I Just Called",
+"w2Label": "I Just Called to Say I Love You"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72287323",
+"w2": "http://www.wikidata.org/entity/Q72274959",
+"a": "http://www.wikidata.org/entity/Q5228987",
+"b": "http://www.wikidata.org/entity/Q644975",
+"w1Label": "Keep Ya Head Up",
+"w2Label": "Be Alright"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2227079",
+"w2": "http://www.wikidata.org/entity/Q3553704",
+"a": "http://www.wikidata.org/entity/Q155141",
+"b": "http://www.wikidata.org/entity/Q314397",
+"w1Label": "Call on Me",
+"w2Label": "Valerie"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q7566424",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q892968",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "South Bronx",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1110639",
+"w2": "http://www.wikidata.org/entity/Q28452714",
+"a": "http://www.wikidata.org/entity/Q247658",
+"b": "http://www.wikidata.org/entity/Q229498",
+"w1Label": "Music Sounds Better with You",
+"w2Label": "Fate"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72400222",
+"w2": "http://www.wikidata.org/entity/Q72388293",
+"a": "http://www.wikidata.org/entity/Q19515588",
+"b": "http://www.wikidata.org/entity/Q709454",
+"w1Label": "I Wonder if Heaven Got a Ghetto (hip-hop version)",
+"w2Label": "Do It Roger"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q65091048",
+"w2": "http://www.wikidata.org/entity/Q65658996",
+"a": "http://www.wikidata.org/entity/Q5608",
+"b": "http://www.wikidata.org/entity/Q130798",
+"w1Label": "Greatest",
+"w2Label": "Humble"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q7539948",
+"w2": "http://www.wikidata.org/entity/Q65619882",
+"a": "http://www.wikidata.org/entity/Q3290978",
+"b": "http://www.wikidata.org/entity/Q467933",
+"w1Label": "Sleepwalking",
+"w2Label": "Have You Seen Her"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74101003",
+"w2": "http://www.wikidata.org/entity/Q74099134",
+"a": "http://www.wikidata.org/entity/Q6078",
+"b": "http://www.wikidata.org/entity/Q3197776",
+"w1Label": "California Love (remix)",
+"w2Label": "Intimate Connection"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q3215984",
+"w2": "http://www.wikidata.org/entity/Q7565049",
+"a": "http://www.wikidata.org/entity/Q1425262",
+"b": "http://www.wikidata.org/entity/Q516712",
+"w1Label": "Lady (Hear Me Tonight)",
+"w2Label": "Soup for One"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q110732545",
+"w2": "http://www.wikidata.org/entity/Q7093230",
+"a": "http://www.wikidata.org/entity/Q71333263",
+"b": "http://www.wikidata.org/entity/Q125121",
+"w1Label": "Surround Sound",
+"w2Label": "One Step Ahead"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74107953",
+"a": "http://www.wikidata.org/entity/Q6078",
+"b": "http://www.wikidata.org/entity/Q644975",
+"w1Label": "California Love",
+"w2Label": "Dance Floor"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q60749726",
+"w2": "http://www.wikidata.org/entity/Q2575429",
+"a": "http://www.wikidata.org/entity/Q2808",
+"b": "http://www.wikidata.org/entity/Q2808",
+"w1Label": "Good Morning to the Night",
+"w2Label": "Philadelphia Freedom"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74101003",
+"w2": "http://www.wikidata.org/entity/Q74065157",
+"a": "http://www.wikidata.org/entity/Q6078",
+"b": "http://www.wikidata.org/entity/Q709454",
+"w1Label": "California Love (remix)",
+"w2Label": "So Ruff, So Tuff"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q5977272",
+"w2": "http://www.wikidata.org/entity/Q7997905",
+"a": "http://www.wikidata.org/entity/Q6832553",
+"b": "http://www.wikidata.org/entity/Q1103063",
+"w1Label": "I Got 5 On It",
+"w2Label": "Why You Treat Me So Bad"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q7560103",
+"w2": "http://www.wikidata.org/entity/Q56045270",
+"a": "http://www.wikidata.org/entity/Q2036827",
+"b": "http://www.wikidata.org/entity/Q636",
+"w1Label": "Something Good",
+"w2Label": "Cloudbusting"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1629508",
+"w2": "http://www.wikidata.org/entity/Q7335883",
+"a": "http://www.wikidata.org/entity/Q179157",
+"b": "http://www.wikidata.org/entity/Q344822",
+"w1Label": "Hypnotize",
+"w2Label": "Rise"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q65091048",
+"w2": "http://www.wikidata.org/entity/Q65659086",
+"a": "http://www.wikidata.org/entity/Q5608",
+"b": "http://www.wikidata.org/entity/Q27671080",
+"w1Label": "Greatest",
+"w2Label": "Wokeuplikethis*"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q942781",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q130311",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "Freedom! '90",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q5976079",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q193982",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "I Am Stretched on Your Grave",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q140570003",
+"w2": "http://www.wikidata.org/entity/Q4049801",
+"a": "http://www.wikidata.org/entity/Q5306476",
+"b": "http://www.wikidata.org/entity/Q130262567",
+"w1Label": "My Definition of a Boombastic Jazz Style",
+"w2Label": "Soul Bossa Nova"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74026510",
+"w2": "http://www.wikidata.org/entity/Q74040133",
+"a": "http://www.wikidata.org/entity/Q1282543",
+"b": "http://www.wikidata.org/entity/Q193645",
+"w1Label": "How Do U Want It",
+"w2Label": "Body Heat"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1982366",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q209182",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "Fight the Power",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q133054997",
+"w2": "http://www.wikidata.org/entity/Q1995194",
+"a": "http://www.wikidata.org/entity/Q106629186",
+"b": "http://www.wikidata.org/entity/Q235182",
+"w1Label": "Anxiety",
+"w2Label": "Somebody That I Used to Know"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q3614034",
+"w2": "http://www.wikidata.org/entity/Q72928288",
+"a": "http://www.wikidata.org/entity/Q158175",
+"b": "http://www.wikidata.org/entity/Q15920",
+"w1Label": "American Bad Ass",
+"w2Label": "Sad but True"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q6930064",
+"w2": "http://www.wikidata.org/entity/Q7093230",
+"a": "http://www.wikidata.org/entity/Q38875",
+"b": "http://www.wikidata.org/entity/Q125121",
+"w1Label": "Ms. Fat Booty",
+"w2Label": "One Step Ahead"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q7617113",
+"w2": "http://www.wikidata.org/entity/Q112623527",
+"a": "http://www.wikidata.org/entity/Q1077266",
+"b": "http://www.wikidata.org/entity/Q2373269",
+"w1Label": "Still Not a Player",
+"w2Label": "A Little Bit Of Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74050837",
+"a": "http://www.wikidata.org/entity/Q6078",
+"b": "http://www.wikidata.org/entity/Q190076",
+"w1Label": "California Love",
+"w2Label": "Woman to Woman"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q56612230",
+"w2": "http://www.wikidata.org/entity/Q112892636",
+"a": "http://www.wikidata.org/entity/Q41076",
+"b": "http://www.wikidata.org/entity/Q21084",
+"w1Label": "GTFO",
+"w2Label": "Goodbye to a World"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74101003",
+"w2": "http://www.wikidata.org/entity/Q74099134",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q3197776",
+"w1Label": "California Love (remix)",
+"w2Label": "Intimate Connection"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q597783",
+"w2": "http://www.wikidata.org/entity/Q2454593",
+"a": "http://www.wikidata.org/entity/Q295923",
+"b": "http://www.wikidata.org/entity/Q248207",
+"w1Label": "U Can't Touch This",
+"w2Label": "Super Freak"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q16997407",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q554168",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "It's a Demo",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q54805365",
+"w2": "http://www.wikidata.org/entity/Q5977953",
+"a": "http://www.wikidata.org/entity/Q966845",
+"b": "http://www.wikidata.org/entity/Q3376398",
+"w1Label": "I Like It",
+"w2Label": "I Like It Like That"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74101003",
+"w2": "http://www.wikidata.org/entity/Q74065157",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q709454",
+"w1Label": "California Love (remix)",
+"w2Label": "So Ruff, So Tuff"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q133054997",
+"w2": "http://www.wikidata.org/entity/Q1995194",
+"a": "http://www.wikidata.org/entity/Q106629186",
+"b": "http://www.wikidata.org/entity/Q486825",
+"w1Label": "Anxiety",
+"w2Label": "Somebody That I Used to Know"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q3737445",
+"w2": "http://www.wikidata.org/entity/Q73606849",
+"a": "http://www.wikidata.org/entity/Q216856",
+"b": "http://www.wikidata.org/entity/Q478168",
+"w1Label": "Straight Outta Compton",
+"w2Label": "Amen, Brother"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q110732545",
+"w2": "http://www.wikidata.org/entity/Q7093230",
+"a": "http://www.wikidata.org/entity/Q25095399",
+"b": "http://www.wikidata.org/entity/Q125121",
+"w1Label": "Surround Sound",
+"w2Label": "One Step Ahead"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q54805365",
+"w2": "http://www.wikidata.org/entity/Q5977953",
+"a": "http://www.wikidata.org/entity/Q44333953",
+"b": "http://www.wikidata.org/entity/Q3376398",
+"w1Label": "I Like It",
+"w2Label": "I Like It Like That"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q968916",
+"w2": "http://www.wikidata.org/entity/Q4805332",
+"a": "http://www.wikidata.org/entity/Q503037",
+"b": "http://www.wikidata.org/entity/Q2967586",
+"w1Label": "Unbelievable",
+"w2Label": "Ashley's Roachclip"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72400222",
+"w2": "http://www.wikidata.org/entity/Q72399629",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q922528",
+"w1Label": "I Wonder if Heaven Got a Ghetto (hip-hop version)",
+"w2Label": "Two of Us"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1629508",
+"w2": "http://www.wikidata.org/entity/Q7335883",
+"a": "http://www.wikidata.org/entity/Q7129203",
+"b": "http://www.wikidata.org/entity/Q344822",
+"w1Label": "Hypnotize",
+"w2Label": "Rise"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q110732545",
+"w2": "http://www.wikidata.org/entity/Q7093230",
+"a": "http://www.wikidata.org/entity/Q29588830",
+"b": "http://www.wikidata.org/entity/Q125121",
+"w1Label": "Surround Sound",
+"w2Label": "One Step Ahead"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q112838671",
+"w2": "http://www.wikidata.org/entity/Q1655199",
+"a": "http://www.wikidata.org/entity/Q25396976",
+"b": "http://www.wikidata.org/entity/Q714",
+"w1Label": "I Just Called",
+"w2Label": "I Just Called to Say I Love You"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72287323",
+"w2": "http://www.wikidata.org/entity/Q72280606",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q2411388",
+"w1Label": "Keep Ya Head Up",
+"w2Label": "O-o-h Child"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1993544",
+"w2": "http://www.wikidata.org/entity/Q60965013",
+"a": "http://www.wikidata.org/entity/Q41594",
+"b": "http://www.wikidata.org/entity/Q356301",
+"w1Label": "Oh Mother",
+"w2Label": "Vois sur ton chemin"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q968916",
+"w2": "http://www.wikidata.org/entity/Q7577388",
+"a": "http://www.wikidata.org/entity/Q503037",
+"b": "http://www.wikidata.org/entity/Q1344793",
+"w1Label": "Unbelievable",
+"w2Label": "Spin That Wheel"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q122924832",
+"w2": "http://www.wikidata.org/entity/Q2520759",
+"a": "http://www.wikidata.org/entity/Q1171857",
+"b": "http://www.wikidata.org/entity/Q1543955",
+"w1Label": "Better Off (Alone, Pt. III)",
+"w2Label": "Better Off Alone"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q104771220",
+"w2": "http://www.wikidata.org/entity/Q5692535",
+"a": "http://www.wikidata.org/entity/Q3161226",
+"b": "http://www.wikidata.org/entity/Q923647",
+"w1Label": "Everywhere at the End of Time",
+"w2Label": "Heartaches"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72400222",
+"w2": "http://www.wikidata.org/entity/Q72399629",
+"a": "http://www.wikidata.org/entity/Q19515588",
+"b": "http://www.wikidata.org/entity/Q922528",
+"w1Label": "I Wonder if Heaven Got a Ghetto (hip-hop version)",
+"w2Label": "Two of Us"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74101003",
+"w2": "http://www.wikidata.org/entity/Q74099134",
+"a": "http://www.wikidata.org/entity/Q709454",
+"b": "http://www.wikidata.org/entity/Q3197776",
+"w1Label": "California Love (remix)",
+"w2Label": "Intimate Connection"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q112838671",
+"w2": "http://www.wikidata.org/entity/Q1655199",
+"a": "http://www.wikidata.org/entity/Q65029930",
+"b": "http://www.wikidata.org/entity/Q714",
+"w1Label": "I Just Called",
+"w2Label": "I Just Called to Say I Love You"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q968916",
+"w2": "http://www.wikidata.org/entity/Q16960673",
+"a": "http://www.wikidata.org/entity/Q503037",
+"b": "http://www.wikidata.org/entity/Q504455",
+"w1Label": "Unbelievable",
+"w2Label": "Dice"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q54805365",
+"w2": "http://www.wikidata.org/entity/Q5977953",
+"a": "http://www.wikidata.org/entity/Q29033668",
+"b": "http://www.wikidata.org/entity/Q3376398",
+"w1Label": "I Like It",
+"w2Label": "I Like It Like That"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74101003",
+"w2": "http://www.wikidata.org/entity/Q74065157",
+"a": "http://www.wikidata.org/entity/Q709454",
+"b": "http://www.wikidata.org/entity/Q709454",
+"w1Label": "California Love (remix)",
+"w2Label": "So Ruff, So Tuff"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2227079",
+"w2": "http://www.wikidata.org/entity/Q3553704",
+"a": "http://www.wikidata.org/entity/Q314397",
+"b": "http://www.wikidata.org/entity/Q314397",
+"w1Label": "Call on Me",
+"w2Label": "Valerie"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q24197196",
+"w2": "http://www.wikidata.org/entity/Q5028894",
+"a": "http://www.wikidata.org/entity/Q36153",
+"b": "http://www.wikidata.org/entity/Q214548",
+"w1Label": "Hold Up",
+"w2Label": "Can't Get Used to Losing You"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q122924832",
+"w2": "http://www.wikidata.org/entity/Q2520759",
+"a": "http://www.wikidata.org/entity/Q21808729",
+"b": "http://www.wikidata.org/entity/Q1543955",
+"w1Label": "Better Off (Alone, Pt. III)",
+"w2Label": "Better Off Alone"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q104771220",
+"w2": "http://www.wikidata.org/entity/Q5692535",
+"a": "http://www.wikidata.org/entity/Q3161226",
+"b": "http://www.wikidata.org/entity/Q273080",
+"w1Label": "Everywhere at the End of Time",
+"w2Label": "Heartaches"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q73623369",
+"w2": "http://www.wikidata.org/entity/Q73606849",
+"a": "http://www.wikidata.org/entity/Q1545961",
+"b": "http://www.wikidata.org/entity/Q478168",
+"w1Label": "I Desire",
+"w2Label": "Amen, Brother"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q6745325",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q52440",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "Mama Said Knock You Out",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q17060187",
+"w2": "http://www.wikidata.org/entity/Q27813923",
+"a": "http://www.wikidata.org/entity/Q7859785",
+"b": "http://www.wikidata.org/entity/Q3998800",
+"w1Label": "Or Nah",
+"w2Label": "Some Cut"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q5428425",
+"w2": "http://www.wikidata.org/entity/Q2802840",
+"a": "http://www.wikidata.org/entity/Q185828",
+"b": "http://www.wikidata.org/entity/Q533478",
+"w1Label": "Face to Face",
+"w2Label": "Old and Wise"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74055269",
+"a": "http://www.wikidata.org/entity/Q6078",
+"b": "http://www.wikidata.org/entity/Q74052379",
+"w1Label": "California Love",
+"w2Label": "West Coast Poplock – Part 1 Vocal"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q5386060",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q1351122",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "Eric B. Is President",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q17060187",
+"w2": "http://www.wikidata.org/entity/Q27813923",
+"a": "http://www.wikidata.org/entity/Q15941115",
+"b": "http://www.wikidata.org/entity/Q3998800",
+"w1Label": "Or Nah",
+"w2Label": "Some Cut"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72287323",
+"w2": "http://www.wikidata.org/entity/Q72274959",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q644975",
+"w1Label": "Keep Ya Head Up",
+"w2Label": "Be Alright"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q531715",
+"w2": "http://www.wikidata.org/entity/Q15278575",
+"a": "http://www.wikidata.org/entity/Q180004",
+"b": "http://www.wikidata.org/entity/Q6106062",
+"w1Label": "Fergalicious",
+"w2Label": "Supersonic (J.J. Fad song)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q20926167",
+"w2": "http://www.wikidata.org/entity/Q48808615",
+"a": "http://www.wikidata.org/entity/Q185828",
+"b": "http://www.wikidata.org/entity/Q7494713",
+"w1Label": "Contact",
+"w2Label": "We Ride Tonight"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72287323",
+"w2": "http://www.wikidata.org/entity/Q72280606",
+"a": "http://www.wikidata.org/entity/Q5228987",
+"b": "http://www.wikidata.org/entity/Q2411388",
+"w1Label": "Keep Ya Head Up",
+"w2Label": "O-o-h Child"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q126946318",
+"w2": "http://www.wikidata.org/entity/Q2921155",
+"a": "http://www.wikidata.org/entity/Q1545",
+"b": "http://www.wikidata.org/entity/Q1751280",
+"w1Label": "Hey Now (Girls Just Want to Have Fun)",
+"w2Label": "Come and Get Your Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q57903094",
+"w2": "http://www.wikidata.org/entity/Q59686483",
+"a": "http://www.wikidata.org/entity/Q18534249",
+"b": "http://www.wikidata.org/entity/Q59685393",
+"w1Label": "Alone",
+"w2Label": "Nothing Can Stop Me"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q17060187",
+"w2": "http://www.wikidata.org/entity/Q27813923",
+"a": "http://www.wikidata.org/entity/Q2121062",
+"b": "http://www.wikidata.org/entity/Q3998800",
+"w1Label": "Or Nah",
+"w2Label": "Some Cut"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q122924832",
+"w2": "http://www.wikidata.org/entity/Q2520759",
+"a": "http://www.wikidata.org/entity/Q82476104",
+"b": "http://www.wikidata.org/entity/Q1543955",
+"w1Label": "Better Off (Alone, Pt. III)",
+"w2Label": "Better Off Alone"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q22043748",
+"w2": "http://www.wikidata.org/entity/Q1804373",
+"a": "http://www.wikidata.org/entity/Q3127826",
+"b": "http://www.wikidata.org/entity/Q808900",
+"w1Label": "Loadsamoney",
+"w2Label": "Money (That’s What I Want)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q7302069",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q209182",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "Rebel Without a Pause",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q7617113",
+"w2": "http://www.wikidata.org/entity/Q112623527",
+"a": "http://www.wikidata.org/entity/Q380656",
+"b": "http://www.wikidata.org/entity/Q2373269",
+"w1Label": "Still Not a Player",
+"w2Label": "A Little Bit Of Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q60749726",
+"w2": "http://www.wikidata.org/entity/Q2575429",
+"a": "http://www.wikidata.org/entity/Q2761963",
+"b": "http://www.wikidata.org/entity/Q2808",
+"w1Label": "Good Morning to the Night",
+"w2Label": "Philadelphia Freedom"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72393855",
+"w2": "http://www.wikidata.org/entity/Q72388293",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q709454",
+"w1Label": "I Wonder If Heaven's Got a Ghetto",
+"w2Label": "Do It Roger"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2373692",
+"w2": "http://www.wikidata.org/entity/Q5299878",
+"a": "http://www.wikidata.org/entity/Q947955",
+"b": "http://www.wikidata.org/entity/Q6212475",
+"w1Label": "God in Three Persons",
+"w2Label": "Double Shot"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q121433484",
+"w2": "http://www.wikidata.org/entity/Q4042242",
+"a": "http://www.wikidata.org/entity/Q304675",
+"b": "http://www.wikidata.org/entity/Q658182",
+"w1Label": "Doomsday",
+"w2Label": "Kiss of Life"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q5428425",
+"w2": "http://www.wikidata.org/entity/Q2935718",
+"a": "http://www.wikidata.org/entity/Q185828",
+"b": "http://www.wikidata.org/entity/Q218255",
+"w1Label": "Face to Face",
+"w2Label": "Can't Get It Out of My Head"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q72400222",
+"w2": "http://www.wikidata.org/entity/Q72388293",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q709454",
+"w1Label": "I Wonder if Heaven Got a Ghetto (hip-hop version)",
+"w2Label": "Do It Roger"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74026510",
+"w2": "http://www.wikidata.org/entity/Q74040133",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q193645",
+"w1Label": "How Do U Want It",
+"w2Label": "Body Heat"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2397570",
+"w2": "http://www.wikidata.org/entity/Q3288535",
+"a": "http://www.wikidata.org/entity/Q209182",
+"b": "http://www.wikidata.org/entity/Q5950",
+"w1Label": "Bring the Noise",
+"w2Label": "Funky Drummer"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q133054997",
+"w2": "http://www.wikidata.org/entity/Q1995194",
+"a": "http://www.wikidata.org/entity/Q106629186",
+"b": "http://www.wikidata.org/entity/Q489643",
+"w1Label": "Anxiety",
+"w2Label": "Somebody That I Used to Know"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q90043317",
+"w2": "http://www.wikidata.org/entity/Q6540220",
+"a": "http://www.wikidata.org/entity/Q3020722",
+"b": "http://www.wikidata.org/entity/Q2578842",
+"w1Label": "Klink",
+"w2Label": "Liar, Liar"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1407276",
+"w2": "http://www.wikidata.org/entity/Q1123081",
+"a": "http://www.wikidata.org/entity/Q1744",
+"b": "http://www.wikidata.org/entity/Q16334295",
+"w1Label": "Hung Up",
+"w2Label": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1407276",
+"w2": "http://www.wikidata.org/entity/Q1123081",
+"a": "http://www.wikidata.org/entity/Q1744",
+"b": "http://www.wikidata.org/entity/Q880318",
+"w1Label": "Hung Up",
+"w2Label": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q60754595",
+"w2": "http://www.wikidata.org/entity/Q572144",
+"a": "http://www.wikidata.org/entity/Q28843759",
+"b": "http://www.wikidata.org/entity/Q43432",
+"w1Label": "Bagdad",
+"w2Label": "Cry Me a River"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1407276",
+"w2": "http://www.wikidata.org/entity/Q1123081",
+"a": "http://www.wikidata.org/entity/Q1744",
+"b": "http://www.wikidata.org/entity/Q18233",
+"w1Label": "Hung Up",
+"w2Label": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q22043748",
+"w2": "http://www.wikidata.org/entity/Q929870",
+"a": "http://www.wikidata.org/entity/Q3127826",
+"b": "http://www.wikidata.org/entity/Q18233",
+"w1Label": "Loadsamoney",
+"w2Label": "Money, Money, Money"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q121848228",
+"w2": "http://www.wikidata.org/entity/Q1404968",
+"a": "http://www.wikidata.org/entity/Q971949",
+"b": "http://www.wikidata.org/entity/Q740434",
+"w1Label": "Promenade (Satellite Pictures at an Exhibition)",
+"w2Label": "All Star"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q114713366",
+"w2": "http://www.wikidata.org/entity/Q692648",
+"a": "http://www.wikidata.org/entity/Q51885404",
+"b": "http://www.wikidata.org/entity/Q589719",
+"w1Label": "Nxde",
+"w2Label": "Habanera"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q62587323",
+"w2": "http://www.wikidata.org/entity/Q368809",
+"a": "http://www.wikidata.org/entity/Q62591281",
+"b": "http://www.wikidata.org/entity/Q11647",
+"w1Label": "Old Town Road",
+"w2Label": "Ghosts I–IV"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q22043748",
+"w2": "http://www.wikidata.org/entity/Q929870",
+"a": "http://www.wikidata.org/entity/Q3127826",
+"b": "http://www.wikidata.org/entity/Q969376",
+"w1Label": "Loadsamoney",
+"w2Label": "Money, Money, Money"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q62587323",
+"w2": "http://www.wikidata.org/entity/Q368809",
+"a": "http://www.wikidata.org/entity/Q231259",
+"b": "http://www.wikidata.org/entity/Q11647",
+"w1Label": "Old Town Road",
+"w2Label": "Ghosts I–IV"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q114713366",
+"w2": "http://www.wikidata.org/entity/Q692648",
+"a": "http://www.wikidata.org/entity/Q51885404",
+"b": "http://www.wikidata.org/.well-known/genid/79f3e057b647284684b43aa95f223889",
+"w1Label": "Nxde",
+"w2Label": "Habanera"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q114713366",
+"w2": "http://www.wikidata.org/entity/Q692648",
+"a": "http://www.wikidata.org/entity/Q51885404",
+"b": "http://www.wikidata.org/entity/Q241498",
+"w1Label": "Nxde",
+"w2Label": "Habanera"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1415993",
+"w2": "http://www.wikidata.org/entity/Q550158",
+"a": "http://www.wikidata.org/entity/Q15615",
+"b": "http://www.wikidata.org/entity/Q156783",
+"w1Label": "No Love",
+"w2Label": "What Is Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q97395773",
+"w2": "http://www.wikidata.org/entity/Q11988",
+"a": "http://www.wikidata.org/entity/Q60216066",
+"b": "http://www.wikidata.org/entity/Q1631",
+"w1Label": "Waiting for a Train",
+"w2Label": "Non, je ne regrette rien"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1186863",
+"w2": "http://www.wikidata.org/entity/Q1060948",
+"a": "http://www.wikidata.org/entity/Q624627",
+"b": "http://www.wikidata.org/entity/Q396",
+"w1Label": "U2",
+"w2Label": "I Still Haven't Found What I'm Looking For"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q22043748",
+"w2": "http://www.wikidata.org/entity/Q929870",
+"a": "http://www.wikidata.org/entity/Q3127826",
+"b": "http://www.wikidata.org/entity/Q873",
+"w1Label": "Loadsamoney",
+"w2Label": "Money, Money, Money"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1137586",
+"w2": "http://www.wikidata.org/entity/Q885777",
+"a": "http://www.wikidata.org/entity/Q36844",
+"b": "http://www.wikidata.org/entity/Q214990",
+"w1Label": "Shut Up and Drive",
+"w2Label": "Blue Monday"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1407276",
+"w2": "http://www.wikidata.org/entity/Q1123081",
+"a": "http://www.wikidata.org/entity/Q1744",
+"b": "http://www.wikidata.org/entity/Q189226",
+"w1Label": "Hung Up",
+"w2Label": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2018005",
+"w2": "http://www.wikidata.org/entity/Q1371074",
+"a": "http://www.wikidata.org/entity/Q15935",
+"b": "http://www.wikidata.org/entity/Q185828",
+"w1Label": "Stronger",
+"w2Label": "Harder, Better, Faster, Stronger"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q97395773",
+"w2": "http://www.wikidata.org/entity/Q11988",
+"a": "http://www.wikidata.org/entity/Q76364",
+"b": "http://www.wikidata.org/entity/Q1631",
+"w1Label": "Waiting for a Train",
+"w2Label": "Non, je ne regrette rien"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q3804026",
+"w2": "http://www.wikidata.org/entity/Q732826",
+"a": "http://www.wikidata.org/entity/Q194220",
+"b": "http://www.wikidata.org/entity/Q2831",
+"w1Label": "It Ain't Hard to Tell",
+"w2Label": "Human Nature"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1079807",
+"w2": "http://www.wikidata.org/entity/Q411814",
+"a": "http://www.wikidata.org/entity/Q685595",
+"b": "http://www.wikidata.org/entity/Q852435",
+"w1Label": "3 Feet High and Rising",
+"w2Label": "Aja"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q122226856",
+"w2": "http://www.wikidata.org/entity/Q1338452",
+"a": "http://www.wikidata.org/entity/Q117425091",
+"b": "http://www.wikidata.org/entity/Q488916",
+"w1Label": "Bittersweet Goodbye",
+"w2Label": "Bitter Sweet Symphony"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q121848155",
+"w2": "http://www.wikidata.org/entity/Q686517",
+"a": "http://www.wikidata.org/entity/Q971949",
+"b": "http://www.wikidata.org/entity/Q259254",
+"w1Label": "It's",
+"w2Label": "It's My Life"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1407276",
+"w2": "http://www.wikidata.org/entity/Q1123081",
+"a": "http://www.wikidata.org/entity/Q1744",
+"b": "http://www.wikidata.org/entity/Q157448",
+"w1Label": "Hung Up",
+"w2Label": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1415993",
+"w2": "http://www.wikidata.org/entity/Q550158",
+"a": "http://www.wikidata.org/entity/Q5608",
+"b": "http://www.wikidata.org/entity/Q156783",
+"w1Label": "No Love",
+"w2Label": "What Is Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q114713366",
+"w2": "http://www.wikidata.org/entity/Q692648",
+"a": "http://www.wikidata.org/entity/Q51885404",
+"b": "http://www.wikidata.org/entity/Q50386809",
+"w1Label": "Nxde",
+"w2Label": "Habanera"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q1407276",
+"w2": "http://www.wikidata.org/entity/Q1123081",
+"a": "http://www.wikidata.org/entity/Q1744",
+"b": "http://www.wikidata.org/entity/Q12003",
+"w1Label": "Hung Up",
+"w2Label": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q108124178",
+"w2": "http://www.wikidata.org/entity/Q108125077",
+"a": "http://www.wikidata.org/entity/Q21808729",
+"b": "http://www.wikidata.org/entity/Q153141",
+"w1Label": "Sweet Dreams",
+"w2Label": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q136604330",
+"w2": "http://www.wikidata.org/entity/Q136799667",
+"a": "http://www.wikidata.org/entity/Q136514600",
+"b": "http://www.wikidata.org/entity/Q7159498",
+"w1Label": "The Gate of the Feral Gods",
+"w2Label": "Soprano Sax Stroll"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2389029",
+"w2": "http://www.wikidata.org/entity/Q137488650",
+"a": "http://www.wikidata.org/entity/Q313578",
+"b": "http://www.wikidata.org/entity/Q15862",
+"w1Label": "Ice Ice Baby",
+"w2Label": "Under Pressure"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124606071",
+"w2": "http://www.wikidata.org/entity/Q124606434",
+"a": "http://www.wikidata.org/entity/Q99701252",
+"b": "http://www.wikidata.org/entity/Q721330",
+"w1Label": "Spellbound",
+"w2Label": "Tryin' to Get the Feeling Again"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q134330322",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q230484",
+"b": "http://www.wikidata.org/entity/Q483507",
+"w1Label": "Q134330322",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124744480",
+"w2": "http://www.wikidata.org/entity/Q124003860",
+"a": "http://www.wikidata.org/entity/Q5951242",
+"b": "http://www.wikidata.org/entity/Q230484",
+"w1Label": "I'm God",
+"w2Label": "I'm God"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q108124178",
+"w2": "http://www.wikidata.org/entity/Q108125077",
+"a": "http://www.wikidata.org/entity/Q83688261",
+"b": "http://www.wikidata.org/entity/Q153141",
+"w1Label": "Sweet Dreams",
+"w2Label": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74055269",
+"a": "http://www.wikidata.org/entity/Q709454",
+"b": "http://www.wikidata.org/entity/Q74052379",
+"w1Label": "California Love",
+"w2Label": "West Coast Poplock – Part 1 Vocal"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q75081762",
+"w2": "http://www.wikidata.org/entity/Q21072519",
+"a": "http://www.wikidata.org/entity/Q819016",
+"b": "http://www.wikidata.org/entity/Q568759",
+"w1Label": "Mamacita",
+"w2Label": "Mamacita"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124003860",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q230484",
+"b": "http://www.wikidata.org/entity/Q230484",
+"w1Label": "I'm God",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q109562688",
+"w2": "http://www.wikidata.org/entity/Q109562422",
+"a": "http://www.wikidata.org/entity/Q3559703",
+"b": "http://www.wikidata.org/entity/Q507618",
+"w1Label": "Bo le lavabo (WC Kiss)",
+"w2Label": "French Kiss"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124683763",
+"w2": "http://www.wikidata.org/entity/Q124680485",
+"a": "http://www.wikidata.org/entity/Q933315",
+"b": "http://www.wikidata.org/entity/Q134864",
+"w1Label": "Get a Move On",
+"w2Label": "Lament I, \"Bird's Lament\""
+},
+{
+"w1": "http://www.wikidata.org/entity/Q107719383",
+"w2": "http://www.wikidata.org/entity/Q107720942",
+"a": "http://www.wikidata.org/entity/Q36844",
+"b": "http://www.wikidata.org/entity/Q1329303",
+"w1Label": "SOS",
+"w2Label": "Tainted Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q110628661",
+"w2": "http://www.wikidata.org/entity/Q11558563",
+"a": "http://www.wikidata.org/entity/Q2121062",
+"b": "http://www.wikidata.org/entity/Q11373892",
+"w1Label": "Out of Time",
+"w2Label": "Q11558563"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q130331775",
+"w2": "http://www.wikidata.org/entity/Q130331958",
+"a": "http://www.wikidata.org/entity/Q272619",
+"b": "http://www.wikidata.org/entity/Q1680440",
+"w1Label": "Right Here, Right Now",
+"w2Label": "Ashes the Rain and I"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74107953",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q644975",
+"w1Label": "California Love",
+"w2Label": "Dance Floor"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124683763",
+"w2": "http://www.wikidata.org/entity/Q124683972",
+"a": "http://www.wikidata.org/entity/Q933315",
+"b": "http://www.wikidata.org/entity/Q358538",
+"w1Label": "Get a Move On",
+"w2Label": "Hypin' Women Blues"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q79368096",
+"w2": "http://www.wikidata.org/entity/Q62590114",
+"a": "http://www.wikidata.org/entity/Q131324",
+"b": "http://www.wikidata.org/entity/Q11036",
+"w1Label": "What'll I Do",
+"w2Label": "(I Can't Get No) Satisfaction"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q134330322",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q23787695",
+"b": "http://www.wikidata.org/entity/Q483507",
+"w1Label": "Q134330322",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q111951421",
+"w2": "http://www.wikidata.org/entity/Q111952830",
+"a": "http://www.wikidata.org/entity/Q1881285",
+"b": "http://www.wikidata.org/entity/Q1744",
+"w1Label": "Holiday Rap",
+"w2Label": "Holiday"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124606071",
+"w2": "http://www.wikidata.org/entity/Q124606434",
+"a": "http://www.wikidata.org/entity/Q16968157",
+"b": "http://www.wikidata.org/entity/Q721330",
+"w1Label": "Spellbound",
+"w2Label": "Tryin' to Get the Feeling Again"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74050837",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q190076",
+"w1Label": "California Love",
+"w2Label": "Woman to Woman"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124003860",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q23787695",
+"b": "http://www.wikidata.org/entity/Q230484",
+"w1Label": "I'm God",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124744480",
+"w2": "http://www.wikidata.org/entity/Q124003860",
+"a": "http://www.wikidata.org/entity/Q5951242",
+"b": "http://www.wikidata.org/entity/Q23787695",
+"w1Label": "I'm God",
+"w2Label": "I'm God"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q111951421",
+"w2": "http://www.wikidata.org/entity/Q111955546",
+"a": "http://www.wikidata.org/entity/Q1881285",
+"b": "http://www.wikidata.org/entity/Q46510292",
+"w1Label": "Holiday Rap",
+"w2Label": "Summer Holiday"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q112623526",
+"w2": "http://www.wikidata.org/entity/Q112623527",
+"a": "http://www.wikidata.org/entity/Q112623484",
+"b": "http://www.wikidata.org/entity/Q2373269",
+"w1Label": "Don't Wanna Be A Playa",
+"w2Label": "A Little Bit Of Love"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q76423076",
+"w2": "http://www.wikidata.org/entity/Q76403276",
+"a": "http://www.wikidata.org/entity/Q179157",
+"b": "http://www.wikidata.org/entity/Q178134",
+"w1Label": "Big Poppa",
+"w2Label": "Between the Sheets"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q115044853",
+"w2": "http://www.wikidata.org/entity/Q115045865",
+"a": "http://www.wikidata.org/entity/Q1479960",
+"b": "http://www.wikidata.org/entity/Q298694",
+"w1Label": "That’s My People",
+"w2Label": "What the Blood Clot"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q75714263",
+"w2": "http://www.wikidata.org/entity/Q75740108",
+"a": "http://www.wikidata.org/entity/Q40096",
+"b": "http://www.wikidata.org/entity/Q4704158",
+"w1Label": "Just Cruisin'",
+"w2Label": "I’m Back for More"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124680011",
+"w2": "http://www.wikidata.org/entity/Q124684235",
+"a": "http://www.wikidata.org/entity/Q3294210",
+"b": "http://www.wikidata.org/entity/Q3295932",
+"w1Label": "Under the Sun",
+"w2Label": "School Days and Learning Songs"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q108085785",
+"w2": "http://www.wikidata.org/entity/Q108087484",
+"a": "http://www.wikidata.org/entity/Q160009",
+"b": "http://www.wikidata.org/entity/Q1777553",
+"w1Label": "Feel Good Time",
+"w2Label": "Fresh-Garbage"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q104072693",
+"w2": "http://www.wikidata.org/entity/Q63350577",
+"a": "http://www.wikidata.org/entity/Q233342",
+"b": "http://www.wikidata.org/entity/Q1749011",
+"w1Label": "Money Love",
+"w2Label": "For the Love of Money"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q109496835",
+"w2": "http://www.wikidata.org/entity/Q109496710",
+"a": "http://www.wikidata.org/entity/Q562017",
+"b": "http://www.wikidata.org/entity/Q1466075",
+"w1Label": "Walk the Line – Remix",
+"w2Label": "I Walk the Line"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124003860",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q230484",
+"b": "http://www.wikidata.org/entity/Q483507",
+"w1Label": "I'm God",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74107953",
+"a": "http://www.wikidata.org/entity/Q709454",
+"b": "http://www.wikidata.org/entity/Q644975",
+"w1Label": "California Love",
+"w2Label": "Dance Floor"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2617236",
+"w2": "http://www.wikidata.org/entity/Q141760513",
+"a": "http://www.wikidata.org/entity/Q185828",
+"b": "http://www.wikidata.org/entity/Q115816716",
+"w1Label": "One More Time",
+"w2Label": "Q141760513"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q108060425",
+"w2": "http://www.wikidata.org/entity/Q108060765",
+"a": "http://www.wikidata.org/entity/Q2662960",
+"b": "http://www.wikidata.org/entity/Q240403",
+"w1Label": "Blaues Licht",
+"w2Label": "Blue (Da Ba Dee)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q108060425",
+"w2": "http://www.wikidata.org/entity/Q108060765",
+"a": "http://www.wikidata.org/entity/Q2123936",
+"b": "http://www.wikidata.org/entity/Q240403",
+"w1Label": "Blaues Licht",
+"w2Label": "Blue (Da Ba Dee)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124680011",
+"w2": "http://www.wikidata.org/entity/Q124684235",
+"a": "http://www.wikidata.org/entity/Q3294210",
+"b": "http://www.wikidata.org/entity/Q161819",
+"w1Label": "Under the Sun",
+"w2Label": "School Days and Learning Songs"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q86398199",
+"w2": "http://www.wikidata.org/entity/Q17136541",
+"a": "http://www.wikidata.org/entity/Q1627479",
+"b": "http://www.wikidata.org/entity/Q3758520",
+"w1Label": "Q86398199",
+"w2Label": "I Want You"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q76467535",
+"w2": "http://www.wikidata.org/entity/Q76470217",
+"a": "http://www.wikidata.org/entity/Q261467",
+"b": "http://www.wikidata.org/entity/Q43267",
+"w1Label": "All I Want",
+"w2Label": "It's Great to Be Here"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q4019648",
+"w2": "http://www.wikidata.org/entity/Q137797478",
+"a": "http://www.wikidata.org/entity/Q1360857",
+"b": "http://www.wikidata.org/entity/Q229139",
+"w1Label": "Why Don't You",
+"w2Label": "Why Don’t You Do Right (Get Me Some Money Too)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q134330322",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q230484",
+"b": "http://www.wikidata.org/entity/Q230484",
+"w1Label": "Q134330322",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q109671372",
+"w2": "http://www.wikidata.org/entity/Q109671917",
+"a": "http://www.wikidata.org/entity/Q7273927",
+"b": "http://www.wikidata.org/entity/Q482964",
+"w1Label": "Reach Out",
+"w2Label": "Personal Jesus"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q75081762",
+"w2": "http://www.wikidata.org/entity/Q21072519",
+"a": "http://www.wikidata.org/entity/Q358087",
+"b": "http://www.wikidata.org/entity/Q568759",
+"w1Label": "Mamacita",
+"w2Label": "Mamacita"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74050837",
+"a": "http://www.wikidata.org/entity/Q709454",
+"b": "http://www.wikidata.org/entity/Q190076",
+"w1Label": "California Love",
+"w2Label": "Woman to Woman"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q87648563",
+"w2": "http://www.wikidata.org/entity/Q87651980",
+"a": "http://www.wikidata.org/entity/Q7256860",
+"b": "http://www.wikidata.org/entity/Q502967",
+"w1Label": "Firestarter",
+"w2Label": "Close (to the Edit)"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q2389029",
+"w2": "http://www.wikidata.org/entity/Q137488650",
+"a": "http://www.wikidata.org/entity/Q313578",
+"b": "http://www.wikidata.org/entity/Q5383",
+"w1Label": "Ice Ice Baby",
+"w2Label": "Under Pressure"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q87648563",
+"w2": "http://www.wikidata.org/entity/Q87648499",
+"a": "http://www.wikidata.org/entity/Q7256860",
+"b": "http://www.wikidata.org/entity/Q1332134",
+"w1Label": "Firestarter",
+"w2Label": "S.O.S."
+},
+{
+"w1": "http://www.wikidata.org/entity/Q75714263",
+"w2": "http://www.wikidata.org/entity/Q75740108",
+"a": "http://www.wikidata.org/entity/Q40096",
+"b": "http://www.wikidata.org/entity/Q6170374",
+"w1Label": "Just Cruisin'",
+"w2Label": "I’m Back for More"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124692038",
+"w2": "http://www.wikidata.org/entity/Q63161989",
+"a": "http://www.wikidata.org/entity/Q256750",
+"b": "http://www.wikidata.org/entity/Q63159632",
+"w1Label": "Apples and Diamonds",
+"w2Label": "Spooky"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q124003860",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q23787695",
+"b": "http://www.wikidata.org/entity/Q483507",
+"w1Label": "I'm God",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q74115942",
+"w2": "http://www.wikidata.org/entity/Q74055269",
+"a": "http://www.wikidata.org/entity/Q6107",
+"b": "http://www.wikidata.org/entity/Q74052379",
+"w1Label": "California Love",
+"w2Label": "West Coast Poplock – Part 1 Vocal"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q109671372",
+"w2": "http://www.wikidata.org/entity/Q109671917",
+"a": "http://www.wikidata.org/entity/Q122020",
+"b": "http://www.wikidata.org/entity/Q482964",
+"w1Label": "Reach Out",
+"w2Label": "Personal Jesus"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q75081762",
+"w2": "http://www.wikidata.org/entity/Q21072519",
+"a": "http://www.wikidata.org/entity/Q3076050",
+"b": "http://www.wikidata.org/entity/Q568759",
+"w1Label": "Mamacita",
+"w2Label": "Mamacita"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q134330322",
+"w2": "http://www.wikidata.org/entity/Q16851885",
+"a": "http://www.wikidata.org/entity/Q23787695",
+"b": "http://www.wikidata.org/entity/Q230484",
+"w1Label": "Q134330322",
+"w2Label": "Just for Now"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q109496835",
+"w2": "http://www.wikidata.org/entity/Q109496710",
+"a": "http://www.wikidata.org/entity/Q562017",
+"b": "http://www.wikidata.org/entity/Q42775",
+"w1Label": "Walk the Line – Remix",
+"w2Label": "I Walk the Line"
+},
+{
+"w1": "http://www.wikidata.org/entity/Q108085785",
+"w2": "http://www.wikidata.org/entity/Q108087484",
+"a": "http://www.wikidata.org/entity/Q366804",
+"b": "http://www.wikidata.org/entity/Q1777553",
+"w1Label": "Feel Good Time",
+"w2Label": "Fresh-Garbage"
+}
+]

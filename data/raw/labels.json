@@ -1,0 +1,1406 @@
+[
+{
+"e": "http://www.wikidata.org/entity/Q1450",
+"label": "Bruno Mars"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1043",
+"label": "Carl Linnaeus"
+},
+{
+"e": "http://www.wikidata.org/entity/Q42",
+"label": "Douglas Adams"
+},
+{
+"e": "http://www.wikidata.org/entity/Q19004",
+"label": "Skrillex"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3071",
+"label": "punk rock"
+},
+{
+"e": "http://www.wikidata.org/entity/Q6060",
+"label": "50 Cent"
+},
+{
+"e": "http://www.wikidata.org/entity/Q11036",
+"label": "The Rolling Stones"
+},
+{
+"e": "http://www.wikidata.org/entity/Q19848",
+"label": "Lady Gaga"
+},
+{
+"e": "http://www.wikidata.org/entity/Q22151",
+"label": "Muse"
+},
+{
+"e": "http://www.wikidata.org/entity/Q14313",
+"label": "Pharrell Williams"
+},
+{
+"e": "http://www.wikidata.org/entity/Q25191",
+"label": "Christopher Nolan"
+},
+{
+"e": "http://www.wikidata.org/entity/Q31164",
+"label": "Ellie Goulding"
+},
+{
+"e": "http://www.wikidata.org/entity/Q34086",
+"label": "Justin Bieber"
+},
+{
+"e": "http://www.wikidata.org/entity/Q34269",
+"label": "Prince Paul"
+},
+{
+"e": "http://www.wikidata.org/entity/Q23543",
+"label": "Selena"
+},
+{
+"e": "http://www.wikidata.org/entity/Q15615",
+"label": "Lil Wayne"
+},
+{
+"e": "http://www.wikidata.org/entity/Q15975",
+"label": "Montesquieu"
+},
+{
+"e": "http://www.wikidata.org/entity/Q44190",
+"label": "Radiohead"
+},
+{
+"e": "http://www.wikidata.org/entity/Q43303",
+"label": "Malcolm X"
+},
+{
+"e": "http://www.wikidata.org/entity/Q43432",
+"label": "Justin Timberlake"
+},
+{
+"e": "http://www.wikidata.org/entity/Q36153",
+"label": "Beyoncé"
+},
+{
+"e": "http://www.wikidata.org/entity/Q37615",
+"label": "Luciano Pavarotti"
+},
+{
+"e": "http://www.wikidata.org/entity/Q44272",
+"label": "Michel Foucault"
+},
+{
+"e": "http://www.wikidata.org/entity/Q154216",
+"label": "Cat Stevens"
+},
+{
+"e": "http://www.wikidata.org/entity/Q155079",
+"label": "Missy Elliott"
+},
+{
+"e": "http://www.wikidata.org/entity/Q155700",
+"label": "Chris Brown"
+},
+{
+"e": "http://www.wikidata.org/entity/Q158175",
+"label": "Kid Rock"
+},
+{
+"e": "http://www.wikidata.org/entity/Q159329",
+"label": "Fugees"
+},
+{
+"e": "http://www.wikidata.org/entity/Q161877",
+"label": "Ashanti"
+},
+{
+"e": "http://www.wikidata.org/entity/Q162202",
+"label": "Nicki Minaj"
+},
+{
+"e": "http://www.wikidata.org/entity/Q167635",
+"label": "Tyler, the Creator"
+},
+{
+"e": "http://www.wikidata.org/entity/Q168092",
+"label": "Zbigniew Karkowski"
+},
+{
+"e": "http://www.wikidata.org/entity/Q179257",
+"label": "Timbaland"
+},
+{
+"e": "http://www.wikidata.org/entity/Q179652",
+"label": "Steel Panther"
+},
+{
+"e": "http://www.wikidata.org/entity/Q193459",
+"label": "Noel Gallagher"
+},
+{
+"e": "http://www.wikidata.org/entity/Q199943",
+"label": "Adriano Celentano"
+},
+{
+"e": "http://www.wikidata.org/entity/Q200577",
+"label": "Sean Paul"
+},
+{
+"e": "http://www.wikidata.org/entity/Q42101",
+"label": "Denzel Washington"
+},
+{
+"e": "http://www.wikidata.org/entity/Q44306",
+"label": "Salman Rushdie"
+},
+{
+"e": "http://www.wikidata.org/entity/Q202663",
+"label": "Wyclef Jean"
+},
+{
+"e": "http://www.wikidata.org/entity/Q206032",
+"label": "Gucci Mane"
+},
+{
+"e": "http://www.wikidata.org/entity/Q208408",
+"label": "Tim Allen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q208507",
+"label": "The Chemical Brothers"
+},
+{
+"e": "http://www.wikidata.org/entity/Q231690",
+"label": "B. R. Ambedkar"
+},
+{
+"e": "http://www.wikidata.org/entity/Q180011",
+"label": "Brenda Song"
+},
+{
+"e": "http://www.wikidata.org/entity/Q182046",
+"label": "Leon Battista Alberti"
+},
+{
+"e": "http://www.wikidata.org/entity/Q183508",
+"label": "Tiësto"
+},
+{
+"e": "http://www.wikidata.org/entity/Q267764",
+"label": "DJ Paul"
+},
+{
+"e": "http://www.wikidata.org/entity/Q272069",
+"label": "Damon Albarn"
+},
+{
+"e": "http://www.wikidata.org/entity/Q274161",
+"label": "Anna LaCazio"
+},
+{
+"e": "http://www.wikidata.org/entity/Q277512",
+"label": "9th Wonder"
+},
+{
+"e": "http://www.wikidata.org/entity/Q281411",
+"label": "André Franquin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q284643",
+"label": "Wenche Myhre"
+},
+{
+"e": "http://www.wikidata.org/entity/Q212906",
+"label": "Natasha Bedingfield"
+},
+{
+"e": "http://www.wikidata.org/entity/Q218992",
+"label": "Nelly"
+},
+{
+"e": "http://www.wikidata.org/entity/Q219237",
+"label": "Rick Astley"
+},
+{
+"e": "http://www.wikidata.org/entity/Q220554",
+"label": "Zoran Predin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q44637",
+"label": "Hollywood Undead"
+},
+{
+"e": "http://www.wikidata.org/entity/Q46644",
+"label": "Gogol Bordello"
+},
+{
+"e": "http://www.wikidata.org/entity/Q57112",
+"label": "Oswald Spengler"
+},
+{
+"e": "http://www.wikidata.org/entity/Q58008",
+"label": "Ludwig Senfl"
+},
+{
+"e": "http://www.wikidata.org/entity/Q188969",
+"label": "B. B. King"
+},
+{
+"e": "http://www.wikidata.org/entity/Q189979",
+"label": "Indexi"
+},
+{
+"e": "http://www.wikidata.org/entity/Q222021",
+"label": "2Baba"
+},
+{
+"e": "http://www.wikidata.org/entity/Q223769",
+"label": "DMX"
+},
+{
+"e": "http://www.wikidata.org/entity/Q227076",
+"label": "Zoviet France"
+},
+{
+"e": "http://www.wikidata.org/entity/Q234299",
+"label": "Peyton List"
+},
+{
+"e": "http://www.wikidata.org/entity/Q247237",
+"label": "Autechre"
+},
+{
+"e": "http://www.wikidata.org/entity/Q287329",
+"label": "Lene Nystrøm"
+},
+{
+"e": "http://www.wikidata.org/entity/Q299138",
+"label": "Kid Cudi"
+},
+{
+"e": "http://www.wikidata.org/entity/Q307391",
+"label": "Max Cavalera"
+},
+{
+"e": "http://www.wikidata.org/entity/Q190155",
+"label": "Van Halen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q191719",
+"label": "Zooey Deschanel"
+},
+{
+"e": "http://www.wikidata.org/entity/Q192915",
+"label": "The Corrs"
+},
+{
+"e": "http://www.wikidata.org/entity/Q59185",
+"label": "Busta Rhymes"
+},
+{
+"e": "http://www.wikidata.org/entity/Q106379",
+"label": "The Cardigans"
+},
+{
+"e": "http://www.wikidata.org/entity/Q228909",
+"label": "Mary J. Blige"
+},
+{
+"e": "http://www.wikidata.org/entity/Q228968",
+"label": "Fiona Apple"
+},
+{
+"e": "http://www.wikidata.org/entity/Q231286",
+"label": "Emmylou Harris"
+},
+{
+"e": "http://www.wikidata.org/entity/Q253259",
+"label": "Floor Jansen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q253997",
+"label": "Hucbald"
+},
+{
+"e": "http://www.wikidata.org/entity/Q260570",
+"label": "Karin Dreijer"
+},
+{
+"e": "http://www.wikidata.org/entity/Q263959",
+"label": "Vanna"
+},
+{
+"e": "http://www.wikidata.org/entity/Q265525",
+"label": "Eduardo Capetillo"
+},
+{
+"e": "http://www.wikidata.org/entity/Q309001",
+"label": "Morbid Angel"
+},
+{
+"e": "http://www.wikidata.org/entity/Q310116",
+"label": "Lupe Fiasco"
+},
+{
+"e": "http://www.wikidata.org/entity/Q313138",
+"label": "Redman"
+},
+{
+"e": "http://www.wikidata.org/entity/Q314134",
+"label": "Deutsch-Österreichisches Feingefühl"
+},
+{
+"e": "http://www.wikidata.org/entity/Q318385",
+"label": "Ole Bull"
+},
+{
+"e": "http://www.wikidata.org/entity/Q319502",
+"label": "Sufjan Stevens"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1024048",
+"label": "Vlado Kreslin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1024747",
+"label": "Cabaret Voltaire"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1029506",
+"label": "Camilo Sesto"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1069140",
+"label": "Luis Miguel"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1102326",
+"label": "Clora Bryant"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1119071",
+"label": "Melt-Banana"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1138185",
+"label": "L7"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1154246",
+"label": "DJ Quik"
+},
+{
+"e": "http://www.wikidata.org/entity/Q109053",
+"label": "Art Tatum"
+},
+{
+"e": "http://www.wikidata.org/entity/Q109090",
+"label": "Heinrich Brucaeus"
+},
+{
+"e": "http://www.wikidata.org/entity/Q115813",
+"label": "Peter-Lukas Graf"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1158440",
+"label": "Damian Drăghici"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1158941",
+"label": "Quidam"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1193984",
+"label": "Der Graf"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1195268",
+"label": "Dreams Come True"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1298823",
+"label": "Stefan Kisielewski"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1353731",
+"label": "Michel Majerus"
+},
+{
+"e": "http://www.wikidata.org/entity/Q320190",
+"label": "Trey Songz"
+},
+{
+"e": "http://www.wikidata.org/entity/Q324726",
+"label": "Mac Miller"
+},
+{
+"e": "http://www.wikidata.org/entity/Q327125",
+"label": "Simon Kvamm"
+},
+{
+"e": "http://www.wikidata.org/entity/Q334147",
+"label": "Julius Evola"
+},
+{
+"e": "http://www.wikidata.org/entity/Q121507",
+"label": "Alicia Keys"
+},
+{
+"e": "http://www.wikidata.org/entity/Q127362",
+"label": "Chief Keef"
+},
+{
+"e": "http://www.wikidata.org/entity/Q128799",
+"label": "Ricky Martin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1563631",
+"label": "Gorica Popović"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1640096",
+"label": "Charles Umlauf"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1683946",
+"label": "Jason Marsalis"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1686118",
+"label": "Jeckyll & Hyde"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1689312",
+"label": "Jimmy Barnes"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1703902",
+"label": "Jorge Palma"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1748008",
+"label": "Mike Pinera"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1771366",
+"label": "Postgirobygget"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1777788",
+"label": "Supersilent"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1780267",
+"label": "Mother"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1789258",
+"label": "Om"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1355578",
+"label": "Ghost"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1393178",
+"label": "September"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1403084",
+"label": "Alex Varkatzas"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1420932",
+"label": "Masonna"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1467152",
+"label": "Slagsmålsklubben"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1470759",
+"label": "Hladno pivo"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1520936",
+"label": "Tagada Jones"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1523176",
+"label": "Gidget Gein"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2121062",
+"label": "The Weeknd"
+},
+{
+"e": "http://www.wikidata.org/entity/Q152388",
+"label": "Theodor W. Adorno"
+},
+{
+"e": "http://www.wikidata.org/entity/Q334648",
+"label": "Roxy Music"
+},
+{
+"e": "http://www.wikidata.org/entity/Q336977",
+"label": "Guido Gezelle"
+},
+{
+"e": "http://www.wikidata.org/entity/Q346285",
+"label": "David Arnold"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1816849",
+"label": "Soda Stereo"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1817585",
+"label": "Squirrel Nut Zippers"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1948622",
+"label": "Motorama"
+},
+{
+"e": "http://www.wikidata.org/entity/Q1969654",
+"label": "Wax"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2052018",
+"label": "Julie Berthelsen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2080069",
+"label": "Sam Moore"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2619999",
+"label": "Mashrouʿ Leila"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2630791",
+"label": "Chad Gilbert"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2657882",
+"label": "Kel Mitchell"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2659571",
+"label": "Osimira"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2738010",
+"label": "Gabriel Iglesias"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2742958",
+"label": "Hanatarash"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2748293",
+"label": "Eyedea"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2832483",
+"label": "Aleks Syntek"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3056540",
+"label": "Erik Clausen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3288289",
+"label": "D-Nice"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3323663",
+"label": "Ramoncín"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3427596",
+"label": "Martin Brygmann"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2162826",
+"label": "Roland Kayn"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2240661",
+"label": "Pata Negra"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2277734",
+"label": "Dntel"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2292404",
+"label": "Skinnay Ennis"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2329709",
+"label": "Pusha T"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2340448",
+"label": "Derrick Green"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2349375",
+"label": "Stig Rossen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2369690",
+"label": "Susie Ibarra"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2421544",
+"label": "Bugz"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2497276",
+"label": "Blue Angel"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2511310",
+"label": "Indian Ocean"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2526224",
+"label": "Frank Delgado"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2609394",
+"label": "Branden Steineckerty"
+},
+{
+"e": "http://www.wikidata.org/entity/Q2617377",
+"label": "Jonna Lee"
+},
+{
+"e": "http://www.wikidata.org/entity/Q349434",
+"label": "Jermaine Dupri"
+},
+{
+"e": "http://www.wikidata.org/entity/Q351055",
+"label": "The-Dream"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4231170",
+"label": "Roman Konoplev"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4348830",
+"label": "Lačni Franz"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4476586",
+"label": "Wally Tax"
+},
+{
+"e": "http://www.wikidata.org/entity/Q21808729",
+"label": "Alan Walker"
+},
+{
+"e": "http://www.wikidata.org/entity/Q21914464",
+"label": "Dua Lipa"
+},
+{
+"e": "http://www.wikidata.org/entity/Q22005867",
+"label": "Kodak Black"
+},
+{
+"e": "http://www.wikidata.org/entity/Q22974007",
+"label": "Blackbear"
+},
+{
+"e": "http://www.wikidata.org/entity/Q15125833",
+"label": "Lukas Forchhammer"
+},
+{
+"e": "http://www.wikidata.org/entity/Q15488745",
+"label": "Rich Homie Quan"
+},
+{
+"e": "http://www.wikidata.org/entity/Q15731099",
+"label": "Pollapönk"
+},
+{
+"e": "http://www.wikidata.org/entity/Q15838567",
+"label": "Rahim Redcar"
+},
+{
+"e": "http://www.wikidata.org/entity/Q16210722",
+"label": "SZA"
+},
+{
+"e": "http://www.wikidata.org/entity/Q17016749",
+"label": "Willy William"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3445057",
+"label": "Future"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3514059",
+"label": "Tairrie B"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3741984",
+"label": "Fedez"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3837943",
+"label": "Lua Blanco"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3856304",
+"label": "Michael Yarmush"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3894123",
+"label": "Paolo Giorza"
+},
+{
+"e": "http://www.wikidata.org/entity/Q3956324",
+"label": "Sergio Vega"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4177928",
+"label": "Zara Larsson"
+},
+{
+"e": "http://www.wikidata.org/entity/Q357645",
+"label": "Frank Ocean"
+},
+{
+"e": "http://www.wikidata.org/entity/Q358087",
+"label": "Tyga"
+},
+{
+"e": "http://www.wikidata.org/entity/Q361642",
+"label": "Marek Grechuta"
+},
+{
+"e": "http://www.wikidata.org/entity/Q363498",
+"label": "Gerry Scotti"
+},
+{
+"e": "http://www.wikidata.org/entity/Q366804",
+"label": "William Orbit"
+},
+{
+"e": "http://www.wikidata.org/entity/Q23901602",
+"label": "Eartheater"
+},
+{
+"e": "http://www.wikidata.org/entity/Q24935114",
+"label": "Madame Monsieur"
+},
+{
+"e": "http://www.wikidata.org/entity/Q25095399",
+"label": "21 Savage"
+},
+{
+"e": "http://www.wikidata.org/entity/Q26308335",
+"label": "Finn Wolfhard"
+},
+{
+"e": "http://www.wikidata.org/entity/Q17119894",
+"label": "Mally Lammers"
+},
+{
+"e": "http://www.wikidata.org/entity/Q19366519",
+"label": "Maraaya"
+},
+{
+"e": "http://www.wikidata.org/entity/Q19880662",
+"label": "Jidenna"
+},
+{
+"e": "http://www.wikidata.org/entity/Q20810369",
+"label": "Anderson .Paak"
+},
+{
+"e": "http://www.wikidata.org/entity/Q21063874",
+"label": "Maggie Lindemann"
+},
+{
+"e": "http://www.wikidata.org/entity/Q21066641",
+"label": "Bryson Tiller"
+},
+{
+"e": "http://www.wikidata.org/entity/Q101161002",
+"label": "Karina"
+},
+{
+"e": "http://www.wikidata.org/entity/Q101161168",
+"label": "Giselle"
+},
+{
+"e": "http://www.wikidata.org/entity/Q101161289",
+"label": "Winter"
+},
+{
+"e": "http://www.wikidata.org/entity/Q105324202",
+"label": "The Hillbilly Thomists"
+},
+{
+"e": "http://www.wikidata.org/entity/Q110281146",
+"label": "Chappell Roan"
+},
+{
+"e": "http://www.wikidata.org/entity/Q110852201",
+"label": "underscores"
+},
+{
+"e": "http://www.wikidata.org/entity/Q111109488",
+"label": "Ahez"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4528165",
+"label": "Seyid Shushinski"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4569174",
+"label": "Erik Mørk"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4579932",
+"label": "Solveig Kringlebotn"
+},
+{
+"e": "http://www.wikidata.org/entity/Q4905181",
+"label": "Big Boss"
+},
+{
+"e": "http://www.wikidata.org/entity/Q5084390",
+"label": "Charli XCX"
+},
+{
+"e": "http://www.wikidata.org/entity/Q5105793",
+"label": "Chris Baio"
+},
+{
+"e": "http://www.wikidata.org/entity/Q5331730",
+"label": "Ebenezer Prout"
+},
+{
+"e": "http://www.wikidata.org/entity/Q5907736",
+"label": "Ian North"
+},
+{
+"e": "http://www.wikidata.org/entity/Q6266210",
+"label": "Johnny Alegre"
+},
+{
+"e": "http://www.wikidata.org/entity/Q6299140",
+"label": "Juan Campodónico"
+},
+{
+"e": "http://www.wikidata.org/entity/Q112683784",
+"label": "Leah Kate"
+},
+{
+"e": "http://www.wikidata.org/entity/Q116819508",
+"label": "Hagane"
+},
+{
+"e": "http://www.wikidata.org/entity/Q120760126",
+"label": "Ari Abdul"
+},
+{
+"e": "http://www.wikidata.org/entity/Q129164039",
+"label": "Aiah"
+},
+{
+"e": "http://www.wikidata.org/entity/Q133288725",
+"label": "Sofia Isella"
+},
+{
+"e": "http://www.wikidata.org/entity/Q134691738",
+"label": "Cameron Winter"
+},
+{
+"e": "http://www.wikidata.org/entity/Q368264",
+"label": "Charles Villiers Stanford"
+},
+{
+"e": "http://www.wikidata.org/entity/Q371088",
+"label": "Ulrik Neumann"
+},
+{
+"e": "http://www.wikidata.org/entity/Q372757",
+"label": "Todd Morse"
+},
+{
+"e": "http://www.wikidata.org/entity/Q380126",
+"label": "Hijōkaidan"
+},
+{
+"e": "http://www.wikidata.org/entity/Q380634",
+"label": "Pras"
+},
+{
+"e": "http://www.wikidata.org/entity/Q383754",
+"label": "Nikolaj Lie Kaas"
+},
+{
+"e": "http://www.wikidata.org/entity/Q388785",
+"label": "Flavor Flav"
+},
+{
+"e": "http://www.wikidata.org/entity/Q425621",
+"label": "Salvador Viniegra"
+},
+{
+"e": "http://www.wikidata.org/entity/Q26334949",
+"label": "Marshmello"
+},
+{
+"e": "http://www.wikidata.org/entity/Q27581861",
+"label": "Charlotte Cardin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q28452770",
+"label": "Muna"
+},
+{
+"e": "http://www.wikidata.org/entity/Q28778389",
+"label": "BQL"
+},
+{
+"e": "http://www.wikidata.org/entity/Q29033458",
+"label": "Ella Mai"
+},
+{
+"e": "http://www.wikidata.org/entity/Q30072039",
+"label": "Quavo"
+},
+{
+"e": "http://www.wikidata.org/entity/Q30612480",
+"label": "Offset"
+},
+{
+"e": "http://www.wikidata.org/entity/Q31401627",
+"label": "Slim Jxmmi"
+},
+{
+"e": "http://www.wikidata.org/entity/Q10775090",
+"label": "Kai"
+},
+{
+"e": "http://www.wikidata.org/entity/Q11989253",
+"label": "Michael Carøe"
+},
+{
+"e": "http://www.wikidata.org/entity/Q12326920",
+"label": "Michael Falch"
+},
+{
+"e": "http://www.wikidata.org/entity/Q12328267",
+"label": "Nanna Liebmann"
+},
+{
+"e": "http://www.wikidata.org/entity/Q12331472",
+"label": "Peter Belli"
+},
+{
+"e": "http://www.wikidata.org/entity/Q13049275",
+"label": "La Ronda de Boltaña"
+},
+{
+"e": "http://www.wikidata.org/entity/Q13520818",
+"label": "Magnus Manske"
+},
+{
+"e": "http://www.wikidata.org/entity/Q425821",
+"label": "Mark Ronson"
+},
+{
+"e": "http://www.wikidata.org/entity/Q431564",
+"label": "Marian Seldes"
+},
+{
+"e": "http://www.wikidata.org/entity/Q434907",
+"label": "Loredana Bertè"
+},
+{
+"e": "http://www.wikidata.org/entity/Q440020",
+"label": "Jeremiah Clarke"
+},
+{
+"e": "http://www.wikidata.org/entity/Q441888",
+"label": "Eddie Griffin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q442797",
+"label": "Gitte Hænning"
+},
+{
+"e": "http://www.wikidata.org/entity/Q452011",
+"label": "Merzbow"
+},
+{
+"e": "http://www.wikidata.org/entity/Q453048",
+"label": "Everlast"
+},
+{
+"e": "http://www.wikidata.org/entity/Q464531",
+"label": "Maryla Rodowicz"
+},
+{
+"e": "http://www.wikidata.org/entity/Q49563909",
+"label": "Balkanika"
+},
+{
+"e": "http://www.wikidata.org/entity/Q51120673",
+"label": "Doja Cat"
+},
+{
+"e": "http://www.wikidata.org/entity/Q52151598",
+"label": "Juice Wrld"
+},
+{
+"e": "http://www.wikidata.org/entity/Q54318152",
+"label": "Zolita"
+},
+{
+"e": "http://www.wikidata.org/entity/Q55604295",
+"label": "Ashe"
+},
+{
+"e": "http://www.wikidata.org/entity/Q56513383",
+"label": "Don Toliver"
+},
+{
+"e": "http://www.wikidata.org/entity/Q56733980",
+"label": "Steve Lacy"
+},
+{
+"e": "http://www.wikidata.org/entity/Q61085681",
+"label": "Scardust"
+},
+{
+"e": "http://www.wikidata.org/entity/Q100877982",
+"label": "Aespa"
+},
+{
+"e": "http://www.wikidata.org/entity/Q465799",
+"label": "Andreas Kisser"
+},
+{
+"e": "http://www.wikidata.org/entity/Q467073",
+"label": "Sanne Salomonsen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q467714",
+"label": "Maggie MacNeal"
+},
+{
+"e": "http://www.wikidata.org/entity/Q471656",
+"label": "Thomas Bangalter"
+},
+{
+"e": "http://www.wikidata.org/entity/Q471967",
+"label": "Peter Sinfield"
+},
+{
+"e": "http://www.wikidata.org/entity/Q495000",
+"label": "Park Gyu-ri"
+},
+{
+"e": "http://www.wikidata.org/entity/Q505476",
+"label": "Avicii"
+},
+{
+"e": "http://www.wikidata.org/entity/Q506613",
+"label": "Heinrich Neuhaus"
+},
+{
+"e": "http://www.wikidata.org/entity/Q513963",
+"label": "Robin Rimbaud"
+},
+{
+"e": "http://www.wikidata.org/entity/Q523837",
+"label": "Dan Black"
+},
+{
+"e": "http://www.wikidata.org/entity/Q550127",
+"label": "Kuniva"
+},
+{
+"e": "http://www.wikidata.org/entity/Q556589",
+"label": "Austin Mahone"
+},
+{
+"e": "http://www.wikidata.org/entity/Q559529",
+"label": "Francesco Guccini"
+},
+{
+"e": "http://www.wikidata.org/entity/Q560573",
+"label": "Paul Hofhaimer"
+},
+{
+"e": "http://www.wikidata.org/entity/Q588237",
+"label": "Wojciech Wojda"
+},
+{
+"e": "http://www.wikidata.org/entity/Q595805",
+"label": "Chi Cheng"
+},
+{
+"e": "http://www.wikidata.org/entity/Q606125",
+"label": "Havoc"
+},
+{
+"e": "http://www.wikidata.org/entity/Q615124",
+"label": "Charlotte McDonnell"
+},
+{
+"e": "http://www.wikidata.org/entity/Q624995",
+"label": "Sunmi"
+},
+{
+"e": "http://www.wikidata.org/entity/Q627520",
+"label": "Brainstorm"
+},
+{
+"e": "http://www.wikidata.org/entity/Q873",
+"label": "Meryl Streep"
+},
+{
+"e": "http://www.wikidata.org/entity/Q77060",
+"label": "Dietrich Fischer-Dieskau"
+},
+{
+"e": "http://www.wikidata.org/entity/Q79822",
+"label": "Adam Mickiewicz"
+},
+{
+"e": "http://www.wikidata.org/entity/Q98297",
+"label": "Philipp Friedrich Böddecker"
+},
+{
+"e": "http://www.wikidata.org/entity/Q633088",
+"label": "Gregor Aichinger"
+},
+{
+"e": "http://www.wikidata.org/entity/Q8298",
+"label": "David Guetta"
+},
+{
+"e": "http://www.wikidata.org/entity/Q74813",
+"label": "Keith Caputo"
+},
+{
+"e": "http://www.wikidata.org/entity/Q76244",
+"label": "Epica"
+},
+{
+"e": "http://www.wikidata.org/entity/Q76325",
+"label": "Philipp Melanchthon"
+},
+{
+"e": "http://www.wikidata.org/entity/Q633180",
+"label": "Krzysztof Komeda"
+},
+{
+"e": "http://www.wikidata.org/entity/Q689717",
+"label": "Gescom"
+},
+{
+"e": "http://www.wikidata.org/entity/Q691139",
+"label": "Faun"
+},
+{
+"e": "http://www.wikidata.org/entity/Q694913",
+"label": "Visions of Atlantis"
+},
+{
+"e": "http://www.wikidata.org/entity/Q695385",
+"label": "De-Phazz"
+},
+{
+"e": "http://www.wikidata.org/entity/Q706469",
+"label": "Vanden Plas"
+},
+{
+"e": "http://www.wikidata.org/entity/Q707938",
+"label": "DJ Rolando"
+},
+{
+"e": "http://www.wikidata.org/entity/Q708206",
+"label": "Atrocity"
+},
+{
+"e": "http://www.wikidata.org/entity/Q708501",
+"label": "Tristan Murail"
+},
+{
+"e": "http://www.wikidata.org/entity/Q711785",
+"label": "Arve Henriksen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q713312",
+"label": "Alexandre Pierre-François Boëly"
+},
+{
+"e": "http://www.wikidata.org/entity/Q715687",
+"label": "Al Grey"
+},
+{
+"e": "http://www.wikidata.org/entity/Q728559",
+"label": "Quicksand"
+},
+{
+"e": "http://www.wikidata.org/entity/Q734907",
+"label": "Whitehouse"
+},
+{
+"e": "http://www.wikidata.org/entity/Q735411",
+"label": "Siddharta"
+},
+{
+"e": "http://www.wikidata.org/entity/Q737903",
+"label": "Stelios Kazantzidis"
+},
+{
+"e": "http://www.wikidata.org/entity/Q738139",
+"label": "Nils Petter Molvær"
+},
+{
+"e": "http://www.wikidata.org/entity/Q782666",
+"label": "Julián Arcas"
+},
+{
+"e": "http://www.wikidata.org/entity/Q795254",
+"label": "B12"
+},
+{
+"e": "http://www.wikidata.org/entity/Q797616",
+"label": "Babe Ruth"
+},
+{
+"e": "http://www.wikidata.org/entity/Q804177",
+"label": "Bajofondo"
+},
+{
+"e": "http://www.wikidata.org/entity/Q830761",
+"label": "Possessed"
+},
+{
+"e": "http://www.wikidata.org/entity/Q851799",
+"label": "Buldožer"
+},
+{
+"e": "http://www.wikidata.org/entity/Q888713",
+"label": "Bobby Whitlock"
+},
+{
+"e": "http://www.wikidata.org/entity/Q7295091",
+"label": "Rasmus Bjerg"
+},
+{
+"e": "http://www.wikidata.org/entity/Q7565689",
+"label": "Mega Man"
+},
+{
+"e": "http://www.wikidata.org/entity/Q7703180",
+"label": "Terrace Martin"
+},
+{
+"e": "http://www.wikidata.org/entity/Q7826809",
+"label": "Torquil Campbell"
+},
+{
+"e": "http://www.wikidata.org/entity/Q72759173",
+"label": "Tems"
+},
+{
+"e": "http://www.wikidata.org/entity/Q85873198",
+"label": "MCND"
+},
+{
+"e": "http://www.wikidata.org/entity/Q895463",
+"label": "Bowling for Soup"
+},
+{
+"e": "http://www.wikidata.org/entity/Q923253",
+"label": "D.O.A."
+},
+{
+"e": "http://www.wikidata.org/entity/Q925551",
+"label": "Deathprod"
+},
+{
+"e": "http://www.wikidata.org/entity/Q927450",
+"label": "Teddy Riley"
+},
+{
+"e": "http://www.wikidata.org/entity/Q931471",
+"label": "Sick of It All"
+},
+{
+"e": "http://www.wikidata.org/entity/Q935554",
+"label": "Jarle Vespestad"
+},
+{
+"e": "http://www.wikidata.org/entity/Q943173",
+"label": "Kim Larsen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q944492",
+"label": "Nicolas Lebègue"
+},
+{
+"e": "http://www.wikidata.org/entity/Q954944",
+"label": "Thomas Pridgen"
+},
+{
+"e": "http://www.wikidata.org/entity/Q955880",
+"label": "David Tibet"
+},
+{
+"e": "http://www.wikidata.org/entity/Q959431",
+"label": "Philippe Gaubert"
+},
+{
+"e": "http://www.wikidata.org/entity/Q961787",
+"label": "Bryan-Michael Cox"
+},
+{
+"e": "http://www.wikidata.org/entity/Q962940",
+"label": "Taft Jordan"
+},
+{
+"e": "http://www.wikidata.org/entity/Q982377",
+"label": "Peppino di Capri"
+},
+{
+"e": "http://www.wikidata.org/entity/Q990515",
+"label": "Matthäus Apelles von Löwenstern"
+},
+{
+"e": "http://www.wikidata.org/entity/Q6485423",
+"label": "Lane McCray"
+},
+{
+"e": "http://www.wikidata.org/entity/Q6825473",
+"label": "Mette Lindberg"
+},
+{
+"e": "http://www.wikidata.org/entity/Q6846533",
+"label": "Mike Dean"
+},
+{
+"e": "http://www.wikidata.org/entity/Q7156186",
+"label": "Paweł Małaszyński"
+},
+{
+"e": "http://www.wikidata.org/entity/Q7239361",
+"label": "Preben Kristensen"
+}
+]

@@ -1,0 +1,8348 @@
+[
+{
+"g": "http://www.wikidata.org/entity/Q1004",
+"gLabel": "comic",
+"parents": "Q1318295|Q4502142|Q7452501|Q7725634|Q111885808"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1107",
+"gLabel": "anime",
+"parents": "Q11425|Q2431196"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1215",
+"gLabel": "straight edge",
+"parents": "Q153946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10922",
+"gLabel": "hardcore punk",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10926",
+"gLabel": "emo",
+"parents": "Q11366|Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11030",
+"gLabel": "journalism",
+"parents": "Q1914636"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11363",
+"gLabel": "screamo",
+"parents": "Q10926|Q377910"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11365",
+"gLabel": "grunge",
+"parents": "Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11366",
+"gLabel": "alternative rock",
+"parents": "Q11399|Q1695023"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11399",
+"gLabel": "rock music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11401",
+"gLabel": "hip-hop",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11403",
+"gLabel": "samba",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11410",
+"gLabel": "game",
+"parents": "Q17537576|Q17538258"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11424",
+"gLabel": "film",
+"parents": "Q2431196|Q4502142|Q10301427"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11426",
+"gLabel": "metal",
+"parents": "Q1924900|Q34669510|Q141759579"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11629",
+"gLabel": "painting",
+"parents": "Q36649|Q1914636"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11635",
+"gLabel": "theatre",
+"parents": "Q35140"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11639",
+"gLabel": "dance",
+"parents": "Q747883|Q43099500"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11650",
+"gLabel": "electronics",
+"parents": "Q2695280"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12725",
+"gLabel": "electricity",
+"parents": "Q1293220|Q1522115"
+},
+{
+"g": "http://www.wikidata.org/entity/Q102932",
+"gLabel": "avant-garde"
+},
+{
+"g": "http://www.wikidata.org/entity/Q103076",
+"gLabel": "screenplay",
+"parents": "Q25372|Q3691017"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105513",
+"gLabel": "bebop",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105527",
+"gLabel": "jazz fusion",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108874",
+"gLabel": "happening",
+"parents": "Q22672348",
+"influences": "Q473743"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108908",
+"gLabel": "Fluxus",
+"influences": "Q5912|Q180727"
+},
+{
+"g": "http://www.wikidata.org/entity/Q112983",
+"gLabel": "memoir",
+"parents": "Q4184"
+},
+{
+"g": "http://www.wikidata.org/entity/Q128115",
+"gLabel": "abstract art",
+"parents": "Q38166"
+},
+{
+"g": "http://www.wikidata.org/entity/Q128758",
+"gLabel": "satire",
+"parents": "Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q130232",
+"gLabel": "drama film",
+"parents": "Q11424|Q21010853"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131084",
+"gLabel": "libretto",
+"parents": "Q234460|Q3691017|Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131186",
+"gLabel": "choir",
+"parents": "Q43229|Q215380|Q29881373"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131269",
+"gLabel": "sonata",
+"parents": "Q9730|Q207628|Q639197"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131272",
+"gLabel": "soul",
+"parents": "Q45981"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131361",
+"gLabel": "irony",
+"parents": "Q843227|Q1047050"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131425",
+"gLabel": "visual kei",
+"parents": "Q257533|Q373342",
+"influences": "Q76092|Q188539|Q1055871|Q1123745|Q1785028|Q3840596"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131539",
+"gLabel": "children's literature",
+"parents": "Q11163999"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131569",
+"gLabel": "treaty",
+"parents": "Q49848|Q321839|Q820655|Q1151067|Q2635077|Q68619446"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131578",
+"gLabel": "J-pop",
+"parents": "Q10730335",
+"influences": "Q1418683"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132311",
+"gLabel": "fantasy",
+"parents": "Q1057172"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132438",
+"gLabel": "black metal",
+"parents": "Q465978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1026089",
+"gLabel": "Cajun music",
+"parents": "Q6942158"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1027879",
+"gLabel": "graphics",
+"parents": "Q36649|Q1914636"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1027999",
+"gLabel": "vocal trance",
+"parents": "Q170435"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1033073",
+"gLabel": "candombe",
+"parents": "Q23965|Q98528197|Q116173499|Q123856101"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1033912",
+"gLabel": "hard dance",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1034231",
+"gLabel": "cape jazz",
+"parents": "Q7565881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1037693",
+"gLabel": "modern rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1044478",
+"gLabel": "shoot 'em up",
+"parents": "Q4282636"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1045541",
+"gLabel": "G-funk",
+"parents": "Q164444|Q753679"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1045756",
+"gLabel": "microtonal music",
+"parents": "Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1046768",
+"gLabel": "música popular brasileira",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1046788",
+"gLabel": "eroge",
+"parents": "Q172067|Q3362070"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1053765",
+"gLabel": "short prose",
+"parents": "Q676|Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1054537",
+"gLabel": "retro style"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1054574",
+"gLabel": "romance film",
+"parents": "Q11424|Q19765983"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1055871",
+"gLabel": "Japanese rock",
+"parents": "Q11366|Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1062328",
+"gLabel": "chanson",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1062400",
+"gLabel": "chanson",
+"parents": "Q7366|Q672134"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1062702",
+"gLabel": "video game music",
+"parents": "Q107021951"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1064810",
+"gLabel": "Chinese rock",
+"parents": "Q11399|Q122537914"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1065742",
+"gLabel": "religious music",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1067089",
+"gLabel": "throat singing",
+"parents": "Q27939|Q685884|Q1982569|Q4393922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1067324",
+"gLabel": "exploitation film",
+"parents": "Q11424|Q4843694"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1071244",
+"gLabel": "punk revival",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1071873",
+"gLabel": "Chicago blues",
+"parents": "Q9759|Q640097"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1071961",
+"gLabel": "Chicago house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1074569",
+"gLabel": "chipmunk soul",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1076092",
+"gLabel": "technical death metal",
+"parents": "Q483251"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1076513",
+"gLabel": "choral music",
+"parents": "Q685884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1076539",
+"gLabel": "choro",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1077172",
+"gLabel": "instrumental hip-hop",
+"parents": "Q11401|Q639197"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1077388",
+"gLabel": "sentimental ballad",
+"parents": "Q373342|Q116690343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1078010",
+"gLabel": "martial industrial",
+"parents": "Q936942"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1078286",
+"gLabel": "military band",
+"parents": "Q762048|Q881942|Q1426710|Q80003726"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1089050",
+"gLabel": "Latin alternative",
+"parents": "Q1695023|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1091056",
+"gLabel": "funktronica",
+"parents": "Q817138",
+"influences": "Q744417|Q30632022"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1091450",
+"gLabel": "aggrotech",
+"parents": "Q4155078"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1092460",
+"gLabel": "surreal humour",
+"parents": "Q40831|Q106943510"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1092553",
+"gLabel": "Celtic fusion",
+"parents": "Q854451"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1092837",
+"gLabel": "post-bop",
+"parents": "Q8341|Q105513"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1100989",
+"gLabel": "glitch",
+"parents": "Q5569949|Q105763581"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1102161",
+"gLabel": "jungle",
+"parents": "Q188994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1109947",
+"gLabel": "ragga hip hop",
+"parents": "Q11401|Q740911"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1113204",
+"gLabel": "dub poetry",
+"parents": "Q482|Q1299260|Q7168247"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1123745",
+"gLabel": "glam punk",
+"parents": "Q76092|Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1125196",
+"gLabel": "confessional poetry",
+"parents": "Q482"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1127530",
+"gLabel": "modal jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1127539",
+"gLabel": "Delta blues",
+"parents": "Q9759|Q649823"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1127717",
+"gLabel": "investigative journalism",
+"parents": "Q11030|Q1193236"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1128018",
+"gLabel": "pastiche",
+"parents": "Q836950"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1129795",
+"gLabel": "popular science literature",
+"parents": "Q995600"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1132127",
+"gLabel": "hip hop culture",
+"parents": "Q264965"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1132152",
+"gLabel": "math rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1133657",
+"gLabel": "traditional heavy metal",
+"parents": "Q38848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1134562",
+"gLabel": "coronation anthem",
+"parents": "Q541947|Q1076513|Q122149755"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1135802",
+"gLabel": "art film",
+"parents": "Q11424"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1136331",
+"gLabel": "nu jazz",
+"parents": "Q8341|Q817138"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1136765",
+"gLabel": "uplifting trance",
+"parents": "Q170435"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1139136",
+"gLabel": "horrorcore",
+"parents": "Q11401|Q16575965"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1140700",
+"gLabel": "improvisational theatre",
+"parents": "Q11635"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1141081",
+"gLabel": "lounge music",
+"parents": "Q848399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1143752",
+"gLabel": "cumbia villera",
+"parents": "Q4789437"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1146335",
+"gLabel": "teen film",
+"parents": "Q129255705"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1147692",
+"gLabel": "goregrind",
+"parents": "Q188534"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1147752",
+"gLabel": "incidental music",
+"parents": "Q7777494"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1151259",
+"gLabel": "nueva canción",
+"parents": "Q265147|Q89363113"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1151260",
+"gLabel": "D-beat",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1151663",
+"gLabel": "novelty music",
+"parents": "Q5151495"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1152184",
+"gLabel": "Shakespearean comedy",
+"parents": "Q5151421"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1153484",
+"gLabel": "folk art",
+"parents": "Q735|Q4461766"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1159539",
+"gLabel": "dangdut",
+"parents": "Q373342|Q1210921|Q3328715|Q110794151"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1159897",
+"gLabel": "cosmicism",
+"parents": "Q5891"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1162954",
+"gLabel": "French pop",
+"parents": "Q37073|Q672134"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1164252",
+"gLabel": "deathrock",
+"parents": "Q3071|Q485395"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1165777",
+"gLabel": "UK garage",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1166158",
+"gLabel": "dark cabaret",
+"parents": "Q27976507|Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1166197",
+"gLabel": "dark metal",
+"parents": "Q465978",
+"influences": "Q186170|Q15141477|Q116972319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1166218",
+"gLabel": "dark rock",
+"parents": "Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1166618",
+"gLabel": "mathematical logic",
+"parents": "Q8078"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1166726",
+"gLabel": "grime",
+"parents": "Q6010|Q851213",
+"influences": "Q20474|Q1102161|Q1165777"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1181308",
+"gLabel": "death 'n' roll",
+"parents": "Q483251"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1182371",
+"gLabel": "deep funk",
+"parents": "Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1185390",
+"gLabel": "disco polo",
+"parents": "Q211756|Q473602"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1189206",
+"gLabel": "multiplayer online battle arena",
+"parents": "Q208189"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1190485",
+"gLabel": "post-disco",
+"parents": "Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1190502",
+"gLabel": "surrealist film",
+"parents": "Q106943510"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1190565",
+"gLabel": "jangle pop",
+"parents": "Q11366|Q484641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1191544",
+"gLabel": "kuduro",
+"parents": "Q851213|Q106588687",
+"influences": "Q170611|Q227045|Q928825|Q1051735"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1192110",
+"gLabel": "C-pop",
+"parents": "Q10730335|Q122537914"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1195253",
+"gLabel": "sea shanty",
+"parents": "Q502658|Q10669480"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1195630",
+"gLabel": "canzone napoletana",
+"parents": "Q943929|Q1048249"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1196408",
+"gLabel": "historical fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1196752",
+"gLabel": "traditional pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1198141",
+"gLabel": "business simulation game",
+"parents": "Q124695018"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1199309",
+"gLabel": "life simulation game",
+"parents": "Q1610017"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1200678",
+"gLabel": "mystery film",
+"parents": "Q6585139"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1202208",
+"gLabel": "joropo",
+"parents": "Q201022|Q2486179|Q3328778|Q51799726|Q98528197"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1207347",
+"gLabel": "Shibuya-kei",
+"parents": "Q37073|Q257533",
+"influences": "Q486263|Q842324|Q1636684|Q1856554|Q11325235"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1226395",
+"gLabel": "Dinggedicht",
+"parents": "Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1228230",
+"gLabel": "Dutch house",
+"parents": "Q627906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1233720",
+"gLabel": "young adult literature",
+"parents": "Q11163999"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1245902",
+"gLabel": "spectral music",
+"parents": "Q2568406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1249907",
+"gLabel": "Roma jazz",
+"parents": "Q8341|Q1268283"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1253172",
+"gLabel": "Southern hip-hop",
+"parents": "Q3135787"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1259016",
+"gLabel": "drill and bass",
+"parents": "Q660984",
+"influences": "Q188994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1268283",
+"gLabel": "Romani music",
+"parents": "Q3211884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1269729",
+"gLabel": "Chicago soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1271752",
+"gLabel": "Texas blues",
+"parents": "Q9759|Q6942291"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1275972",
+"gLabel": "raggacore",
+"parents": "Q903735",
+"influences": "Q2710523"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1294582",
+"gLabel": "Roman School",
+"parents": "Q16987529"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1298934",
+"gLabel": "synth-pop",
+"parents": "Q116985035"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1299260",
+"gLabel": "roots reggae",
+"parents": "Q9794"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1307909",
+"gLabel": "ligne claire"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1309336",
+"gLabel": "classic female blues",
+"parents": "Q9759|Q109719462"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1312571",
+"gLabel": "developmental novel",
+"parents": "Q8261|Q223945"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1317816",
+"gLabel": "indie folk",
+"parents": "Q42201|Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1323698",
+"gLabel": "Indian classical music",
+"parents": "Q1583807|Q98528267"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10283582",
+"gLabel": "electronic forró",
+"parents": "Q586110"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10334890",
+"gLabel": "music of Mali",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10334896",
+"gLabel": "music of Galicia",
+"parents": "Q964987"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10367221",
+"gLabel": "samba-funk",
+"parents": "Q11403|Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10367225",
+"gLabel": "samba rap",
+"parents": "Q11401|Q11403"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10466674",
+"gLabel": "dansbandspop",
+"parents": "Q105757139"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10568514",
+"gLabel": "Lo-fi"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10663882",
+"gLabel": "science fiction horror film",
+"parents": "Q200092|Q471839|Q129722891"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10801088",
+"gLabel": "Q10801088"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10801096",
+"gLabel": "Purple music",
+"parents": "Q1156957"
+},
+{
+"g": "http://www.wikidata.org/entity/Q10857409",
+"gLabel": "realism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11223087",
+"gLabel": "Persian traditional music",
+"parents": "Q1672398|Q98528260"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11304653",
+"gLabel": "suspense film"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11307326",
+"gLabel": "city pop",
+"parents": "Q37073|Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12326776",
+"gLabel": "metal music",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12362064",
+"gLabel": "emo rap",
+"parents": "Q11401",
+"influences": "Q20378|Q3930216"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12372810",
+"gLabel": "progressive jazz",
+"parents": "Q8341|Q7248857"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12378012",
+"gLabel": "religious literature",
+"parents": "Q1886036"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12479445",
+"gLabel": "congdut",
+"parents": "Q1930107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12499696",
+"gLabel": "Malay music",
+"parents": "Q10838732|Q108297183"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12736122",
+"gLabel": "muzica ușoară românească",
+"parents": "Q848399|Q852210"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12736123",
+"gLabel": "Romanian folk music",
+"parents": "Q852210|Q98528192"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12799318",
+"gLabel": "short novel",
+"parents": "Q676|Q732577|Q3328821|Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12845743",
+"gLabel": "symphonic mugham",
+"parents": "Q1474372|Q3328774"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12876995",
+"gLabel": "Greek folk music",
+"parents": "Q1465419|Q98528192"
+},
+{
+"g": "http://www.wikidata.org/entity/Q13060093",
+"gLabel": "Sufi rock",
+"parents": "Q11399|Q1755959|Q98528267"
+},
+{
+"g": "http://www.wikidata.org/entity/Q13220650",
+"gLabel": "comic opera",
+"parents": "Q1344|Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q101440473",
+"gLabel": "sierreña",
+"parents": "Q1780056"
+},
+{
+"g": "http://www.wikidata.org/entity/Q102260466",
+"gLabel": "body horror film",
+"parents": "Q200092|Q3641550"
+},
+{
+"g": "http://www.wikidata.org/entity/Q102260654",
+"gLabel": "body horror literature",
+"parents": "Q193606|Q3641550"
+},
+{
+"g": "http://www.wikidata.org/entity/Q102439494",
+"gLabel": "magic realist fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q102706436",
+"gLabel": "magic realist film",
+"parents": "Q11424"
+},
+{
+"g": "http://www.wikidata.org/entity/Q104695865",
+"gLabel": "hyperpop",
+"parents": "Q25094591|Q116985035",
+"influences": "Q997481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q104735362",
+"gLabel": "turn-based Japanese role-playing game",
+"parents": "Q5923834|Q105906396"
+},
+{
+"g": "http://www.wikidata.org/entity/Q104847359",
+"gLabel": "Brooklyn drill",
+"parents": "Q420965|Q15697534",
+"influences": "Q753679|Q876171|Q65943851|Q115691081"
+},
+{
+"g": "http://www.wikidata.org/entity/Q104847619",
+"gLabel": "tread rap",
+"parents": "Q2913982"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105334717",
+"gLabel": "progressive soul",
+"parents": "Q131272|Q7248857"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105636937",
+"gLabel": "experimental techno",
+"parents": "Q170611|Q110527222"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105636940",
+"gLabel": "leftfield house",
+"parents": "Q20502|Q65937906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105637106",
+"gLabel": "clubjazz",
+"parents": "Q105527|Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105637110",
+"gLabel": "jazz house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105637114",
+"gLabel": "deep funk revival",
+"parents": "Q850412|Q1182371"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105657448",
+"gLabel": "Belarusian folk music",
+"parents": "Q2347119|Q16679594"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105697765",
+"gLabel": "impressionist music",
+"parents": "Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105697907",
+"gLabel": "swingbeat",
+"parents": "Q850412"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105756581",
+"gLabel": "big band music",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q105757139",
+"gLabel": "dansband music",
+"parents": "Q37073|Q26302245"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106130091",
+"gLabel": "post-dubstep",
+"parents": "Q851213",
+"influences": "Q1136045|Q5510816"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106298881",
+"gLabel": "contemporary folk music",
+"parents": "Q43343|Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106368518",
+"gLabel": "pandeireteiras",
+"parents": "Q3327514|Q29881657"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106369996",
+"gLabel": "wave",
+"parents": "Q9778",
+"influences": "Q1840167|Q2913982|Q16829781|Q114880130"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106576145",
+"gLabel": "neoclassical music",
+"parents": "Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106581470",
+"gLabel": "surf rock",
+"parents": "Q220830"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106581777",
+"gLabel": "jam band music",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106590078",
+"gLabel": "Israeli folk music",
+"parents": "Q3858|Q106635221"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106591506",
+"gLabel": "bubblegum bass",
+"parents": "Q114880130"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106621114",
+"gLabel": "dark folk",
+"parents": "Q775614"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106654134",
+"gLabel": "zolo",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q106926325",
+"gLabel": "Brazilian folk music",
+"parents": "Q899215|Q98528197"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107029644",
+"gLabel": "Hari Raya music",
+"parents": "Q107033384"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107033384",
+"gLabel": "holiday music",
+"parents": "Q373342|Q122149755"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107033667",
+"gLabel": "Halloween music",
+"parents": "Q107033384"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107100968",
+"gLabel": "Huáyǔ"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107267759",
+"gLabel": "Arabic jazz",
+"parents": "Q8341|Q624044"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107290934",
+"gLabel": "hookah rap",
+"parents": "Q2572585|Q3785732"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107332291",
+"gLabel": "dancefloor drum and bass",
+"parents": "Q188994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107539904",
+"gLabel": "estrada music",
+"parents": "Q373342|Q2472420"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107572242",
+"gLabel": "progressive rap",
+"parents": "Q11401|Q7248857"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107589110",
+"gLabel": "Karelian folk music",
+"parents": "Q1417976|Q6941963|Q107686154"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1046801",
+"gLabel": "turntablism",
+"parents": "Q11401|Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1047337",
+"gLabel": "genre art",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1048469",
+"gLabel": "music of Scotland",
+"parents": "Q268673"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1049625",
+"gLabel": "musical improvisation",
+"parents": "Q214961|Q6942562"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1051575",
+"gLabel": "humppa",
+"parents": "Q959583|Q3209069"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1051735",
+"gLabel": "soca music",
+"parents": "Q3394906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1051843",
+"gLabel": "neo-prog",
+"parents": "Q49451"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11319210",
+"gLabel": "techno-pop",
+"parents": "Q1298934"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11325235",
+"gLabel": "neo-acoustic",
+"parents": "Q842324|Q1190565",
+"influences": "Q276460|Q598929|Q1207347|Q2494570"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11487510",
+"gLabel": "string quartet",
+"parents": "Q189201|Q12367929"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11660484",
+"gLabel": "denpa song",
+"parents": "Q131578|Q10846275"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11691380",
+"gLabel": "complextro",
+"parents": "Q627906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11700058",
+"gLabel": "folk-pop",
+"parents": "Q37073|Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11700065",
+"gLabel": "pop soul",
+"parents": "Q37073|Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11787389",
+"gLabel": "club/dance music",
+"parents": "Q316930"
+},
+{
+"g": "http://www.wikidata.org/entity/Q11974316",
+"gLabel": "hardcore",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12007812",
+"gLabel": "trønder rock",
+"parents": "Q186472"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12183214",
+"gLabel": "minimal music",
+"parents": "Q638"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12274232",
+"gLabel": "Bulgarian folk music",
+"parents": "Q1003981|Q6966089|Q16679594"
+},
+{
+"g": "http://www.wikidata.org/entity/Q12303833",
+"gLabel": "floral painting",
+"parents": "Q170571"
+},
+{
+"g": "http://www.wikidata.org/entity/Q107736421",
+"gLabel": "soundtrack",
+"parents": "Q61340552"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108123046",
+"gLabel": "slacker rock",
+"parents": "Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108250543",
+"gLabel": "music of Mediterranea",
+"parents": "Q1503406|Q11400811|Q106507873|Q106508039"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108297181",
+"gLabel": "Asturian folk music",
+"parents": "Q107611523|Q108615838"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108297198",
+"gLabel": "black 'n' roll",
+"parents": "Q132438"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108297209",
+"gLabel": "canzone d'autore",
+"parents": "Q3679098|Q89363113"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108466999",
+"gLabel": "comedy horror film",
+"parents": "Q157443|Q200092|Q224700"
+},
+{
+"g": "http://www.wikidata.org/entity/Q108665706",
+"gLabel": "corridos tumbados",
+"parents": "Q101440473",
+"influences": "Q869210|Q3827483|Q7309098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109626272",
+"gLabel": "natural horror film",
+"parents": "Q200092|Q116213256"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109629396",
+"gLabel": "psychological horror film",
+"parents": "Q200092|Q122360343|Q131353969"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109733304",
+"gLabel": "psychological thriller film",
+"parents": "Q590103|Q2484376|Q122360343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109833526",
+"gLabel": "Scandinavian pop",
+"parents": "Q37073|Q7050759|Q110471193"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109873092",
+"gLabel": "social media pop",
+"parents": "Q37073",
+"influences": "Q739138"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109916244",
+"gLabel": "British folk music",
+"parents": "Q268673|Q98528277"
+},
+{
+"g": "http://www.wikidata.org/entity/Q109941986",
+"gLabel": "ratchet music",
+"parents": "Q11401|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q110020243",
+"gLabel": "Swedish pop",
+"parents": "Q37073|Q10684890"
+},
+{
+"g": "http://www.wikidata.org/entity/Q110592635",
+"gLabel": "piano music",
+"parents": "Q117021621"
+},
+{
+"g": "http://www.wikidata.org/entity/Q110874774",
+"gLabel": "Rechtsrock",
+"parents": "Q11399|Q121411631"
+},
+{
+"g": "http://www.wikidata.org/entity/Q111133884",
+"gLabel": "rage",
+"parents": "Q2913982"
+},
+{
+"g": "http://www.wikidata.org/entity/Q111149309",
+"gLabel": "farming simulation game",
+"parents": "Q1036289|Q137848087"
+},
+{
+"g": "http://www.wikidata.org/entity/Q111357005",
+"gLabel": "RKT",
+"parents": "Q202930"
+},
+{
+"g": "http://www.wikidata.org/entity/Q111540535",
+"gLabel": "cantautor music",
+"parents": "Q18345375|Q89363113"
+},
+{
+"g": "http://www.wikidata.org/entity/Q113332645",
+"gLabel": "mumble rock",
+"parents": "Q487914",
+"influences": "Q3071|Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q113360774",
+"gLabel": "Q113360774",
+"parents": "Q1914636"
+},
+{
+"g": "http://www.wikidata.org/entity/Q113485322",
+"gLabel": "crime drama film",
+"parents": "Q130232|Q959790"
+},
+{
+"g": "http://www.wikidata.org/entity/Q113493820",
+"gLabel": "French electro",
+"parents": "Q627906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q113509746",
+"gLabel": "French contemporary R&B",
+"parents": "Q672134|Q850412",
+"influences": "Q131272|Q138020|Q1062400|Q1162954"
+},
+{
+"g": "http://www.wikidata.org/entity/Q114413232",
+"gLabel": "gothic horror film",
+"parents": "Q200092|Q5769663|Q114413233"
+},
+{
+"g": "http://www.wikidata.org/entity/Q114443489",
+"gLabel": "partyschlager",
+"parents": "Q851213|Q959583"
+},
+{
+"g": "http://www.wikidata.org/entity/Q115574326",
+"gLabel": "mythological art",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q115691081",
+"gLabel": "Chicago drill",
+"parents": "Q6942047|Q15697534"
+},
+{
+"g": "http://www.wikidata.org/entity/Q116148184",
+"gLabel": "crack rock steady",
+"parents": "Q10922|Q2657409"
+},
+{
+"g": "http://www.wikidata.org/entity/Q116213606",
+"gLabel": "fantastique",
+"parents": "Q6647667|Q7644030"
+},
+{
+"g": "http://www.wikidata.org/entity/Q116462242",
+"gLabel": "LGBTQ+ art",
+"parents": "Q838948"
+},
+{
+"g": "http://www.wikidata.org/entity/Q116514801",
+"gLabel": "historical drama film",
+"parents": "Q130232|Q7168625|Q17013749"
+},
+{
+"g": "http://www.wikidata.org/entity/Q116958279",
+"gLabel": "organ music",
+"parents": "Q117021515"
+},
+{
+"g": "http://www.wikidata.org/entity/Q117288153",
+"gLabel": "harp music",
+"parents": "Q119142737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q117743073",
+"gLabel": "Pop koplo"
+},
+{
+"g": "http://www.wikidata.org/entity/Q119522226",
+"gLabel": "occasional poem",
+"parents": "Q482"
+},
+{
+"g": "http://www.wikidata.org/entity/Q121667432",
+"gLabel": "psychedelic rap",
+"parents": "Q11401|Q846119"
+},
+{
+"g": "http://www.wikidata.org/entity/Q122352085",
+"gLabel": "surrealist literature",
+"parents": "Q106943510"
+},
+{
+"g": "http://www.wikidata.org/entity/Q123707590",
+"gLabel": "pop urbaine",
+"parents": "Q37073|Q672134|Q2529400",
+"influences": "Q850412|Q2572585|Q25099840"
+},
+{
+"g": "http://www.wikidata.org/entity/Q123907465",
+"gLabel": "Michigan rap",
+"parents": "Q3135787|Q6942180"
+},
+{
+"g": "http://www.wikidata.org/entity/Q124312240",
+"gLabel": "Afro fusion",
+"parents": "Q4794612"
+},
+{
+"g": "http://www.wikidata.org/entity/Q124357128",
+"gLabel": "gabberpop",
+"parents": "Q37073|Q820049"
+},
+{
+"g": "http://www.wikidata.org/entity/Q124791567",
+"gLabel": "Drum and bass electronic rock",
+"parents": "Q188994|Q325504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q126281100",
+"gLabel": "New York drill",
+"parents": "Q420965|Q15697534"
+},
+{
+"g": "http://www.wikidata.org/entity/Q126335126",
+"gLabel": "hypertechno",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q127738900",
+"gLabel": "teen horror film",
+"parents": "Q200092|Q1146335"
+},
+{
+"g": "http://www.wikidata.org/entity/Q130392790",
+"gLabel": "Gothic pop",
+"parents": "Q37073|Q13646229"
+},
+{
+"g": "http://www.wikidata.org/entity/Q131535017",
+"gLabel": "Argentine hip-hop",
+"parents": "Q645992|Q3827483"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132531661",
+"gLabel": "leftist music",
+"parents": "Q28146601"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132531675",
+"gLabel": "feminist music",
+"parents": "Q1246516|Q132531661"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1344",
+"gLabel": "opera",
+"parents": "Q9730|Q207628|Q7777494|Q123777276"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1661",
+"gLabel": "verse",
+"parents": "Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1772",
+"gLabel": "epitaph",
+"parents": "Q121614747"
+},
+{
+"g": "http://www.wikidata.org/entity/Q14378",
+"gLabel": "Neoclassicism",
+"parents": "Q31793078"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17514",
+"gLabel": "graffiti",
+"parents": "Q17516"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17723",
+"gLabel": "Classical period",
+"parents": "Q9730|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18535",
+"gLabel": "allegory",
+"parents": "Q182545|Q843227"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18957",
+"gLabel": "mainstream",
+"parents": "Q264965|Q1387659"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132612",
+"gLabel": "Catholic Mass",
+"parents": "Q6783971"
+},
+{
+"g": "http://www.wikidata.org/entity/Q134147",
+"gLabel": "pop art",
+"influences": "Q1004|Q6034|Q37038|Q131265|Q177725"
+},
+{
+"g": "http://www.wikidata.org/entity/Q134194",
+"gLabel": "fresco painting",
+"parents": "Q118495704"
+},
+{
+"g": "http://www.wikidata.org/entity/Q134307",
+"gLabel": "portrait",
+"parents": "Q386724|Q478798"
+},
+{
+"g": "http://www.wikidata.org/entity/Q135637",
+"gLabel": "chiptune",
+"parents": "Q19678100|Q106422444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q136472",
+"gLabel": "historical fiction",
+"parents": "Q1196408|Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q138020",
+"gLabel": "French hip-hop",
+"parents": "Q672134|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q141126",
+"gLabel": "free verse"
+},
+{
+"g": "http://www.wikidata.org/entity/Q141459",
+"gLabel": "conscious hip-hop",
+"parents": "Q6010|Q11401|Q969663"
+},
+{
+"g": "http://www.wikidata.org/entity/Q145806",
+"gLabel": "stand-up comedy",
+"parents": "Q40831|Q184485"
+},
+{
+"g": "http://www.wikidata.org/entity/Q147516",
+"gLabel": "magic realism",
+"parents": "Q38166|Q10857409"
+},
+{
+"g": "http://www.wikidata.org/entity/Q148163",
+"gLabel": "zarzuela",
+"parents": "Q1344|Q1370345|Q109272409"
+},
+{
+"g": "http://www.wikidata.org/entity/Q149537",
+"gLabel": "novella",
+"parents": "Q676|Q87482979"
+},
+{
+"g": "http://www.wikidata.org/entity/Q153071",
+"gLabel": "polka",
+"parents": "Q1085001|Q108437850"
+},
+{
+"g": "http://www.wikidata.org/entity/Q153946",
+"gLabel": "punk subculture",
+"parents": "Q188976|Q3007447"
+},
+{
+"g": "http://www.wikidata.org/entity/Q155171",
+"gLabel": "cover version",
+"parents": "Q379755|Q107528122"
+},
+{
+"g": "http://www.wikidata.org/entity/Q156035",
+"gLabel": "opinion journalism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q157394",
+"gLabel": "fantasy film",
+"parents": "Q132311|Q2973181"
+},
+{
+"g": "http://www.wikidata.org/entity/Q157443",
+"gLabel": "comedy film",
+"parents": "Q11424|Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q158607",
+"gLabel": "marine art",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q162150",
+"gLabel": "abstraction"
+},
+{
+"g": "http://www.wikidata.org/entity/Q163775",
+"gLabel": "medieval music",
+"parents": "Q436016|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q164444",
+"gLabel": "funk",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q167776",
+"gLabel": "Italian neorealism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q168796",
+"gLabel": "spirituality",
+"parents": "Q781413"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170238",
+"gLabel": "sitcom",
+"parents": "Q9335576|Q121356781"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170384",
+"gLabel": "operetta",
+"parents": "Q785479|Q123777276"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170435",
+"gLabel": "trance",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170519",
+"gLabel": "virtual reality",
+"parents": "Q45045|Q659563|Q25052165|Q107307154"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170539",
+"gLabel": "parody",
+"parents": "Q35874"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170571",
+"gLabel": "still life",
+"parents": "Q5448026"
+},
+{
+"g": "http://www.wikidata.org/entity/Q170611",
+"gLabel": "techno",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q172980",
+"gLabel": "Western film",
+"parents": "Q12912091|Q21590660"
+},
+{
+"g": "http://www.wikidata.org/entity/Q173436",
+"gLabel": "Minimalism",
+"influences": "Q878985"
+},
+{
+"g": "http://www.wikidata.org/entity/Q174526",
+"gLabel": "cyberpunk",
+"parents": "Q24925|Q15062348"
+},
+{
+"g": "http://www.wikidata.org/entity/Q174864",
+"gLabel": "elegy",
+"parents": "Q182357"
+},
+{
+"g": "http://www.wikidata.org/entity/Q174873",
+"gLabel": "cantata",
+"parents": "Q9730|Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q177220",
+"gLabel": "singer",
+"parents": "Q639669|Q1294626|Q108289408"
+},
+{
+"g": "http://www.wikidata.org/entity/Q178145",
+"gLabel": "gothic metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q178985",
+"gLabel": "ode",
+"parents": "Q182357|Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q179461",
+"gLabel": "religious text",
+"parents": "Q49848|Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q179465",
+"gLabel": "polyphony"
+},
+{
+"g": "http://www.wikidata.org/entity/Q179875",
+"gLabel": "debate",
+"parents": "Q3030248"
+},
+{
+"g": "http://www.wikidata.org/entity/Q180268",
+"gLabel": "gospel music",
+"parents": "Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q180902",
+"gLabel": "socialist realism",
+"influences": "Q6186|Q2470594"
+},
+{
+"g": "http://www.wikidata.org/entity/Q181001",
+"gLabel": "erotica",
+"parents": "Q838948"
+},
+{
+"g": "http://www.wikidata.org/entity/Q181010",
+"gLabel": "hard bop",
+"parents": "Q105513"
+},
+{
+"g": "http://www.wikidata.org/entity/Q181014",
+"gLabel": "fugue",
+"parents": "Q9730|Q186393|Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q181861",
+"gLabel": "noise rock",
+"parents": "Q11399|Q726239"
+},
+{
+"g": "http://www.wikidata.org/entity/Q182659",
+"gLabel": "ballad",
+"parents": "Q474090|Q5185279|Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q182956",
+"gLabel": "portrait photography",
+"parents": "Q11633|Q134307"
+},
+{
+"g": "http://www.wikidata.org/entity/Q183308",
+"gLabel": "New Age",
+"parents": "Q9174|Q49773"
+},
+{
+"g": "http://www.wikidata.org/entity/Q183504",
+"gLabel": "indie rock",
+"parents": "Q11366|Q42201"
+},
+{
+"g": "http://www.wikidata.org/entity/Q183862",
+"gLabel": "metalcore",
+"parents": "Q10922|Q465978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185162",
+"gLabel": "Latin rock",
+"parents": "Q11399|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185298",
+"gLabel": "a cappella",
+"parents": "Q685884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185529",
+"gLabel": "pornographic film",
+"parents": "Q291|Q5193883"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185598",
+"gLabel": "diary",
+"parents": "Q43013|Q763835|Q2267856|Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185652",
+"gLabel": "ragtime",
+"parents": "Q373342|Q7139128|Q107718737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185676",
+"gLabel": "fado",
+"parents": "Q106556293"
+},
+{
+"g": "http://www.wikidata.org/entity/Q185867",
+"gLabel": "film noir",
+"parents": "Q11424|Q26221026"
+},
+{
+"g": "http://www.wikidata.org/entity/Q186170",
+"gLabel": "doom metal",
+"parents": "Q465978",
+"influences": "Q47670|Q236932"
+},
+{
+"g": "http://www.wikidata.org/entity/Q186286",
+"gLabel": "vaudeville",
+"parents": "Q17172848|Q117187901"
+},
+{
+"g": "http://www.wikidata.org/entity/Q186424",
+"gLabel": "detective fiction",
+"parents": "Q5937792|Q6585139"
+},
+{
+"g": "http://www.wikidata.org/entity/Q186472",
+"gLabel": "folk rock",
+"parents": "Q11399",
+"influences": "Q43343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q187760",
+"gLabel": "new wave",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q188285",
+"gLabel": "motet",
+"parents": "Q9730|Q207628|Q1076513"
+},
+{
+"g": "http://www.wikidata.org/entity/Q188450",
+"gLabel": "electropop",
+"parents": "Q116985035",
+"influences": "Q627906|Q861823"
+},
+{
+"g": "http://www.wikidata.org/entity/Q188473",
+"gLabel": "action film",
+"parents": "Q11424|Q1762165"
+},
+{
+"g": "http://www.wikidata.org/entity/Q188534",
+"gLabel": "grindcore",
+"parents": "Q10922|Q465978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q188539",
+"gLabel": "glam metal",
+"parents": "Q83270|Q12326776|Q65937876",
+"influences": "Q76092|Q116690325"
+},
+{
+"g": "http://www.wikidata.org/entity/Q188994",
+"gLabel": "drum and bass",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q189045",
+"gLabel": "Britpop",
+"parents": "Q11366|Q484641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q189201",
+"gLabel": "chamber music",
+"parents": "Q9730|Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q189825",
+"gLabel": "salsa",
+"parents": "Q1457972"
+},
+{
+"g": "http://www.wikidata.org/entity/Q191163",
+"gLabel": "landscape painting",
+"parents": "Q11629|Q93184|Q3305213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q191489",
+"gLabel": "melodrama",
+"parents": "Q25372|Q21010853"
+},
+{
+"g": "http://www.wikidata.org/entity/Q191776",
+"gLabel": "apologetics",
+"parents": "Q34178"
+},
+{
+"g": "http://www.wikidata.org/entity/Q192110",
+"gLabel": "self-portrait",
+"parents": "Q134307"
+},
+{
+"g": "http://www.wikidata.org/entity/Q192782",
+"gLabel": "Gothic novel",
+"parents": "Q8261|Q10992055|Q19715429"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193121",
+"gLabel": "epigram",
+"parents": "Q187931|Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1325963",
+"gLabel": "electro funk",
+"parents": "Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1325966",
+"gLabel": "electro wave"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1326777",
+"gLabel": "electroacoustic music",
+"parents": "Q9778|Q612024|Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1326821",
+"gLabel": "thesis novel",
+"parents": "Q2016518"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1335569",
+"gLabel": "techstep",
+"parents": "Q188994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1338153",
+"gLabel": "20th-century classical music",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1339121",
+"gLabel": "contemporary worship music",
+"parents": "Q4613441|Q8812109"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1339864",
+"gLabel": "sport film",
+"parents": "Q11424|Q22925400"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1341831",
+"gLabel": "postcyberpunk",
+"parents": "Q24925"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1342372",
+"gLabel": "monster film",
+"parents": "Q2973181"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1362878",
+"gLabel": "Neue Deutsche Todeskunst",
+"parents": "Q2743758|Q3840596"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1368139",
+"gLabel": "Esperanto music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1370345",
+"gLabel": "musical theater",
+"parents": "Q11635|Q61340552"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1371364",
+"gLabel": "ethno jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1373485",
+"gLabel": "underground music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1374731",
+"gLabel": "Eurodisco",
+"parents": "Q58339"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1378776",
+"gLabel": "music of Ireland",
+"parents": "Q21971297"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1379958",
+"gLabel": "contemporary Christian music",
+"parents": "Q373342|Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1386554",
+"gLabel": "Japanese ska",
+"parents": "Q54365|Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1391336",
+"gLabel": "comedy rock",
+"parents": "Q11399|Q5151495"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1393741",
+"gLabel": "gnomic poetry"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1399695",
+"gLabel": "Chicano rap",
+"parents": "Q753679|Q3827483"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1400853",
+"gLabel": "portrait painting",
+"parents": "Q5448026"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1413570",
+"gLabel": "sardana",
+"parents": "Q108181145|Q17080806|Q20102359"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1415090",
+"gLabel": "film score composer",
+"parents": "Q36834|Q34388953"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1418683",
+"gLabel": "kayōkyoku",
+"parents": "Q37073|Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1418745",
+"gLabel": "dark romanticism",
+"parents": "Q37068"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1422746",
+"gLabel": "action role-playing game",
+"parents": "Q270948|Q744038"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1425111",
+"gLabel": "western music",
+"parents": "Q83440"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1425661",
+"gLabel": "folk punk",
+"parents": "Q25554481",
+"influences": "Q3071|Q235858"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1428637",
+"gLabel": "spoken word",
+"parents": "Q482|Q184485"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1430587",
+"gLabel": "minimal techno",
+"parents": "Q170611|Q141085400"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1431327",
+"gLabel": "pub rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1432934",
+"gLabel": "Paisley Underground",
+"parents": "Q703778|Q1190565|Q122947986"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1433099",
+"gLabel": "tronie",
+"parents": "Q134307"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1433387",
+"gLabel": "drone metal",
+"parents": "Q12326776",
+"influences": "Q650316"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1435485",
+"gLabel": "axé",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1435509",
+"gLabel": "folktronica",
+"parents": "Q817138"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1436228",
+"gLabel": "gwerz",
+"parents": "Q1229479|Q15974722"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1437709",
+"gLabel": "canción",
+"parents": "Q727781"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1443316",
+"gLabel": "Christmas music",
+"parents": "Q107033384"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1455292",
+"gLabel": "French house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1455932",
+"gLabel": "frevo",
+"parents": "Q899215|Q10264148|Q114239322"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1457545",
+"gLabel": "pagan metal",
+"parents": "Q465978|Q65047322"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1465419",
+"gLabel": "music of Greece",
+"parents": "Q3211884|Q106508039"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1470503",
+"gLabel": "semba",
+"parents": "Q98528185|Q106588687"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1474372",
+"gLabel": "mugham",
+"parents": "Q724104|Q98528260"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1474729",
+"gLabel": "humorous comics",
+"parents": "Q1004|Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1482325",
+"gLabel": "Islamic music",
+"parents": "Q1065742"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1485271",
+"gLabel": "children's opera",
+"parents": "Q1344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1490170",
+"gLabel": "slowcore",
+"parents": "Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1500364",
+"gLabel": "psychedelic folk",
+"parents": "Q846119|Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1503406",
+"gLabel": "music of the Middle East",
+"parents": "Q525073|Q11400811"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1507298",
+"gLabel": "lo-fi music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1515757",
+"gLabel": "jump blues",
+"parents": "Q9759"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1518063",
+"gLabel": "Ottoman classical music",
+"parents": "Q1074080|Q98528260"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1519864",
+"gLabel": "sung poetry",
+"parents": "Q89363113|Q97375316"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1524296",
+"gLabel": "Neue Volksmusik",
+"parents": "Q2743758|Q3328681"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1530455",
+"gLabel": "vocal jazz",
+"parents": "Q8341|Q685884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1534821",
+"gLabel": "golden age hip-hop",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1537056",
+"gLabel": "light music",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1538765",
+"gLabel": "gothabilly",
+"parents": "Q13627677|Q13646229"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1540495",
+"gLabel": "puirt à beul",
+"parents": "Q685884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1541229",
+"gLabel": "American folk music",
+"parents": "Q235858|Q2267955"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1544863",
+"gLabel": "music of Cuba",
+"parents": "Q727781|Q108151792"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1546028",
+"gLabel": "Philadelphia soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1546995",
+"gLabel": "piano sonata",
+"parents": "Q131269|Q1746015"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1548170",
+"gLabel": "musical comedy",
+"parents": "Q2743|Q5151421|Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1548603",
+"gLabel": "West Coast jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1551015",
+"gLabel": "group portrait",
+"parents": "Q134307"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1552806",
+"gLabel": "guaracha",
+"parents": "Q1544863"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1564596",
+"gLabel": "taarab",
+"parents": "Q106586248"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1567032",
+"gLabel": "Southern soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1567963",
+"gLabel": "sing-along",
+"parents": "Q27939|Q1656682"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1574985",
+"gLabel": "Vallenato",
+"parents": "Q920883|Q3328778|Q3394906|Q107718539"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1583807",
+"gLabel": "art music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1585075",
+"gLabel": "breakbeat hardcore",
+"parents": "Q388906|Q663519|Q898709"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1606591",
+"gLabel": "reggae fusion",
+"parents": "Q9794"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1615483",
+"gLabel": "soul jazz",
+"parents": "Q8341|Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1616750",
+"gLabel": "deadpan",
+"parents": "Q35874"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1620079",
+"gLabel": "hipster hop",
+"parents": "Q438503"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1621467",
+"gLabel": "symphonic black metal",
+"parents": "Q132438|Q486415"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1622217",
+"gLabel": "figurative art",
+"parents": "Q36649"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1622261",
+"gLabel": "Latin metal",
+"parents": "Q12326776|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1627155",
+"gLabel": "honky-tonk",
+"parents": "Q187456"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1632601",
+"gLabel": "nuevo tango",
+"parents": "Q14390274"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1634085",
+"gLabel": "tecno brega",
+"parents": "Q2464314|Q10334891|Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1636684",
+"gLabel": "yé-yé",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1640319",
+"gLabel": "experimental music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1641839",
+"gLabel": "experimental rock",
+"parents": "Q11399|Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1643549",
+"gLabel": "dance-punk",
+"parents": "Q598929"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1650296",
+"gLabel": "instrumental rock",
+"parents": "Q11399|Q639197"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1658757",
+"gLabel": "illbient",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1662181",
+"gLabel": "New Primitivism",
+"parents": "Q11399|Q1522794"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1672398",
+"gLabel": "music of Iran",
+"parents": "Q1503406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1673922",
+"gLabel": "isicathamiya",
+"parents": "Q185298|Q98528232"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1683348",
+"gLabel": "Japanese hip-hop",
+"parents": "Q257533|Q4806789"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1684520",
+"gLabel": "jazz blues",
+"parents": "Q8341|Q9759"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1692318",
+"gLabel": "modinha",
+"parents": "Q106926325"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1695023",
+"gLabel": "alternative music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1702909",
+"gLabel": "raga rock",
+"parents": "Q206159"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1715700",
+"gLabel": "Jùjú music",
+"parents": "Q9048265"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1716019",
+"gLabel": "Jewish music",
+"parents": "Q3570024"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1730388",
+"gLabel": "Western swing",
+"parents": "Q83440",
+"influences": "Q83440|Q203775"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1736883",
+"gLabel": "kwela",
+"parents": "Q2798694"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1737332",
+"gLabel": "mainstream jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1744304",
+"gLabel": "sound collage",
+"parents": "Q170593|Q207628|Q5969884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1744327",
+"gLabel": "sound art",
+"parents": "Q378604|Q968159|Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1746015",
+"gLabel": "piano piece",
+"parents": "Q11787388|Q105543609|Q110592635"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1746028",
+"gLabel": "piano concerto",
+"parents": "Q207628|Q110592635|Q117043458"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1750049",
+"gLabel": "modern jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1752683",
+"gLabel": "soukous",
+"parents": "Q387407|Q3453150|Q106588687"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1754592",
+"gLabel": "nerdcore",
+"parents": "Q11401|Q19678100"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1755412",
+"gLabel": "playback singer",
+"parents": "Q177220|Q451967"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1756101",
+"gLabel": "nu skool breaks",
+"parents": "Q663519"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1759189",
+"gLabel": "mangue bit",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1770695",
+"gLabel": "Hindustani classical music",
+"parents": "Q1323698"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1772422",
+"gLabel": "stoner metal",
+"parents": "Q12326776",
+"influences": "Q186170|Q193355|Q206159"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1773654",
+"gLabel": "country folk",
+"parents": "Q83440|Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1775316",
+"gLabel": "progg",
+"parents": "Q11399|Q37073|Q846784|Q132531661"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1775526",
+"gLabel": "Contradanza",
+"parents": "Q11639"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1776156",
+"gLabel": "girls with guns",
+"parents": "Q188473"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1779294",
+"gLabel": "space age pop",
+"parents": "Q37073|Q848399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1780056",
+"gLabel": "norteño",
+"parents": "Q373342|Q7309098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1782649",
+"gLabel": "long poem",
+"parents": "Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1784032",
+"gLabel": "viking rock",
+"parents": "Q274401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1784106",
+"gLabel": "powerviolence",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1785028",
+"gLabel": "sleaze rock",
+"parents": "Q188539",
+"influences": "Q76092|Q83270|Q193355|Q379033|Q1123745|Q3908370"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1786724",
+"gLabel": "marrabenta",
+"parents": "Q2294872"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1795903",
+"gLabel": "Kölschrock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1798870",
+"gLabel": "pagan folk",
+"parents": "Q65047322|Q98528192"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1815364",
+"gLabel": "makossa",
+"parents": "Q316930|Q106588687"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1840167",
+"gLabel": "witch house",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1868278",
+"gLabel": "black doom",
+"parents": "Q132438|Q186170"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1878514",
+"gLabel": "post-black metal",
+"parents": "Q41343|Q132438|Q209137"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1884689",
+"gLabel": "Indo pop",
+"parents": "Q37073|Q1210921"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1890098",
+"gLabel": "new beat",
+"parents": "Q372103"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1891685",
+"gLabel": "Russian chanson",
+"parents": "Q373342|Q2498201"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1899347",
+"gLabel": "post-punk revival",
+"parents": "Q183504|Q598929"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1913888",
+"gLabel": "power noise",
+"parents": "Q726239|Q936942"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1914924",
+"gLabel": "mbaqanga",
+"parents": "Q2798694"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1924246",
+"gLabel": "religious poems",
+"parents": "Q482|Q12378012"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1929352",
+"gLabel": "roots rock",
+"parents": "Q11399|Q2267955"
+},
+{
+"g": "http://www.wikidata.org/entity/Q181897",
+"gLabel": "stride piano",
+"parents": "Q8341|Q185652"
+},
+{
+"g": "http://www.wikidata.org/entity/Q182015",
+"gLabel": "thriller",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q182357",
+"gLabel": "lyric poetry",
+"parents": "Q482|Q3326349"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1403744",
+"gLabel": "electro-industrial",
+"parents": "Q9778|Q936942",
+"influences": "Q372103"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1413061",
+"gLabel": "tropicália",
+"parents": "Q1046768",
+"influences": "Q2907232"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1931130",
+"gLabel": "funk carioca",
+"parents": "Q117745223"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1931555",
+"gLabel": "microhouse",
+"parents": "Q20502|Q141085400"
+},
+{
+"g": "http://www.wikidata.org/entity/Q13586773",
+"gLabel": "war metal",
+"parents": "Q132438"
+},
+{
+"g": "http://www.wikidata.org/entity/Q13627677",
+"gLabel": "psychobilly",
+"parents": "Q3071|Q203720"
+},
+{
+"g": "http://www.wikidata.org/entity/Q13634037",
+"gLabel": "samba-jazz",
+"parents": "Q8341|Q11403"
+},
+{
+"g": "http://www.wikidata.org/entity/Q14390274",
+"gLabel": "tango",
+"parents": "Q316930|Q727781|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q14546558",
+"gLabel": "neo-bop jazz",
+"parents": "Q181010"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15042720",
+"gLabel": "copla",
+"parents": "Q1862748|Q9048257"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15062348",
+"gLabel": "dystopian fiction",
+"parents": "Q24925"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15300817",
+"gLabel": "big room house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15629158",
+"gLabel": "medieval metal",
+"parents": "Q484179"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15697534",
+"gLabel": "drill",
+"parents": "Q11401|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15733887",
+"gLabel": "vaporwave",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15830404",
+"gLabel": "bolero",
+"parents": "Q727781|Q3328778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15974722",
+"gLabel": "Breton song",
+"parents": "Q7366|Q910606"
+},
+{
+"g": "http://www.wikidata.org/entity/Q15975701",
+"gLabel": "narodnozabavna glasba",
+"parents": "Q252833|Q3328681|Q16679594"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16011695",
+"gLabel": "vocal surf",
+"parents": "Q220830|Q484641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16024685",
+"gLabel": "Afro-soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16056349",
+"gLabel": "Indian rock",
+"parents": "Q11399|Q531426"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16096634",
+"gLabel": "kawaii metal",
+"parents": "Q12326776",
+"influences": "Q131578"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16152327",
+"gLabel": "Ukrainian pop",
+"parents": "Q155858|Q117000933"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16241990",
+"gLabel": "Chicano rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16250593",
+"gLabel": "pub rock",
+"parents": "Q3437817"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16295131",
+"gLabel": "urban cowboy",
+"parents": "Q2280497"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16527140",
+"gLabel": "adult-oriented rock",
+"parents": "Q379033"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16562829",
+"gLabel": "harsh noise",
+"parents": "Q726239"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16829781",
+"gLabel": "cloud rap",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16836684",
+"gLabel": "Electropop"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16848795",
+"gLabel": "Instrumental"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16855754",
+"gLabel": "blackgaze",
+"parents": "Q65937017",
+"influences": "Q41343|Q209137|Q272167"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16861950",
+"gLabel": "mysticism",
+"parents": "Q34394"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16875712",
+"gLabel": "animal art",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16957979",
+"gLabel": "Choral"
+},
+{
+"g": "http://www.wikidata.org/entity/Q16986699",
+"gLabel": "cha-cha-chá",
+"parents": "Q316930|Q1544863|Q3328778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17007779",
+"gLabel": "Latin Christian music",
+"parents": "Q1379958|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17013749",
+"gLabel": "historical film",
+"parents": "Q11424|Q1196408"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17053024",
+"gLabel": "folkhop",
+"parents": "Q854844"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17091278",
+"gLabel": "Romanian muzica populara",
+"parents": "Q852210|Q3328681|Q117000933"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17111414",
+"gLabel": "township music",
+"parents": "Q7565881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17112404",
+"gLabel": "insult comedy",
+"parents": "Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17119147",
+"gLabel": "indie hip-hop",
+"parents": "Q11401|Q42201"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17172848",
+"gLabel": "theatre"
+},
+{
+"g": "http://www.wikidata.org/entity/Q17991521",
+"gLabel": "tale",
+"parents": "Q8253|Q3328821"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18110001",
+"gLabel": "Azerbaijani pop",
+"parents": "Q37073|Q724104"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18126969",
+"gLabel": "Krishnacore",
+"parents": "Q108865641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18129813",
+"gLabel": "music of Egypt",
+"parents": "Q1503406|Q11400811"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18342587",
+"gLabel": "tropical house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18345375",
+"gLabel": "Latin music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18353841",
+"gLabel": "architectural painting",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18370965",
+"gLabel": "Pinoy pop",
+"parents": "Q37073|Q3328743"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18391540",
+"gLabel": "Christian R&B",
+"parents": "Q45981|Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18536349",
+"gLabel": "polemical lampoon",
+"parents": "Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18660751",
+"gLabel": "Manserock"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18811686",
+"gLabel": "interior view",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q18915482",
+"gLabel": "mincecore",
+"parents": "Q10922|Q188534"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132598288",
+"gLabel": "anti-racist music",
+"parents": "Q582965|Q132531661"
+},
+{
+"g": "http://www.wikidata.org/entity/Q132967668",
+"gLabel": "Q132967668"
+},
+{
+"g": "http://www.wikidata.org/entity/Q133040435",
+"gLabel": "Q133040435"
+},
+{
+"g": "http://www.wikidata.org/entity/Q133294481",
+"gLabel": "Puerto Rican hip-hop",
+"parents": "Q427183|Q3827483"
+},
+{
+"g": "http://www.wikidata.org/entity/Q137441526",
+"gLabel": "stoner rap",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q137705218",
+"gLabel": "divani",
+"parents": "Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q139033419",
+"gLabel": "Bay Area hip-hop",
+"parents": "Q429264"
+},
+{
+"g": "http://www.wikidata.org/entity/Q139971303",
+"gLabel": "Q139971303"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2743",
+"gLabel": "musical play",
+"parents": "Q25379|Q2431196|Q43099500|Q123777276"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20378",
+"gLabel": "alternative metal",
+"parents": "Q1695023|Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20474",
+"gLabel": "dubstep",
+"parents": "Q114880130",
+"influences": "Q212688|Q1751409"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20502",
+"gLabel": "house music",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20903",
+"gLabel": "brostep",
+"parents": "Q20474"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21092",
+"gLabel": "moombahton",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q24383",
+"gLabel": "German rock",
+"parents": "Q11399|Q2743758"
+},
+{
+"g": "http://www.wikidata.org/entity/Q24925",
+"gLabel": "science fiction",
+"parents": "Q9326077"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25116",
+"gLabel": "Argentine tango",
+"parents": "Q338450|Q14390274|Q110207339"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25372",
+"gLabel": "drama",
+"parents": "Q1318295"
+},
+{
+"g": "http://www.wikidata.org/entity/Q26473",
+"gLabel": "Gregorian chant",
+"parents": "Q827775|Q2707688"
+},
+{
+"g": "http://www.wikidata.org/entity/Q27190",
+"gLabel": "proto-punk",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q27801",
+"gLabel": "non-fiction literature",
+"parents": "Q213051"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193207",
+"gLabel": "ambient music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193217",
+"gLabel": "madrigal",
+"parents": "Q9730|Q179465|Q207628|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193355",
+"gLabel": "blues rock",
+"parents": "Q9759|Q11399",
+"influences": "Q9759"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193359",
+"gLabel": "transcendence"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193434",
+"gLabel": "waltz",
+"parents": "Q1085001"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193544",
+"gLabel": "music theory",
+"parents": "Q17737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193606",
+"gLabel": "horror literature",
+"parents": "Q8242|Q16575965|Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q193979",
+"gLabel": "farce",
+"parents": "Q40831|Q17172848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q194172",
+"gLabel": "nocturne",
+"parents": "Q9730|Q1063010"
+},
+{
+"g": "http://www.wikidata.org/entity/Q196999",
+"gLabel": "Zeuhl",
+"parents": "Q3630966"
+},
+{
+"g": "http://www.wikidata.org/entity/Q197949",
+"gLabel": "post-apocalyptic fiction",
+"parents": "Q9326077"
+},
+{
+"g": "http://www.wikidata.org/entity/Q200092",
+"gLabel": "horror film",
+"parents": "Q16575965"
+},
+{
+"g": "http://www.wikidata.org/entity/Q201022",
+"gLabel": "folk dance",
+"parents": "Q3209069"
+},
+{
+"g": "http://www.wikidata.org/entity/Q201405",
+"gLabel": "Renaissance music",
+"parents": "Q9730|Q1133779|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q202534",
+"gLabel": "recitative",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q202930",
+"gLabel": "reggaeton",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q203005",
+"gLabel": "suite",
+"parents": "Q245596"
+},
+{
+"g": "http://www.wikidata.org/entity/Q203209",
+"gLabel": "conceptual art",
+"parents": "Q735",
+"influences": "Q5912|Q539750|Q572916"
+},
+{
+"g": "http://www.wikidata.org/entity/Q203720",
+"gLabel": "rockabilly",
+"parents": "Q7749"
+},
+{
+"g": "http://www.wikidata.org/entity/Q203775",
+"gLabel": "swing",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q205049",
+"gLabel": "world music",
+"parents": "Q373342|Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q205560",
+"gLabel": "trip hop",
+"parents": "Q251192",
+"influences": "Q11401|Q817138"
+},
+{
+"g": "http://www.wikidata.org/entity/Q206159",
+"gLabel": "psychedelic rock",
+"parents": "Q11399|Q846119"
+},
+{
+"g": "http://www.wikidata.org/entity/Q207338",
+"gLabel": "string quartet",
+"parents": "Q1135557|Q11072804"
+},
+{
+"g": "http://www.wikidata.org/entity/Q207378",
+"gLabel": "big band",
+"parents": "Q42998|Q1684430"
+},
+{
+"g": "http://www.wikidata.org/entity/Q207393",
+"gLabel": "concept album",
+"parents": "Q482994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q207591",
+"gLabel": "Romantic music",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q208239",
+"gLabel": "salsa",
+"parents": "Q316930|Q3328778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q208341",
+"gLabel": "pasodoble",
+"parents": "Q211025|Q9048257|Q116174743"
+},
+{
+"g": "http://www.wikidata.org/entity/Q208370",
+"gLabel": "cha-cha-cha",
+"parents": "Q1457972"
+},
+{
+"g": "http://www.wikidata.org/entity/Q208494",
+"gLabel": "industrial metal",
+"parents": "Q936942|Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q208505",
+"gLabel": "crime novel",
+"parents": "Q8261|Q20664530"
+},
+{
+"g": "http://www.wikidata.org/entity/Q208555",
+"gLabel": "parable",
+"parents": "Q18534|Q36192|Q185816|Q1318295"
+},
+{
+"g": "http://www.wikidata.org/entity/Q209137",
+"gLabel": "post-rock",
+"parents": "Q1641839",
+"influences": "Q272167|Q320592"
+},
+{
+"g": "http://www.wikidata.org/entity/Q209498",
+"gLabel": "2 tone",
+"parents": "Q54365"
+},
+{
+"g": "http://www.wikidata.org/entity/Q209741",
+"gLabel": "programme music",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211025",
+"gLabel": "march",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211418",
+"gLabel": "British Invasion",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211573",
+"gLabel": "garage rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211723",
+"gLabel": "speed metal",
+"parents": "Q38848|Q465978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211745",
+"gLabel": "atonality",
+"parents": "Q11895763|Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211756",
+"gLabel": "dance-pop",
+"parents": "Q37073|Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q211781",
+"gLabel": "free jazz",
+"parents": "Q790188"
+},
+{
+"g": "http://www.wikidata.org/entity/Q212024",
+"gLabel": "spirituals",
+"parents": "Q388207|Q1541229|Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q212431",
+"gLabel": "installation art"
+},
+{
+"g": "http://www.wikidata.org/entity/Q212688",
+"gLabel": "dub music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q212781",
+"gLabel": "Spaghetti Western",
+"parents": "Q1067324|Q116771781"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213051",
+"gLabel": "non-fiction",
+"parents": "Q47461344|Q386724"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213121",
+"gLabel": "new age music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213149",
+"gLabel": "viking metal",
+"parents": "Q132438|Q484179"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213156",
+"gLabel": "performance art",
+"parents": "Q735|Q114088986"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213572",
+"gLabel": "Neue Deutsche Härte",
+"parents": "Q20378|Q208494|Q2743758"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213608",
+"gLabel": "beatboxing",
+"parents": "Q34379|Q2529779"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213665",
+"gLabel": "K-pop",
+"parents": "Q6942280|Q10730335"
+},
+{
+"g": "http://www.wikidata.org/entity/Q213714",
+"gLabel": "bluegrass music",
+"parents": "Q83440|Q65943778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q214127",
+"gLabel": "genre painting",
+"parents": "Q1047337|Q5448026"
+},
+{
+"g": "http://www.wikidata.org/entity/Q214961",
+"gLabel": "improvisation",
+"parents": "Q1914636"
+},
+{
+"g": "http://www.wikidata.org/entity/Q216860",
+"gLabel": "Lied",
+"parents": "Q4797274"
+},
+{
+"g": "http://www.wikidata.org/entity/Q216961",
+"gLabel": "Eurodance",
+"parents": "Q851213|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q217191",
+"gLabel": "soft rock",
+"parents": "Q484641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q217199",
+"gLabel": "soundtrack",
+"parents": "Q386724|Q108676767"
+},
+{
+"g": "http://www.wikidata.org/entity/Q217295",
+"gLabel": "mass",
+"parents": "Q1076513|Q8812109|Q23687321|Q122149755"
+},
+{
+"g": "http://www.wikidata.org/entity/Q217467",
+"gLabel": "art rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q217597",
+"gLabel": "electro",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q220528",
+"gLabel": "Rebetiko",
+"parents": "Q12876995|Q60733114"
+},
+{
+"g": "http://www.wikidata.org/entity/Q220830",
+"gLabel": "surf music",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q221438",
+"gLabel": "rhumba",
+"parents": "Q1457972"
+},
+{
+"g": "http://www.wikidata.org/entity/Q221686",
+"gLabel": "twelve-tone technique",
+"parents": "Q4417620|Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q221772",
+"gLabel": "acid jazz",
+"parents": "Q11787389",
+"influences": "Q8341|Q11401|Q58339|Q131272|Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q223685",
+"gLabel": "steampunk",
+"parents": "Q919036|Q1080374"
+},
+{
+"g": "http://www.wikidata.org/entity/Q223840",
+"gLabel": "hardstyle",
+"parents": "Q1033912"
+},
+{
+"g": "http://www.wikidata.org/entity/Q223945",
+"gLabel": "Bildungsroman",
+"parents": "Q8261|Q2975633"
+},
+{
+"g": "http://www.wikidata.org/entity/Q224694",
+"gLabel": "white power music",
+"parents": "Q28146601"
+},
+{
+"g": "http://www.wikidata.org/entity/Q226730",
+"gLabel": "silent film",
+"parents": "Q11424"
+},
+{
+"g": "http://www.wikidata.org/entity/Q226901",
+"gLabel": "ribaldry",
+"parents": "Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q227036",
+"gLabel": "zouglou",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q227045",
+"gLabel": "zouk",
+"parents": "Q107025062"
+},
+{
+"g": "http://www.wikidata.org/entity/Q235858",
+"gLabel": "traditional folk music",
+"parents": "Q43343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q236913",
+"gLabel": "space rock",
+"parents": "Q206159"
+},
+{
+"g": "http://www.wikidata.org/entity/Q236932",
+"gLabel": "acid rock",
+"parents": "Q206159"
+},
+{
+"g": "http://www.wikidata.org/entity/Q239459",
+"gLabel": "trip rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q241662",
+"gLabel": "groove metal",
+"parents": "Q465978",
+"influences": "Q38848|Q483352"
+},
+{
+"g": "http://www.wikidata.org/entity/Q245296",
+"gLabel": "zydeco",
+"parents": "Q6942158"
+},
+{
+"g": "http://www.wikidata.org/entity/Q250090",
+"gLabel": "ruba'i",
+"parents": "Q482|Q570948"
+},
+{
+"g": "http://www.wikidata.org/entity/Q251192",
+"gLabel": "downtempo",
+"parents": "Q757143"
+},
+{
+"g": "http://www.wikidata.org/entity/Q252833",
+"gLabel": "Alpine folk music",
+"parents": "Q98528192|Q118210225"
+},
+{
+"g": "http://www.wikidata.org/entity/Q253137",
+"gLabel": "rock opera",
+"parents": "Q2743|Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q253918",
+"gLabel": "melodic death metal",
+"parents": "Q483251|Q140561383"
+},
+{
+"g": "http://www.wikidata.org/entity/Q254890",
+"gLabel": "nova cançó",
+"parents": "Q89363113"
+},
+{
+"g": "http://www.wikidata.org/entity/Q255406",
+"gLabel": "jazz rap",
+"parents": "Q11401",
+"influences": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q255546",
+"gLabel": "vanguard"
+},
+{
+"g": "http://www.wikidata.org/entity/Q257533",
+"gLabel": "music of Japan",
+"parents": "Q3868595"
+},
+{
+"g": "http://www.wikidata.org/entity/Q263734",
+"gLabel": "nu metal",
+"parents": "Q20378"
+},
+{
+"g": "http://www.wikidata.org/entity/Q263985",
+"gLabel": "romantic nationalism",
+"parents": "Q6235"
+},
+{
+"g": "http://www.wikidata.org/entity/Q264289",
+"gLabel": "sophisti-pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q265147",
+"gLabel": "revolutionary song",
+"parents": "Q25452063|Q42681239"
+},
+{
+"g": "http://www.wikidata.org/entity/Q268253",
+"gLabel": "neo soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q268416",
+"gLabel": "belletristic literature",
+"parents": "Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q270948",
+"gLabel": "action game",
+"parents": "Q7889"
+},
+{
+"g": "http://www.wikidata.org/entity/Q271802",
+"gLabel": "symphonic poem",
+"parents": "Q209741|Q3328774"
+},
+{
+"g": "http://www.wikidata.org/entity/Q272167",
+"gLabel": "shoegaze",
+"parents": "Q11366",
+"influences": "Q209137"
+},
+{
+"g": "http://www.wikidata.org/entity/Q274401",
+"gLabel": "oi!",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q276709",
+"gLabel": "Southern Gothic",
+"parents": "Q20669641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1935974",
+"gLabel": "cityscape",
+"parents": "Q191163|Q56753586"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1936659",
+"gLabel": "Nederpop",
+"parents": "Q37073|Q377185|Q2668052"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1958273",
+"gLabel": "sertanejo",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1962393",
+"gLabel": "Q1962393"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1970381",
+"gLabel": "nature poetry",
+"parents": "Q482|Q182357"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1973965",
+"gLabel": "Dutch hip hop",
+"parents": "Q377185|Q2668052|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1982973",
+"gLabel": "new wave of new wave",
+"parents": "Q187760"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1983116",
+"gLabel": "New York hardcore",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1987105",
+"gLabel": "grebo",
+"parents": "Q2187392"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1990122",
+"gLabel": "Celtic punk",
+"parents": "Q3071|Q1425661"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1999690",
+"gLabel": "sword and sorcery",
+"parents": "Q132311"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2003283",
+"gLabel": "organ repertoire",
+"parents": "Q6942560"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2004156",
+"gLabel": "industrial hip-hop",
+"parents": "Q936942|Q5421158"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2005755",
+"gLabel": "novel sequence",
+"parents": "Q59126|Q1667921"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2016518",
+"gLabel": "philosophical novel",
+"parents": "Q8261|Q20737414"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2043175",
+"gLabel": "hyphy",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2045695",
+"gLabel": "shock rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2047814",
+"gLabel": "Palingsound",
+"parents": "Q1936659"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2064394",
+"gLabel": "worldbeat",
+"parents": "Q205049|Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2064873",
+"gLabel": "math metal",
+"parents": "Q484344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2074644",
+"gLabel": "Taiwanese television drama",
+"parents": "Q1287716"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2076779",
+"gLabel": "bubblegum dance",
+"parents": "Q216961"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2082572",
+"gLabel": "liquid drum and bass",
+"parents": "Q188994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2084353",
+"gLabel": "electronicore",
+"parents": "Q183862|Q377910"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2086984",
+"gLabel": "canso"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2087267",
+"gLabel": "laïko",
+"parents": "Q1465419|Q3211884|Q3328681"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2089511",
+"gLabel": "death-doom",
+"parents": "Q186170"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2090023",
+"gLabel": "piano rock",
+"parents": "Q11399|Q484641|Q110592635"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2090950",
+"gLabel": "Byzantine music",
+"parents": "Q18846|Q1503406|Q11400811|Q106508039"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2097664",
+"gLabel": "Indorock",
+"parents": "Q7749"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2101613",
+"gLabel": "Politrock",
+"parents": "Q11399|Q24383"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2104067",
+"gLabel": "jazz pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2106887",
+"gLabel": "psychedelic hip-hop",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2118402",
+"gLabel": "German punk",
+"parents": "Q3071|Q2743758"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2138639",
+"gLabel": "Levenslied",
+"parents": "Q7366|Q377185|Q2668052"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2142754",
+"gLabel": "choral symphony",
+"parents": "Q9734|Q1076513"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2187392",
+"gLabel": "alternative dance",
+"parents": "Q11366|Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2238195",
+"gLabel": "wit",
+"parents": "Q35874|Q12661055"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2238236",
+"gLabel": "Christian hip-hop",
+"parents": "Q11401|Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2250271",
+"gLabel": "epistolary fiction",
+"parents": "Q6647667|Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2254211",
+"gLabel": "political fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2256407",
+"gLabel": "hip-hop soul",
+"parents": "Q850412",
+"influences": "Q11401|Q840065"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2258450",
+"gLabel": "Spanish hip-hop",
+"parents": "Q23965|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2260479",
+"gLabel": "Savoy opera",
+"parents": "Q13220650"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2260696",
+"gLabel": "progressive trance",
+"parents": "Q170435|Q12200830"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2261628",
+"gLabel": "chopped and screwed",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2265866",
+"gLabel": "brutal death metal",
+"parents": "Q483251",
+"influences": "Q241662"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2266376",
+"gLabel": "boogie rock",
+"parents": "Q193355"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2268922",
+"gLabel": "cowpunk",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2271589",
+"gLabel": "Sephardic music",
+"parents": "Q1716019"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2278308",
+"gLabel": "capriccio",
+"parents": "Q191163|Q18353841"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2280273",
+"gLabel": "mod revival",
+"parents": "Q25554481|Q98528293"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2280497",
+"gLabel": "country pop",
+"parents": "Q37073|Q83440"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2281409",
+"gLabel": "dance-rock",
+"parents": "Q11399|Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2296495",
+"gLabel": "garage punk",
+"parents": "Q3071|Q211573"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2297927",
+"gLabel": "spy film",
+"parents": "Q188473|Q2484376|Q20664331"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2299159",
+"gLabel": "solo singing",
+"parents": "Q27939"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2302151",
+"gLabel": "animal painting",
+"parents": "Q16875712"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2302695",
+"gLabel": "tech trance",
+"parents": "Q170435",
+"influences": "Q170611|Q832665"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2316866",
+"gLabel": "geometric abstraction",
+"parents": "Q128115"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2319401",
+"gLabel": "solo performance",
+"parents": "Q35140"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2324411",
+"gLabel": "geek rock",
+"parents": "Q11366|Q19678100"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2332751",
+"gLabel": "avant-garde music",
+"parents": "Q1583807"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2336819",
+"gLabel": "operatic pop",
+"parents": "Q56342556",
+"influences": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2342263",
+"gLabel": "space music",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2343562",
+"gLabel": "coldwave",
+"parents": "Q187760|Q598929"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2344635",
+"gLabel": "Merseybeat",
+"parents": "Q546264"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2346484",
+"gLabel": "music of Morocco",
+"parents": "Q11400811"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2365784",
+"gLabel": "fidget house",
+"parents": "Q627906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2389651",
+"gLabel": "children's music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2394116",
+"gLabel": "postminimalism",
+"influences": "Q173436"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2404568",
+"gLabel": "freak folk",
+"parents": "Q1500364"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2406633",
+"gLabel": "broken beat",
+"parents": "Q817138|Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2407862",
+"gLabel": "Americana",
+"parents": "Q107718737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2414609",
+"gLabel": "religious painting",
+"parents": "Q11629|Q2864737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2420447",
+"gLabel": "trova",
+"parents": "Q1544863"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2421031",
+"gLabel": "neo-noir",
+"parents": "Q185867"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2426218",
+"gLabel": "modernism",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2426383",
+"gLabel": "crunkcore",
+"parents": "Q377910|Q936573"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2435402",
+"gLabel": "feminist science fiction",
+"parents": "Q24925|Q120484052"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2448865",
+"gLabel": "Lovecraftian horror",
+"parents": "Q732782|Q16575965"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2456210",
+"gLabel": "true metal",
+"parents": "Q38848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2461933",
+"gLabel": "sunshine pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2464314",
+"gLabel": "brega",
+"parents": "Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2465085",
+"gLabel": "ambient house",
+"parents": "Q20502|Q757143",
+"influences": "Q193207"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2472420",
+"gLabel": "estrada",
+"parents": "Q184485"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2478478",
+"gLabel": "dubtronica",
+"parents": "Q817138",
+"influences": "Q212688"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2484376",
+"gLabel": "thriller film",
+"parents": "Q11424|Q182015"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2517263",
+"gLabel": "Midwest hip-hop",
+"parents": "Q3135787"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2525544",
+"gLabel": "Celtic metal",
+"parents": "Q484179"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2529400",
+"gLabel": "urban contemporary",
+"parents": "Q373342|Q6942343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2532274",
+"gLabel": "Volkstümliche Musik",
+"parents": "Q959583|Q62906332"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2532560",
+"gLabel": "djent",
+"parents": "Q2064873"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2545135",
+"gLabel": "noise pop",
+"parents": "Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2549052",
+"gLabel": "ethnic electronica",
+"parents": "Q817138"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2551540",
+"gLabel": "punk blues",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2568406",
+"gLabel": "postmodern music",
+"parents": "Q9730|Q3318563"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2572585",
+"gLabel": "pop rap",
+"parents": "Q11401",
+"influences": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2579987",
+"gLabel": "music of Portugal",
+"parents": "Q110592632"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2583784",
+"gLabel": "Aytysh",
+"parents": "Q1955280"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2599472",
+"gLabel": "blackened death metal",
+"parents": "Q132438|Q483251"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2608506",
+"gLabel": "space disco",
+"parents": "Q98528149"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2614533",
+"gLabel": "British folk rock",
+"parents": "Q186472|Q268673"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2624785",
+"gLabel": "Russian rock",
+"parents": "Q11399|Q2498201"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2626684",
+"gLabel": "chillwave",
+"parents": "Q9778|Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2630193",
+"gLabel": "planetary romance",
+"parents": "Q468478|Q1080374"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2631396",
+"gLabel": "Brazilian rock",
+"parents": "Q11399|Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2635894",
+"gLabel": "radio drama",
+"parents": "Q25372|Q1555508|Q109349450"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2639210",
+"gLabel": "Nederbeat",
+"parents": "Q546264|Q1936659"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2642760",
+"gLabel": "vigilante film",
+"parents": "Q959790"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2657409",
+"gLabel": "skacore",
+"parents": "Q10922|Q460674"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2659045",
+"gLabel": "oriental metal",
+"parents": "Q484179"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2662148",
+"gLabel": "Celtic rock",
+"parents": "Q186472"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2665906",
+"gLabel": "music of Armenia",
+"parents": "Q106506985"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2668052",
+"gLabel": "Dutch-language music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2678111",
+"gLabel": "action comedy film",
+"parents": "Q157443|Q188473"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2687544",
+"gLabel": "power electronics",
+"parents": "Q487965|Q726239"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2697917",
+"gLabel": "go-go",
+"parents": "Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2706919",
+"gLabel": "country rap",
+"parents": "Q11401",
+"influences": "Q83440"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2707688",
+"gLabel": "plainsong",
+"parents": "Q8812109|Q23072435|Q101515433"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2707994",
+"gLabel": "Catalan rumba",
+"parents": "Q3321920|Q3808055"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2715283",
+"gLabel": "Gypsy punk",
+"parents": "Q3071|Q1268283"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2715398",
+"gLabel": "plena",
+"parents": "Q11639|Q427183|Q3328778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2724880",
+"gLabel": "Shakespearean tragedy"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2726026",
+"gLabel": "konpa",
+"parents": "Q3710513"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2735649",
+"gLabel": "Romantic poetry",
+"parents": "Q482|Q5977111"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2736181",
+"gLabel": "punk jazz",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2737175",
+"gLabel": "mélodie",
+"parents": "Q4797274"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2738113",
+"gLabel": "funeral doom metal",
+"parents": "Q186170"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2738544",
+"gLabel": "Mizrahi music",
+"parents": "Q1503406|Q7444764|Q110249967",
+"influences": "Q624044|Q12826678"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2743435",
+"gLabel": "psychedelic soul",
+"parents": "Q131272|Q846119"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2744144",
+"gLabel": "Gharnati music"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2746731",
+"gLabel": "parody music",
+"parents": "Q170539|Q5151495"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2746831",
+"gLabel": "quiet storm",
+"parents": "Q37073|Q105527|Q217191|Q831354|Q850412|Q3963051"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2798694",
+"gLabel": "marabi",
+"parents": "Q7565881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19358266",
+"gLabel": "electro latino",
+"parents": "Q851213|Q98528166|Q116985035"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19367312",
+"gLabel": "crime thriller film",
+"parents": "Q2484376|Q65966627|Q959790"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19678100",
+"gLabel": "nerd music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19708376",
+"gLabel": "frat rap",
+"parents": "Q2572585"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19715429",
+"gLabel": "Gothic literature",
+"parents": "Q1057172|Q20669641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19765983",
+"gLabel": "romantic fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19820570",
+"gLabel": "ma'luf",
+"parents": "Q623904"
+},
+{
+"g": "http://www.wikidata.org/entity/Q19938910",
+"gLabel": "synthwave",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20021059",
+"gLabel": "future house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20022908",
+"gLabel": "party music",
+"parents": "Q122149755"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20437094",
+"gLabel": "installation artwork",
+"parents": "Q860861|Q4502142"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20442589",
+"gLabel": "LGBTQ-related film",
+"parents": "Q11424"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20443047",
+"gLabel": "dystopian literature",
+"parents": "Q8242|Q1683266|Q3238422|Q15062348"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20664530",
+"gLabel": "crime literature",
+"parents": "Q8242|Q5937792|Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20669641",
+"gLabel": "Gothic fiction",
+"parents": "Q9326077"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20715191",
+"gLabel": "Afro-Cuban music",
+"parents": "Q1544863|Q6942343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20737410",
+"gLabel": "philosophical fable",
+"parents": "Q17991521|Q20737414"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20819985",
+"gLabel": "Hasidic music",
+"parents": "Q1716019"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20820817",
+"gLabel": "Frisian pop",
+"parents": "Q37073|Q377185"
+},
+{
+"g": "http://www.wikidata.org/entity/Q20965835",
+"gLabel": "adult video in Japan",
+"parents": "Q185529"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21006644",
+"gLabel": "fusion music genre",
+"parents": "Q188451"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21010853",
+"gLabel": "drama fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21322403",
+"gLabel": "pritcha",
+"parents": "Q49084"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21590660",
+"gLabel": "Western",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21662779",
+"gLabel": "Neue Musik",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q21802675",
+"gLabel": "adventure fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q22908553",
+"gLabel": "future bass",
+"parents": "Q114880130"
+},
+{
+"g": "http://www.wikidata.org/entity/Q22991878",
+"gLabel": "chamber pop",
+"parents": "Q842324"
+},
+{
+"g": "http://www.wikidata.org/entity/Q23301960",
+"gLabel": "dark pop",
+"parents": "Q95469495|Q116985035"
+},
+{
+"g": "http://www.wikidata.org/entity/Q24077837",
+"gLabel": "psydub",
+"parents": "Q757143|Q2478478"
+},
+{
+"g": "http://www.wikidata.org/entity/Q24887126",
+"gLabel": "post-progressive",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q24887304",
+"gLabel": "instrumental composition",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25094591",
+"gLabel": "experimental pop",
+"parents": "Q37073|Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25094849",
+"gLabel": "art pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25099840",
+"gLabel": "Afrobeats",
+"parents": "Q37073|Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25345818",
+"gLabel": "hypnagogic pop",
+"parents": "Q703778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25377629",
+"gLabel": "found manuscript",
+"parents": "Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25448883",
+"gLabel": "pagode baiano",
+"parents": "Q1435485|Q3360459"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25452063",
+"gLabel": "political song",
+"parents": "Q7366|Q28146601"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25456501",
+"gLabel": "pop melayu",
+"parents": "Q484641|Q6742070"
+},
+{
+"g": "http://www.wikidata.org/entity/Q25554481",
+"gLabel": "punk music",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q27670585",
+"gLabel": "science fiction video game",
+"parents": "Q50572288|Q139304849"
+},
+{
+"g": "http://www.wikidata.org/entity/Q27976507",
+"gLabel": "cabaret",
+"parents": "Q1370345|Q1746926|Q117187901"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28055053",
+"gLabel": "Q-pop",
+"parents": "Q1131855|Q116985035"
+},
+{
+"g": "http://www.wikidata.org/entity/Q212944",
+"gLabel": "klezmer",
+"parents": "Q1716019"
+},
+{
+"g": "http://www.wikidata.org/entity/Q212952",
+"gLabel": "boogie-woogie",
+"parents": "Q9759|Q107718737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1995569",
+"gLabel": "thrashcore",
+"parents": "Q10922|Q483352"
+},
+{
+"g": "http://www.wikidata.org/entity/Q1995980",
+"gLabel": "new rave",
+"parents": "Q183504|Q2187392"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2416307",
+"gLabel": "outsider music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q289",
+"gLabel": "television",
+"parents": "Q11033|Q8187769|Q15078788"
+},
+{
+"g": "http://www.wikidata.org/entity/Q482",
+"gLabel": "poetry",
+"parents": "Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3071",
+"gLabel": "Q3071",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3858",
+"gLabel": "music of Israel",
+"parents": "Q1503406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3947",
+"gLabel": "house",
+"parents": "Q41176|Q811979|Q989946|Q11755880"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4184",
+"gLabel": "autobiography",
+"parents": "Q36279|Q17108519"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4692",
+"gLabel": "Renaissance"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4797",
+"gLabel": "conjunto",
+"parents": "Q16942070"
+},
+{
+"g": "http://www.wikidata.org/entity/Q34620",
+"gLabel": "Greek tragedy",
+"parents": "Q80930|Q189072"
+},
+{
+"g": "http://www.wikidata.org/entity/Q35760",
+"gLabel": "essay",
+"parents": "Q3752011"
+},
+{
+"g": "http://www.wikidata.org/entity/Q36192",
+"gLabel": "folklore",
+"parents": "Q82821"
+},
+{
+"g": "http://www.wikidata.org/entity/Q37068",
+"gLabel": "Romanticism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q37073",
+"gLabel": "pop music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q37484",
+"gLabel": "epic poem",
+"parents": "Q474090|Q1097273|Q19310814"
+},
+{
+"g": "http://www.wikidata.org/entity/Q37853",
+"gLabel": "Baroque",
+"influences": "Q172991"
+},
+{
+"g": "http://www.wikidata.org/entity/Q38656",
+"gLabel": "jazz-funk",
+"parents": "Q8341|Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q38848",
+"gLabel": "heavy metal music",
+"parents": "Q12326776",
+"influences": "Q9730|Q83270|Q193355"
+},
+{
+"g": "http://www.wikidata.org/entity/Q39427",
+"gLabel": "surrealism",
+"influences": "Q6034|Q6186|Q753683"
+},
+{
+"g": "http://www.wikidata.org/entity/Q40415",
+"gLabel": "Impressionism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q40446",
+"gLabel": "nude",
+"parents": "Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q40461",
+"gLabel": "bachata",
+"parents": "Q316930|Q3328778|Q6942370",
+"influences": "Q15830404"
+},
+{
+"g": "http://www.wikidata.org/entity/Q40831",
+"gLabel": "comedy",
+"parents": "Q838948|Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q41064",
+"gLabel": "Psalms"
+},
+{
+"g": "http://www.wikidata.org/entity/Q41343",
+"gLabel": "post-metal",
+"parents": "Q12326776",
+"influences": "Q209137|Q272167"
+},
+{
+"g": "http://www.wikidata.org/entity/Q41425",
+"gLabel": "ballet",
+"parents": "Q184485|Q1020618"
+},
+{
+"g": "http://www.wikidata.org/entity/Q42201",
+"gLabel": "independent music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q42865",
+"gLabel": "Orientalism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q42998",
+"gLabel": "orchestra",
+"parents": "Q11072804|Q32178211"
+},
+{
+"g": "http://www.wikidata.org/entity/Q43343",
+"gLabel": "folk music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q44703",
+"gLabel": "ornithology",
+"parents": "Q18358830"
+},
+{
+"g": "http://www.wikidata.org/entity/Q45621",
+"gLabel": "ceramic",
+"parents": "Q11438|Q214609|Q2424752"
+},
+{
+"g": "http://www.wikidata.org/entity/Q45981",
+"gLabel": "rhythm and blues",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q46046",
+"gLabel": "baroque pop",
+"parents": "Q37073",
+"influences": "Q8361"
+},
+{
+"g": "http://www.wikidata.org/entity/Q47783",
+"gLabel": "Postmodernism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q281111",
+"gLabel": "ghazal",
+"parents": "Q207804|Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q282131",
+"gLabel": "merengue",
+"parents": "Q11639|Q373342|Q3328778|Q6942370"
+},
+{
+"g": "http://www.wikidata.org/entity/Q284543",
+"gLabel": "ethereal wave",
+"parents": "Q598929|Q3840596",
+"influences": "Q187760|Q485395"
+},
+{
+"g": "http://www.wikidata.org/entity/Q286080",
+"gLabel": "acoustic music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q286328",
+"gLabel": "psychological novel",
+"parents": "Q8261"
+},
+{
+"g": "http://www.wikidata.org/entity/Q316930",
+"gLabel": "dance music",
+"parents": "Q62906332"
+},
+{
+"g": "http://www.wikidata.org/entity/Q319221",
+"gLabel": "adventure film",
+"parents": "Q11424|Q21802675"
+},
+{
+"g": "http://www.wikidata.org/entity/Q320592",
+"gLabel": "Krautrock",
+"parents": "Q1641839"
+},
+{
+"g": "http://www.wikidata.org/entity/Q325397",
+"gLabel": "indietronica",
+"parents": "Q42201|Q817138|Q1695023"
+},
+{
+"g": "http://www.wikidata.org/entity/Q325504",
+"gLabel": "electronic rock",
+"parents": "Q9778|Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q326439",
+"gLabel": "high fantasy",
+"parents": "Q132311"
+},
+{
+"g": "http://www.wikidata.org/entity/Q327547",
+"gLabel": "cool jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q329385",
+"gLabel": "schottische",
+"parents": "Q201022|Q3328676|Q4763331"
+},
+{
+"g": "http://www.wikidata.org/entity/Q331563",
+"gLabel": "transcendentalism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q333002",
+"gLabel": "mambo",
+"parents": "Q11639"
+},
+{
+"g": "http://www.wikidata.org/entity/Q336144",
+"gLabel": "anthology film",
+"parents": "Q11424|Q15709879|Q17489659"
+},
+{
+"g": "http://www.wikidata.org/entity/Q336181",
+"gLabel": "variety show",
+"parents": "Q15416"
+},
+{
+"g": "http://www.wikidata.org/entity/Q338450",
+"gLabel": "tango",
+"parents": "Q280336|Q3209069"
+},
+{
+"g": "http://www.wikidata.org/entity/Q339906",
+"gLabel": "happy hardcore",
+"parents": "Q388906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q341364",
+"gLabel": "acid house",
+"parents": "Q20502|Q898709|Q106528337"
+},
+{
+"g": "http://www.wikidata.org/entity/Q341395",
+"gLabel": "acid techno",
+"parents": "Q170611|Q106528337"
+},
+{
+"g": "http://www.wikidata.org/entity/Q343568",
+"gLabel": "action-adventure game",
+"parents": "Q23916|Q270948"
+},
+{
+"g": "http://www.wikidata.org/entity/Q358998",
+"gLabel": "utopian and dystopian fiction"
+},
+{
+"g": "http://www.wikidata.org/entity/Q360596",
+"gLabel": "disco house",
+"parents": "Q20502",
+"influences": "Q58339"
+},
+{
+"g": "http://www.wikidata.org/entity/Q370515",
+"gLabel": "new wave of British heavy metal",
+"parents": "Q116764487|Q38848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q370778",
+"gLabel": "twee pop",
+"parents": "Q183504|Q484641|Q842324"
+},
+{
+"g": "http://www.wikidata.org/entity/Q371745",
+"gLabel": "timba",
+"parents": "Q208239|Q1544863"
+},
+{
+"g": "http://www.wikidata.org/entity/Q372103",
+"gLabel": "electronic body music",
+"parents": "Q851213|Q936942",
+"influences": "Q320592|Q487965|Q598929|Q936942"
+},
+{
+"g": "http://www.wikidata.org/entity/Q373342",
+"gLabel": "popular music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q374278",
+"gLabel": "agitprop",
+"parents": "Q7210356"
+},
+{
+"g": "http://www.wikidata.org/entity/Q377141",
+"gLabel": "sinfonia",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q377910",
+"gLabel": "post-hardcore",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q378495",
+"gLabel": "Russian pop",
+"parents": "Q2498201|Q117000933"
+},
+{
+"g": "http://www.wikidata.org/entity/Q378988",
+"gLabel": "adult contemporary music",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q379033",
+"gLabel": "arena rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q379671",
+"gLabel": "post-grunge",
+"parents": "Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q383615",
+"gLabel": "street punk",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q383982",
+"gLabel": "psychedelic pop",
+"parents": "Q37073|Q846119"
+},
+{
+"g": "http://www.wikidata.org/entity/Q384181",
+"gLabel": "freestyle rap",
+"parents": "Q6010|Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q384515",
+"gLabel": "treatise",
+"parents": "Q7725634|Q20540385"
+},
+{
+"g": "http://www.wikidata.org/entity/Q387236",
+"gLabel": "African hip-hop",
+"parents": "Q11401|Q369820"
+},
+{
+"g": "http://www.wikidata.org/entity/Q387916",
+"gLabel": "twist",
+"parents": "Q7749|Q11639"
+},
+{
+"g": "http://www.wikidata.org/entity/Q388170",
+"gLabel": "African American literature",
+"parents": "Q233762"
+},
+{
+"g": "http://www.wikidata.org/entity/Q388296",
+"gLabel": "Afrobeat",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q388475",
+"gLabel": "Cuban rumba",
+"parents": "Q1544863"
+},
+{
+"g": "http://www.wikidata.org/entity/Q388906",
+"gLabel": "hardcore",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q389631",
+"gLabel": "jumpstyle",
+"parents": "Q1033912"
+},
+{
+"g": "http://www.wikidata.org/entity/Q428656",
+"gLabel": "album-oriented rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q429264",
+"gLabel": "West Coast hip-hop",
+"parents": "Q3135787"
+},
+{
+"g": "http://www.wikidata.org/entity/Q431415",
+"gLabel": "tejano music",
+"parents": "Q6942291|Q7309098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q436016",
+"gLabel": "early music",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q438476",
+"gLabel": "alternative country",
+"parents": "Q83440|Q1695023"
+},
+{
+"g": "http://www.wikidata.org/entity/Q438503",
+"gLabel": "alternative hip-hop",
+"parents": "Q6010|Q11401|Q1695023"
+},
+{
+"g": "http://www.wikidata.org/entity/Q447962",
+"gLabel": "swing revival",
+"parents": "Q203775"
+},
+{
+"g": "http://www.wikidata.org/entity/Q454071",
+"gLabel": "German hip-hop",
+"parents": "Q2743758|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q455686",
+"gLabel": "samba reggae",
+"parents": "Q1435485"
+},
+{
+"g": "http://www.wikidata.org/entity/Q458480",
+"gLabel": "neotraditional country",
+"parents": "Q65937954"
+},
+{
+"g": "http://www.wikidata.org/entity/Q459290",
+"gLabel": "independent film",
+"parents": "Q11424|Q590870"
+},
+{
+"g": "http://www.wikidata.org/entity/Q460674",
+"gLabel": "ska punk",
+"parents": "Q3071|Q3990466"
+},
+{
+"g": "http://www.wikidata.org/entity/Q461064",
+"gLabel": "music in advertising",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q464129",
+"gLabel": "mariachi",
+"parents": "Q7309098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q464769",
+"gLabel": "rhapsody",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q465821",
+"gLabel": "epistolary novel",
+"parents": "Q8261|Q1154424|Q2250271"
+},
+{
+"g": "http://www.wikidata.org/entity/Q465978",
+"gLabel": "extreme metal",
+"parents": "Q12326776",
+"influences": "Q38848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q468478",
+"gLabel": "space opera",
+"parents": "Q24925"
+},
+{
+"g": "http://www.wikidata.org/entity/Q469343",
+"gLabel": "UK rap",
+"parents": "Q268673|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q470611",
+"gLabel": "Italian hip-hop",
+"parents": "Q3679098|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q471839",
+"gLabel": "science fiction film",
+"parents": "Q24925|Q2973181"
+},
+{
+"g": "http://www.wikidata.org/entity/Q474027",
+"gLabel": "dancehall",
+"parents": "Q9794|Q572717"
+},
+{
+"g": "http://www.wikidata.org/entity/Q474090",
+"gLabel": "narrative poetry",
+"parents": "Q482|Q3328821"
+},
+{
+"g": "http://www.wikidata.org/entity/Q475221",
+"gLabel": "deathcore",
+"parents": "Q183862|Q483251"
+},
+{
+"g": "http://www.wikidata.org/entity/Q476983",
+"gLabel": "synth-punk",
+"parents": "Q325504|Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q481900",
+"gLabel": "acid trance",
+"parents": "Q170435|Q106528337"
+},
+{
+"g": "http://www.wikidata.org/entity/Q482919",
+"gLabel": "caricature",
+"parents": "Q134307|Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q483251",
+"gLabel": "death metal",
+"parents": "Q465978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q483352",
+"gLabel": "thrash metal",
+"parents": "Q465978",
+"influences": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q483740",
+"gLabel": "Anatolian rock",
+"parents": "Q98091634",
+"influences": "Q1810546"
+},
+{
+"g": "http://www.wikidata.org/entity/Q484179",
+"gLabel": "folk metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q484344",
+"gLabel": "progressive metal",
+"parents": "Q7248857|Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q484641",
+"gLabel": "pop rock",
+"parents": "Q11399|Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q484692",
+"gLabel": "hymn",
+"parents": "Q7366|Q1118771|Q5185279"
+},
+{
+"g": "http://www.wikidata.org/entity/Q485395",
+"gLabel": "gothic rock",
+"parents": "Q11366|Q598929"
+},
+{
+"g": "http://www.wikidata.org/entity/Q485915",
+"gLabel": "trot",
+"parents": "Q716060"
+},
+{
+"g": "http://www.wikidata.org/entity/Q486263",
+"gLabel": "bossa nova",
+"parents": "Q373342|Q899215",
+"influences": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q489913",
+"gLabel": "bolero",
+"parents": "Q964987|Q8353847",
+"influences": "Q1973457"
+},
+{
+"g": "http://www.wikidata.org/entity/Q492096",
+"gLabel": "Andean music",
+"parents": "Q5645984|Q6024704|Q107718539"
+},
+{
+"g": "http://www.wikidata.org/entity/Q492264",
+"gLabel": "film score",
+"parents": "Q29652773|Q107021951"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2812726",
+"gLabel": "banda music",
+"parents": "Q7309098|Q64140592"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2832970",
+"gLabel": "dialect music",
+"parents": "Q377185"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2839016",
+"gLabel": "allegory",
+"parents": "Q1272626"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2864737",
+"gLabel": "religious art",
+"parents": "Q735"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2879962",
+"gLabel": "baião",
+"parents": "Q11639|Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2913982",
+"gLabel": "trap music",
+"parents": "Q11401|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2917227",
+"gLabel": "Israeli rock",
+"parents": "Q3858|Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2921001",
+"gLabel": "art of drawing",
+"parents": "Q36649|Q911059|Q115654911"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2943864",
+"gLabel": "news satire",
+"parents": "Q138832466"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2956171",
+"gLabel": "chanson réaliste",
+"parents": "Q1062400"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2956237",
+"gLabel": "lyric singing",
+"parents": "Q27939"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2956468",
+"gLabel": "Chaoui music"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2961766",
+"gLabel": "Algerian chaabi",
+"parents": "Q2961763"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2963337",
+"gLabel": "Chicago hip-hop",
+"parents": "Q3135787|Q6942047"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2973181",
+"gLabel": "speculative fiction film",
+"parents": "Q11424|Q9326077"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2988851",
+"gLabel": "Finnish rock",
+"parents": "Q11399|Q1417976"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2991840",
+"gLabel": "snap music",
+"parents": "Q11401|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2994332",
+"gLabel": "rock en español",
+"parents": "Q11399|Q107718509"
+},
+{
+"g": "http://www.wikidata.org/entity/Q2997058",
+"gLabel": "melodic black metal",
+"parents": "Q132438|Q140561383"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3026037",
+"gLabel": "Platonic dialogue",
+"parents": "Q3025978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3046632",
+"gLabel": "easycore",
+"parents": "Q183862|Q487914"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3053954",
+"gLabel": "new flamenco",
+"parents": "Q9764"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3056538",
+"gLabel": "Latin house",
+"parents": "Q20502|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3069904",
+"gLabel": "porro",
+"parents": "Q3394906|Q107718539"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3072049",
+"gLabel": "zombie film",
+"parents": "Q1342372|Q113259281"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3083000",
+"gLabel": "kan ha diskan",
+"parents": "Q27939|Q15974722|Q108297202"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3084465",
+"gLabel": "opéra bouffe",
+"parents": "Q785479"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3094259",
+"gLabel": "Scottish Gaelic punk",
+"parents": "Q3071|Q16148439"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3108920",
+"gLabel": "glitch hop",
+"parents": "Q11401|Q851213|Q1100989"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3117305",
+"gLabel": "group sounds",
+"parents": "Q546264|Q1418683"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3121396",
+"gLabel": "Basque radical rock",
+"parents": "Q3071|Q3437814"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3135801",
+"gLabel": "Serbian hip-hop",
+"parents": "Q2363645|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3140141",
+"gLabel": "honky tonk",
+"parents": "Q83440"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3141414",
+"gLabel": "Hawzi"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3163340",
+"gLabel": "Afro-Cuban jazz",
+"parents": "Q837389|Q20715191"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3191747",
+"gLabel": "cadence rampa",
+"parents": "Q3710513"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3231749",
+"gLabel": "post-Britpop",
+"parents": "Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3238422",
+"gLabel": "science fiction literature",
+"parents": "Q8242|Q24925|Q1057172"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3274667",
+"gLabel": "campursari",
+"parents": "Q6942130|Q12520649"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3296134",
+"gLabel": "wizard rock",
+"parents": "Q2324411"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3306693",
+"gLabel": "the marvelous",
+"parents": "Q49084|Q9326077"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3321920",
+"gLabel": "rumba flamenca",
+"parents": "Q9764|Q5033728"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3322869",
+"gLabel": "Palm Desert Scene",
+"parents": "Q617240"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3327514",
+"gLabel": "Galician folk music",
+"parents": "Q10334896|Q108615838"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328617",
+"gLabel": "Musique classique"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328660",
+"gLabel": "middle of the road",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328692",
+"gLabel": "music of Iraq",
+"parents": "Q1503406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328710",
+"gLabel": "music of Lebanon",
+"parents": "Q1503406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328720",
+"gLabel": "Mixed music",
+"parents": "Q612024"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328727",
+"gLabel": "music of Mongolia",
+"parents": "Q6942044"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328732",
+"gLabel": "music of Occitania",
+"parents": "Q672134|Q964987"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328758",
+"gLabel": "music of Saudi Arabia",
+"parents": "Q1503406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328764",
+"gLabel": "Thai pop",
+"parents": "Q867306|Q10730335"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328774",
+"gLabel": "symphonic music",
+"parents": "Q9730|Q639197"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3328778",
+"gLabel": "tropical music",
+"parents": "Q727781|Q3394906|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3337494",
+"gLabel": "Ndombolo",
+"parents": "Q106588687"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3347103",
+"gLabel": "neo-pop"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3360459",
+"gLabel": "pagode",
+"parents": "Q11403"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3373687",
+"gLabel": "winter landscape",
+"parents": "Q191163|Q214127"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3374353",
+"gLabel": "battle painting",
+"parents": "Q383898|Q742333"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3374376",
+"gLabel": "mythological painting",
+"parents": "Q115574326"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3394906",
+"gLabel": "music of the Caribbean",
+"parents": "Q3328669"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3397882",
+"gLabel": "progressive pop",
+"parents": "Q37073|Q7248857"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3399515",
+"gLabel": "equestrian portrait",
+"parents": "Q134307"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3408028",
+"gLabel": "proto-prog",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437814",
+"gLabel": "Basque rock",
+"parents": "Q11399|Q3328599"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437817",
+"gLabel": "Australian rock",
+"parents": "Q11399|Q3114644"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437821",
+"gLabel": "Canadian rock",
+"parents": "Q11399|Q6942037"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437832",
+"gLabel": "Spanish rock",
+"parents": "Q11399|Q964987"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437841",
+"gLabel": "French rock",
+"parents": "Q11399|Q672134"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437842",
+"gLabel": "Greek rock",
+"parents": "Q11399|Q1465419"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3437873",
+"gLabel": "Peruvian rock",
+"parents": "Q11399|Q3085344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3453150",
+"gLabel": "Congolese rumba",
+"parents": "Q116777655"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3482281",
+"gLabel": "visa",
+"parents": "Q7366|Q26302245"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3486097",
+"gLabel": "ska rock",
+"parents": "Q11399|Q3990466"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3487087",
+"gLabel": "Smyrneiko",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3535998",
+"gLabel": "Indian pop",
+"parents": "Q37073|Q531426"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3541635",
+"gLabel": "tsugaru-jamisen",
+"parents": "Q106586219"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3570024",
+"gLabel": "ethnic music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3578589",
+"gLabel": "environmentalist",
+"parents": "Q15253558"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3587612",
+"gLabel": "electroacoustic improvisation",
+"parents": "Q592060|Q1326777"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3591962",
+"gLabel": "Ethio-jazz",
+"parents": "Q8341|Q109615856"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3605852",
+"gLabel": "adult album alternative",
+"parents": "Q484641|Q1695023",
+"influences": "Q378988"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3613770",
+"gLabel": "ambient dub",
+"parents": "Q757143|Q2478478"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3630966",
+"gLabel": "avant-prog",
+"parents": "Q49451|Q1641839|Q2332751"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3644819",
+"gLabel": "cello rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3709211",
+"gLabel": "dirty rap",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3724735",
+"gLabel": "emo pop",
+"parents": "Q10926|Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3724778",
+"gLabel": "emotional hardcore",
+"parents": "Q10926|Q377910"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3726825",
+"gLabel": "epic metal",
+"parents": "Q38848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3752342",
+"gLabel": "frat rock",
+"parents": "Q211573|Q3437802"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3785732",
+"gLabel": "Russian hip-hop",
+"parents": "Q2498201|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3791697",
+"gLabel": "chopper",
+"parents": "Q966564"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3807537",
+"gLabel": "orchestral jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3813661",
+"gLabel": "Catalan rock",
+"parents": "Q11399|Q3808055|Q20492204"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3827483",
+"gLabel": "Latin hip-hop",
+"parents": "Q11401|Q9048261|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3840596",
+"gLabel": "dark wave",
+"parents": "Q598929"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3843655",
+"gLabel": "couplet",
+"parents": "Q7366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3879179",
+"gLabel": "nu gaze",
+"parents": "Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3879286",
+"gLabel": "nueva canción chilena",
+"parents": "Q109626458"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3883891",
+"gLabel": "verismo",
+"parents": "Q1344|Q3679098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3889661",
+"gLabel": "marchinha",
+"parents": "Q899215|Q114239322"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3908370",
+"gLabel": "pop metal",
+"parents": "Q12326776",
+"influences": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3930216",
+"gLabel": "rapcore",
+"parents": "Q3071|Q877693"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3963051",
+"gLabel": "smooth soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3981035",
+"gLabel": "Taranta Power"
+},
+{
+"g": "http://www.wikidata.org/entity/Q3982213",
+"gLabel": "singing theater"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4043097",
+"gLabel": "live looping"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4045303",
+"gLabel": "new-school hip-hop",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4045538",
+"gLabel": "nu-disco",
+"parents": "Q58339|Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4048367",
+"gLabel": "Rock Alternative Music Prize"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4056436",
+"gLabel": "bard song",
+"parents": "Q130572|Q155858|Q2498201|Q89363113|Q94499224"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4069711",
+"gLabel": "Armenian folk music",
+"parents": "Q2665906|Q107013350"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4078107",
+"gLabel": "bard rock",
+"parents": "Q11399|Q4056436"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4088026",
+"gLabel": "blatnaya pesnya",
+"parents": "Q1891685"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4145692",
+"gLabel": "Russian urban romance",
+"parents": "Q4400837"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4155078",
+"gLabel": "dark electro",
+"parents": "Q372103|Q1403744"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4179738",
+"gLabel": "Cruel romance",
+"parents": "Q4400837"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4209421",
+"gLabel": "observational comedy",
+"parents": "Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q360982",
+"gLabel": "field recording",
+"parents": "Q3302947|Q89362829"
+},
+{
+"g": "http://www.wikidata.org/entity/Q362515",
+"gLabel": "electrotango",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q369747",
+"gLabel": "war film",
+"parents": "Q11424|Q111956902"
+},
+{
+"g": "http://www.wikidata.org/entity/Q369820",
+"gLabel": "music of Africa",
+"parents": "Q3328755"
+},
+{
+"g": "http://www.wikidata.org/entity/Q486365",
+"gLabel": "anarcho-punk",
+"parents": "Q3071|Q132531661"
+},
+{
+"g": "http://www.wikidata.org/entity/Q486415",
+"gLabel": "symphonic metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q487914",
+"gLabel": "pop-punk",
+"parents": "Q3071|Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q487965",
+"gLabel": "industrial music",
+"parents": "Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4215151",
+"gLabel": "samba-canção",
+"parents": "Q11403"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4289658",
+"gLabel": "melodeclamation",
+"parents": "Q27939"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4376204",
+"gLabel": "Eastern Orthodox music",
+"parents": "Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4390945",
+"gLabel": "rautalanka",
+"parents": "Q1650296|Q106581470"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4400497",
+"gLabel": "Russian folk song",
+"parents": "Q94499224|Q108821603"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4400498",
+"gLabel": "Russian folk music",
+"parents": "Q16679594|Q88340836"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4428744",
+"gLabel": "son cubano",
+"parents": "Q1544863|Q3328778|Q116884389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4490718",
+"gLabel": "melodic metalcore",
+"parents": "Q183862|Q140561383"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4490991",
+"gLabel": "progressive country",
+"parents": "Q83440|Q7248857"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4631020",
+"gLabel": "21st-century classical music",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4736507",
+"gLabel": "alternative electronic",
+"parents": "Q9778|Q1695023"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4736555",
+"gLabel": "alternative reggaeton",
+"parents": "Q202930"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4780884",
+"gLabel": "Appalachian music",
+"parents": "Q2267955"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4789437",
+"gLabel": "Argentine cumbia",
+"parents": "Q723418|Q110207339"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4797274",
+"gLabel": "art song",
+"parents": "Q7366|Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4816198",
+"gLabel": "Atlanta hip-hop",
+"parents": "Q3135787|Q6942007"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4851628",
+"gLabel": "ballet",
+"parents": "Q9730|Q316930|Q7777494"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4901016",
+"gLabel": "bhangragga",
+"parents": "Q474027|Q854844"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28102012",
+"gLabel": "disco-pop",
+"parents": "Q58339|Q211756"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28146601",
+"gLabel": "political music",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28206879",
+"gLabel": "Brill Building",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28401124",
+"gLabel": "yacht rock",
+"parents": "Q217191"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28444186",
+"gLabel": "avant-punk",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28746819",
+"gLabel": "bedroom pop",
+"parents": "Q842324",
+"influences": "Q1507298"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28856774",
+"gLabel": "wind music",
+"parents": "Q117021515"
+},
+{
+"g": "http://www.wikidata.org/entity/Q28949059",
+"gLabel": "depressive black metal",
+"parents": "Q132438"
+},
+{
+"g": "http://www.wikidata.org/entity/Q29042916",
+"gLabel": "slow",
+"parents": "Q189214"
+},
+{
+"g": "http://www.wikidata.org/entity/Q29527347",
+"gLabel": "figure",
+"parents": "Q1272626|Q4502142"
+},
+{
+"g": "http://www.wikidata.org/entity/Q30587784",
+"gLabel": "progressive metalcore",
+"parents": "Q183862|Q484344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q30593639",
+"gLabel": "avant-funk",
+"parents": "Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q30632022",
+"gLabel": "synth funk",
+"parents": "Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q30638997",
+"gLabel": "mumble rap",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q30902501",
+"gLabel": "tecnorumba",
+"parents": "Q211756|Q851213|Q964987"
+},
+{
+"g": "http://www.wikidata.org/entity/Q30912564",
+"gLabel": "Taiwanese mandopop",
+"parents": "Q956925|Q973150"
+},
+{
+"g": "http://www.wikidata.org/entity/Q31174954",
+"gLabel": "koplo",
+"parents": "Q1159539"
+},
+{
+"g": "http://www.wikidata.org/entity/Q31837446",
+"gLabel": "dark jazz",
+"parents": "Q8341",
+"influences": "Q186170"
+},
+{
+"g": "http://www.wikidata.org/entity/Q31930682",
+"gLabel": "hard rock"
+},
+{
+"g": "http://www.wikidata.org/entity/Q31930766",
+"gLabel": "symphonic power metal",
+"parents": "Q57143|Q486415"
+},
+{
+"g": "http://www.wikidata.org/entity/Q33160145",
+"gLabel": "ambient pop",
+"parents": "Q37073",
+"influences": "Q193207"
+},
+{
+"g": "http://www.wikidata.org/entity/Q33246019",
+"gLabel": "big-beat (Eastern bloc)",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q37140995",
+"gLabel": "Folk"
+},
+{
+"g": "http://www.wikidata.org/entity/Q38072107",
+"gLabel": "fiction literature",
+"parents": "Q8242|Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q39052425",
+"gLabel": "Midwest emo",
+"parents": "Q10926|Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q42409239",
+"gLabel": "fantasy video game",
+"parents": "Q7889|Q132311|Q50572288"
+},
+{
+"g": "http://www.wikidata.org/entity/Q43334491",
+"gLabel": "novella",
+"parents": "Q1318295"
+},
+{
+"g": "http://www.wikidata.org/entity/Q43911809",
+"gLabel": "supernatural horror film",
+"parents": "Q200092|Q3634883|Q106095290"
+},
+{
+"g": "http://www.wikidata.org/entity/Q47005557",
+"gLabel": "Breton rock",
+"parents": "Q910606|Q2662148"
+},
+{
+"g": "http://www.wikidata.org/entity/Q47074428",
+"gLabel": "SoundCloud rap",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q47781397",
+"gLabel": "EDM trap music",
+"parents": "Q114880130"
+},
+{
+"g": "http://www.wikidata.org/entity/Q48834745",
+"gLabel": "orchestral pop",
+"parents": "Q37073|Q3328774"
+},
+{
+"g": "http://www.wikidata.org/entity/Q48941193",
+"gLabel": "Tatar pop",
+"parents": "Q37073|Q106626655"
+},
+{
+"g": "http://www.wikidata.org/entity/Q48971892",
+"gLabel": "dungeon synth",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q638",
+"gLabel": "music",
+"parents": "Q173799|Q114088986"
+},
+{
+"g": "http://www.wikidata.org/entity/Q676",
+"gLabel": "prose",
+"parents": "Q7725634"
+},
+{
+"g": "http://www.wikidata.org/entity/Q693",
+"gLabel": "fable",
+"parents": "Q1221280|Q109588548"
+},
+{
+"g": "http://www.wikidata.org/entity/Q699",
+"gLabel": "fairy tale",
+"parents": "Q3306693|Q17991521|Q109588548"
+},
+{
+"g": "http://www.wikidata.org/entity/Q735",
+"gLabel": "art",
+"parents": "Q17537576"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5891",
+"gLabel": "philosophy",
+"parents": "Q105948247"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5994",
+"gLabel": "piano",
+"parents": "Q52954"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6010",
+"gLabel": "rapping",
+"parents": "Q11401|Q6942562"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7366",
+"gLabel": "song",
+"parents": "Q114586269|Q140007694"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7749",
+"gLabel": "rock and roll",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q49451",
+"gLabel": "progressive rock",
+"parents": "Q11399|Q7248857",
+"influences": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q53094",
+"gLabel": "black comedy",
+"parents": "Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q53831",
+"gLabel": "canon",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q54365",
+"gLabel": "ska",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q56580",
+"gLabel": "digital hardcore",
+"parents": "Q388906|Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q57143",
+"gLabel": "power metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q58339",
+"gLabel": "disco",
+"parents": "Q45981|Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q58854",
+"gLabel": "literary criticism",
+"parents": "Q17955"
+},
+{
+"g": "http://www.wikidata.org/entity/Q62128",
+"gLabel": "Khyal",
+"parents": "Q1770695"
+},
+{
+"g": "http://www.wikidata.org/entity/Q76092",
+"gLabel": "glam rock",
+"parents": "Q11399|Q65937876"
+},
+{
+"g": "http://www.wikidata.org/entity/Q80056",
+"gLabel": "sonnet"
+},
+{
+"g": "http://www.wikidata.org/entity/Q80113",
+"gLabel": "Expressionism",
+"influences": "Q117035|Q152778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q80930",
+"gLabel": "tragedy",
+"parents": "Q25372|Q17172848"
+},
+{
+"g": "http://www.wikidata.org/entity/Q493169",
+"gLabel": "children's song",
+"parents": "Q7366|Q2389651"
+},
+{
+"g": "http://www.wikidata.org/entity/Q496523",
+"gLabel": "heist film",
+"parents": "Q959790|Q2484376"
+},
+{
+"g": "http://www.wikidata.org/entity/Q497957",
+"gLabel": "nueva trova",
+"parents": "Q2420447|Q109626458"
+},
+{
+"g": "http://www.wikidata.org/entity/Q502535",
+"gLabel": "morna",
+"parents": "Q188237"
+},
+{
+"g": "http://www.wikidata.org/entity/Q502886",
+"gLabel": "Madchester"
+},
+{
+"g": "http://www.wikidata.org/entity/Q504635",
+"gLabel": "crossover",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q507246",
+"gLabel": "serialism",
+"parents": "Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q512207",
+"gLabel": "roman à clef",
+"parents": "Q8261"
+},
+{
+"g": "http://www.wikidata.org/entity/Q512410",
+"gLabel": "qawwali",
+"parents": "Q531426|Q762917|Q1755959|Q1770695"
+},
+{
+"g": "http://www.wikidata.org/entity/Q513357",
+"gLabel": "coupé-décalé",
+"parents": "Q227036|Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q517415",
+"gLabel": "Europop",
+"parents": "Q37073",
+"influences": "Q11399|Q20502|Q37073|Q58339|Q170611|Q216961|Q484641|Q744417|Q848852|Q851213|Q1027999|Q1136765"
+},
+{
+"g": "http://www.wikidata.org/entity/Q520894",
+"gLabel": "Sirtaki",
+"parents": "Q109496296"
+},
+{
+"g": "http://www.wikidata.org/entity/Q526463",
+"gLabel": "Detroit techno",
+"parents": "Q170611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q529742",
+"gLabel": "boom bap",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q533914",
+"gLabel": "National Socialist black metal",
+"parents": "Q132438|Q121411631"
+},
+{
+"g": "http://www.wikidata.org/entity/Q533946",
+"gLabel": "lambada",
+"parents": "Q899215|Q10264148"
+},
+{
+"g": "http://www.wikidata.org/entity/Q535611",
+"gLabel": "neoclassicism",
+"parents": "Q14378"
+},
+{
+"g": "http://www.wikidata.org/entity/Q539089",
+"gLabel": "third stream",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q541947",
+"gLabel": "anthem",
+"parents": "Q484692"
+},
+{
+"g": "http://www.wikidata.org/entity/Q542703",
+"gLabel": "melodic hardcore",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q542971",
+"gLabel": "progressive death metal",
+"parents": "Q483251|Q484344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q543673",
+"gLabel": "pastoral poetry",
+"parents": "Q482|Q69349998"
+},
+{
+"g": "http://www.wikidata.org/entity/Q544440",
+"gLabel": "Indian film music",
+"parents": "Q531426|Q107736421"
+},
+{
+"g": "http://www.wikidata.org/entity/Q546264",
+"gLabel": "beat music",
+"parents": "Q484641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q546359",
+"gLabel": "doo-wop",
+"parents": "Q45981|Q120544"
+},
+{
+"g": "http://www.wikidata.org/entity/Q547137",
+"gLabel": "Latin pop",
+"parents": "Q37073|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q556959",
+"gLabel": "mbalax",
+"parents": "Q8030395"
+},
+{
+"g": "http://www.wikidata.org/entity/Q557141",
+"gLabel": "public art",
+"parents": "Q36649"
+},
+{
+"g": "http://www.wikidata.org/entity/Q572901",
+"gLabel": "minimalist music",
+"parents": "Q12183214|Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q573484",
+"gLabel": "rocksteady",
+"parents": "Q572717"
+},
+{
+"g": "http://www.wikidata.org/entity/Q574651",
+"gLabel": "anti-folk",
+"parents": "Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q577080",
+"gLabel": "P-Funk",
+"parents": "Q29025044"
+},
+{
+"g": "http://www.wikidata.org/entity/Q582760",
+"gLabel": "sword and planet",
+"parents": "Q1080374"
+},
+{
+"g": "http://www.wikidata.org/entity/Q584752",
+"gLabel": "pornogrind",
+"parents": "Q1147692"
+},
+{
+"g": "http://www.wikidata.org/entity/Q585588",
+"gLabel": "Khaliji",
+"parents": "Q624044|Q1503406"
+},
+{
+"g": "http://www.wikidata.org/entity/Q586110",
+"gLabel": "forró",
+"parents": "Q316930|Q899215"
+},
+{
+"g": "http://www.wikidata.org/entity/Q590870",
+"gLabel": "cinematography",
+"parents": "Q11633"
+},
+{
+"g": "http://www.wikidata.org/entity/Q602498",
+"gLabel": "nazi punk",
+"parents": "Q3071|Q121411631"
+},
+{
+"g": "http://www.wikidata.org/entity/Q602561",
+"gLabel": "electro swing",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q602646",
+"gLabel": "comedy hip-hop",
+"parents": "Q11401|Q5151495"
+},
+{
+"g": "http://www.wikidata.org/entity/Q603137",
+"gLabel": "neoclassical ballet",
+"parents": "Q41425"
+},
+{
+"g": "http://www.wikidata.org/entity/Q604725",
+"gLabel": "psychological horror fiction",
+"parents": "Q16575965|Q101240581"
+},
+{
+"g": "http://www.wikidata.org/entity/Q606089",
+"gLabel": "skiffle",
+"parents": "Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q606393",
+"gLabel": "Hi-NRG",
+"parents": "Q98528149"
+},
+{
+"g": "http://www.wikidata.org/entity/Q608862",
+"gLabel": "anime song",
+"parents": "Q7366|Q17191592"
+},
+{
+"g": "http://www.wikidata.org/entity/Q610877",
+"gLabel": "Northern Renaissance"
+},
+{
+"g": "http://www.wikidata.org/entity/Q612024",
+"gLabel": "contemporary classical music",
+"parents": "Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q613408",
+"gLabel": "country rock",
+"parents": "Q11399|Q107718737",
+"influences": "Q83440"
+},
+{
+"g": "http://www.wikidata.org/entity/Q613874",
+"gLabel": "neoclassical new-age music",
+"parents": "Q213121"
+},
+{
+"g": "http://www.wikidata.org/entity/Q616679",
+"gLabel": "mathcore",
+"parents": "Q183862"
+},
+{
+"g": "http://www.wikidata.org/entity/Q617240",
+"gLabel": "stoner rock",
+"parents": "Q38848|Q83270|Q206159",
+"influences": "Q186170|Q206159|Q236932"
+},
+{
+"g": "http://www.wikidata.org/entity/Q619593",
+"gLabel": "Victorian literature",
+"parents": "Q182688|Q764912"
+},
+{
+"g": "http://www.wikidata.org/entity/Q621642",
+"gLabel": "appliqué",
+"parents": "Q28966125|Q98311340"
+},
+{
+"g": "http://www.wikidata.org/entity/Q622871",
+"gLabel": "psychedelic trance",
+"parents": "Q170435"
+},
+{
+"g": "http://www.wikidata.org/entity/Q623715",
+"gLabel": "aleatoric music",
+"parents": "Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q623904",
+"gLabel": "Andalusi classical music",
+"parents": "Q2742742|Q11400811|Q107189715"
+},
+{
+"g": "http://www.wikidata.org/entity/Q624044",
+"gLabel": "Arabic music",
+"parents": "Q1503406|Q11400811"
+},
+{
+"g": "http://www.wikidata.org/entity/Q624081",
+"gLabel": "Arabic pop",
+"parents": "Q37073|Q624044"
+},
+{
+"g": "http://www.wikidata.org/entity/Q625568",
+"gLabel": "show business"
+},
+{
+"g": "http://www.wikidata.org/entity/Q627906",
+"gLabel": "electro house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q631621",
+"gLabel": "bertsolaritza",
+"parents": "Q2396565"
+},
+{
+"g": "http://www.wikidata.org/entity/Q631931",
+"gLabel": "decorative art",
+"parents": "Q1078913"
+},
+{
+"g": "http://www.wikidata.org/entity/Q639197",
+"gLabel": "instrumental music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q640097",
+"gLabel": "electric blues",
+"parents": "Q9759"
+},
+{
+"g": "http://www.wikidata.org/entity/Q641066",
+"gLabel": "girl group",
+"parents": "Q120544|Q2491498|Q7623897"
+},
+{
+"g": "http://www.wikidata.org/entity/Q641318",
+"gLabel": "medieval folk rock",
+"parents": "Q186472"
+},
+{
+"g": "http://www.wikidata.org/entity/Q641357",
+"gLabel": "avant-garde metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q645717",
+"gLabel": "Christian art",
+"parents": "Q2864737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q645928",
+"gLabel": "biographical film",
+"parents": "Q11424|Q15706467"
+},
+{
+"g": "http://www.wikidata.org/entity/Q646026",
+"gLabel": "Argentine rock",
+"parents": "Q11399|Q645992"
+},
+{
+"g": "http://www.wikidata.org/entity/Q646679",
+"gLabel": "Neue Deutsche Welle",
+"parents": "Q3071|Q187760|Q2743758"
+},
+{
+"g": "http://www.wikidata.org/entity/Q649823",
+"gLabel": "country blues",
+"parents": "Q9759|Q1541229"
+},
+{
+"g": "http://www.wikidata.org/entity/Q650316",
+"gLabel": "drone music",
+"parents": "Q1640319|Q12183214",
+"influences": "Q572901|Q893474"
+},
+{
+"g": "http://www.wikidata.org/entity/Q650466",
+"gLabel": "Neue Wilde"
+},
+{
+"g": "http://www.wikidata.org/entity/Q655514",
+"gLabel": "freestyle music",
+"parents": "Q211756|Q851213|Q116985035"
+},
+{
+"g": "http://www.wikidata.org/entity/Q659599",
+"gLabel": "art punk",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q660984",
+"gLabel": "intelligent dance music",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q661651",
+"gLabel": "show tune",
+"parents": "Q7366|Q1370345"
+},
+{
+"g": "http://www.wikidata.org/entity/Q662073",
+"gLabel": "French opera",
+"parents": "Q1344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q663519",
+"gLabel": "breakbeat",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q663979",
+"gLabel": "glee",
+"parents": "Q2574657"
+},
+{
+"g": "http://www.wikidata.org/entity/Q667659",
+"gLabel": "funk metal",
+"parents": "Q20378|Q835891"
+},
+{
+"g": "http://www.wikidata.org/entity/Q667661",
+"gLabel": "literary realism"
+},
+{
+"g": "http://www.wikidata.org/entity/Q672134",
+"gLabel": "music of France",
+"parents": "Q106507873"
+},
+{
+"g": "http://www.wikidata.org/entity/Q675553",
+"gLabel": "swamp rock",
+"parents": "Q1929352"
+},
+{
+"g": "http://www.wikidata.org/entity/Q677542",
+"gLabel": "riot grrrl",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q681379",
+"gLabel": "New German School",
+"parents": "Q207591"
+},
+{
+"g": "http://www.wikidata.org/entity/Q681751",
+"gLabel": "Alternative"
+},
+{
+"g": "http://www.wikidata.org/entity/Q685884",
+"gLabel": "vocal music",
+"parents": "Q3689704|Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q703778",
+"gLabel": "neo-psychedelia",
+"parents": "Q206159"
+},
+{
+"g": "http://www.wikidata.org/entity/Q719120",
+"gLabel": "classical guitar",
+"parents": "Q31561"
+},
+{
+"g": "http://www.wikidata.org/entity/Q719927",
+"gLabel": "symphonic rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q720959",
+"gLabel": "sludge metal",
+"parents": "Q465978"
+},
+{
+"g": "http://www.wikidata.org/entity/Q722989",
+"gLabel": "Hungarian folk music",
+"parents": "Q932477|Q98528192"
+},
+{
+"g": "http://www.wikidata.org/entity/Q723418",
+"gLabel": "cumbia",
+"parents": "Q3328778|Q17176998"
+},
+{
+"g": "http://www.wikidata.org/entity/Q724010",
+"gLabel": "Ashiqs of Azerbaijan",
+"parents": "Q7097633"
+},
+{
+"g": "http://www.wikidata.org/entity/Q724473",
+"gLabel": "chorale",
+"parents": "Q5956785|Q64137792"
+},
+{
+"g": "http://www.wikidata.org/entity/Q725011",
+"gLabel": "neo-classical metal",
+"parents": "Q12326776",
+"influences": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q725888",
+"gLabel": "Italian progressive rock",
+"parents": "Q49451|Q3437854"
+},
+{
+"g": "http://www.wikidata.org/entity/Q733095",
+"gLabel": "vanitas",
+"parents": "Q2839016|Q170571"
+},
+{
+"g": "http://www.wikidata.org/entity/Q733804",
+"gLabel": "hands up",
+"parents": "Q890887|Q1033912"
+},
+{
+"g": "http://www.wikidata.org/entity/Q737201",
+"gLabel": "scenography",
+"parents": "Q1462272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q738473",
+"gLabel": "romance",
+"parents": "Q6647667|Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q739138",
+"gLabel": "teen pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q740911",
+"gLabel": "ragga",
+"parents": "Q9794|Q474027"
+},
+{
+"g": "http://www.wikidata.org/entity/Q742333",
+"gLabel": "history painting",
+"parents": "Q5448026"
+},
+{
+"g": "http://www.wikidata.org/entity/Q742341",
+"gLabel": "modern creative",
+"parents": "Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q743934",
+"gLabel": "sketch comedy",
+"parents": "Q11635|Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q744038",
+"gLabel": "role-playing video game",
+"parents": "Q7889|Q160738"
+},
+{
+"g": "http://www.wikidata.org/entity/Q744327",
+"gLabel": "joik",
+"parents": "Q7366|Q7409412"
+},
+{
+"g": "http://www.wikidata.org/entity/Q744417",
+"gLabel": "Italo disco",
+"parents": "Q3679098|Q98528149"
+},
+{
+"g": "http://www.wikidata.org/entity/Q747717",
+"gLabel": "heartland rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q749475",
+"gLabel": "psybient",
+"parents": "Q757143"
+},
+{
+"g": "http://www.wikidata.org/entity/Q752785",
+"gLabel": "calypso",
+"parents": "Q3394906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q753520",
+"gLabel": "Christian rock",
+"parents": "Q11399|Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q753679",
+"gLabel": "gangsta rap",
+"parents": "Q966564"
+},
+{
+"g": "http://www.wikidata.org/entity/Q753683",
+"gLabel": "metaphysical painting"
+},
+{
+"g": "http://www.wikidata.org/entity/Q756956",
+"gLabel": "dark ambient",
+"parents": "Q193207|Q936942"
+},
+{
+"g": "http://www.wikidata.org/entity/Q757143",
+"gLabel": "chill-out music",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q771291",
+"gLabel": "sean-nós singing",
+"parents": "Q185298|Q7482056"
+},
+{
+"g": "http://www.wikidata.org/entity/Q773084",
+"gLabel": "Norwegian hip hop",
+"parents": "Q833189|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q773880",
+"gLabel": "bitpop",
+"parents": "Q106422444|Q116985035"
+},
+{
+"g": "http://www.wikidata.org/entity/Q775169",
+"gLabel": "Weird West",
+"parents": "Q732782|Q21590660"
+},
+{
+"g": "http://www.wikidata.org/entity/Q775614",
+"gLabel": "neofolk",
+"parents": "Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q779024",
+"gLabel": "concertino",
+"parents": "Q9748"
+},
+{
+"g": "http://www.wikidata.org/entity/Q783097",
+"gLabel": "college rock",
+"parents": "Q11366|Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q783243",
+"gLabel": "Australian hip-hop",
+"parents": "Q11401|Q3114644"
+},
+{
+"g": "http://www.wikidata.org/entity/Q784310",
+"gLabel": "electro hop",
+"parents": "Q116985035",
+"influences": "Q188450|Q627906|Q2572585"
+},
+{
+"g": "http://www.wikidata.org/entity/Q785479",
+"gLabel": "opéra comique",
+"parents": "Q1344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q786815",
+"gLabel": "turbo-folk",
+"parents": "Q20825943"
+},
+{
+"g": "http://www.wikidata.org/entity/Q790188",
+"gLabel": "avant-garde jazz",
+"parents": "Q8341|Q2332751"
+},
+{
+"g": "http://www.wikidata.org/entity/Q790192",
+"gLabel": "experimental film",
+"parents": "Q11424|Q102932"
+},
+{
+"g": "http://www.wikidata.org/entity/Q794912",
+"gLabel": "dark fantasy",
+"parents": "Q132311"
+},
+{
+"g": "http://www.wikidata.org/entity/Q805130",
+"gLabel": "ballade",
+"parents": "Q9730|Q207591|Q1746015"
+},
+{
+"g": "http://www.wikidata.org/entity/Q807820",
+"gLabel": "barbershop music",
+"parents": "Q185298|Q7939193"
+},
+{
+"g": "http://www.wikidata.org/entity/Q815536",
+"gLabel": "Belgian hip hop",
+"parents": "Q2587471|Q5413526"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4942839",
+"gLabel": "boogie",
+"parents": "Q45981|Q1190485"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4949812",
+"gLabel": "bounce music",
+"parents": "Q1253172|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4971442",
+"gLabel": "British rhythm and blues",
+"parents": "Q11399|Q45981"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4971454",
+"gLabel": "British soul",
+"parents": "Q131272|Q268673"
+},
+{
+"g": "http://www.wikidata.org/entity/Q4975996",
+"gLabel": "brown-eyed soul",
+"parents": "Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5069525",
+"gLabel": "chamber jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5073733",
+"gLabel": "character comedy"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5105480",
+"gLabel": "Chouval bwa",
+"parents": "Q98528191"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5110298",
+"gLabel": "Christian alternative rock",
+"parents": "Q11366|Q753520"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5151421",
+"gLabel": "comedy",
+"parents": "Q25379|Q40831|Q7725634|Q44092605"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5151495",
+"gLabel": "comedy music",
+"parents": "Q60548032|Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5151790",
+"gLabel": "comedy song",
+"parents": "Q7366|Q5151495"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5184215",
+"gLabel": "Creole music",
+"parents": "Q2267955"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5185736",
+"gLabel": "cringe comedy",
+"parents": "Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5202988",
+"gLabel": "cải lương",
+"parents": "Q1156957"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5326886",
+"gLabel": "early music revival",
+"parents": "Q115921216"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5341293",
+"gLabel": "educational music",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5421158",
+"gLabel": "experimental hip-hop",
+"parents": "Q11401|Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5448026",
+"gLabel": "figure painting",
+"parents": "Q11629|Q1622217"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5464445",
+"gLabel": "folk baroque",
+"parents": "Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5464464",
+"gLabel": "folk jazz",
+"parents": "Q8341|Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5510816",
+"gLabel": "future garage",
+"parents": "Q1165777"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5618068",
+"gLabel": "gumbé",
+"parents": "Q227045"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5690120",
+"gLabel": "trance metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5724040",
+"gLabel": "beatdown hardcore",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5747258",
+"gLabel": "canción melódica",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5747907",
+"gLabel": "canto popular uruguayo",
+"parents": "Q109626458"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5769663",
+"gLabel": "Gothic film",
+"parents": "Q20669641|Q2973181"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5778915",
+"gLabel": "sketch show",
+"parents": "Q7696995|Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5778924",
+"gLabel": "black comedy film",
+"parents": "Q53094|Q157443"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5794676",
+"gLabel": "Chilean cumbia",
+"parents": "Q723418|Q3889385"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5834708",
+"gLabel": "epic doom metal",
+"parents": "Q186170|Q1902656"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5871732",
+"gLabel": "funky"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5890359",
+"gLabel": "Q5890359"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5923834",
+"gLabel": "Japanese role-playing video game",
+"parents": "Q744038"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5928480",
+"gLabel": "contemporary jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5937792",
+"gLabel": "crime fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5955539",
+"gLabel": "payada",
+"parents": "Q98528197|Q106926325"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5967604",
+"gLabel": "urban contemporary gospel",
+"parents": "Q180268|Q1379958|Q2529400"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5969884",
+"gLabel": "tape music",
+"parents": "Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6010117",
+"gLabel": "Memphis rap",
+"parents": "Q3135787|Q6942292|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6024509",
+"gLabel": "indie music scene"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6110311",
+"gLabel": "flamenco rock",
+"parents": "Q11399|Q2742742"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6158987",
+"gLabel": "Japanese reggae",
+"parents": "Q9794|Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6168369",
+"gLabel": "Afro-jazz",
+"parents": "Q8341|Q369820"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6431989",
+"gLabel": "Korean hip-hop",
+"parents": "Q4806789|Q6942280"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6432024",
+"gLabel": "Korean rock",
+"parents": "Q11399|Q6942280"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6452410",
+"gLabel": "Christian music",
+"parents": "Q1065742"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6496560",
+"gLabel": "Latin ballad",
+"parents": "Q547137|Q1077388"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6498453",
+"gLabel": "self-help",
+"parents": "Q7251376|Q21255975"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6585139",
+"gLabel": "mystery fiction",
+"parents": "Q5937792"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6605273",
+"gLabel": "qoshma"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6624392",
+"gLabel": "William Shakespeare's plays"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6647667",
+"gLabel": "high literature",
+"parents": "Q38072107"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6665252",
+"gLabel": "Phleng phuea chiwit",
+"parents": "Q186472|Q6665245"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6774721",
+"gLabel": "military music",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6826021",
+"gLabel": "Mexican cumbia",
+"parents": "Q723418|Q7309098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6865341",
+"gLabel": "minimal wave",
+"parents": "Q141085413"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6868046",
+"gLabel": "Minneapolis sound",
+"parents": "Q835891|Q30632022",
+"influences": "Q187760|Q1298934"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6941842",
+"gLabel": "music for the Requiem Mass",
+"parents": "Q217295|Q18460285|Q111633950"
+},
+{
+"g": "http://www.wikidata.org/entity/Q6950428",
+"gLabel": "música criolla",
+"parents": "Q3085344"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7005181",
+"gLabel": "new acoustic music",
+"parents": "Q106298881"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7050752",
+"gLabel": "Nordic folk music",
+"parents": "Q26302245|Q98528192"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7067688",
+"gLabel": "nu-funk",
+"parents": "Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7097633",
+"gLabel": "ashik",
+"parents": "Q49757|Q488205|Q16157609|Q16335296"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7118426",
+"gLabel": "alternative R&B",
+"parents": "Q850412"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7129072",
+"gLabel": "Pambiche",
+"parents": "Q282131|Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7148059",
+"gLabel": "patriotic song",
+"parents": "Q9300624|Q42681239"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7171184",
+"gLabel": "Peruvian cumbia",
+"parents": "Q723418"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7189589",
+"gLabel": "physical comedy",
+"parents": "Q40831"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7205507",
+"gLabel": "plunderphonics",
+"parents": "Q1744304"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7225114",
+"gLabel": "political satire",
+"parents": "Q128758"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7248857",
+"gLabel": "progressive music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7260385",
+"gLabel": "Punk Rock"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7293809",
+"gLabel": "DMV hip-hop",
+"parents": "Q876171|Q6942325"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7308175",
+"gLabel": "reggae rock",
+"parents": "Q11399|Q1606591",
+"influences": "Q7749|Q573484"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7309098",
+"gLabel": "regional Mexican music",
+"parents": "Q3397325"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7397641",
+"gLabel": "sadcore",
+"parents": "Q11366"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7409412",
+"gLabel": "Sami music",
+"parents": "Q26302245"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7410145",
+"gLabel": "sampledelia",
+"parents": "Q373342",
+"influences": "Q9778|Q11401|Q703778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7439349",
+"gLabel": "Scrumpy and Western",
+"parents": "Q1548170|Q1771297"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7444356",
+"gLabel": "gangster film",
+"parents": "Q959790"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7482056",
+"gLabel": "Irish folk music",
+"parents": "Q1378776|Q98528277"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7560585",
+"gLabel": "son jaliscience",
+"parents": "Q6825988"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7624424",
+"gLabel": "stronda",
+"parents": "Q3135796"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7777494",
+"gLabel": "theatre music",
+"parents": "Q107021951"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7800608",
+"gLabel": "desert blues",
+"parents": "Q9759|Q98530850"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7832297",
+"gLabel": "traditional Japanese music",
+"parents": "Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7915876",
+"gLabel": "variety",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q592060",
+"gLabel": "free improvisation",
+"parents": "Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q592330",
+"gLabel": "dream pop",
+"parents": "Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q597240",
+"gLabel": "New Romantic",
+"parents": "Q187760"
+},
+{
+"g": "http://www.wikidata.org/entity/Q598593",
+"gLabel": "tech house",
+"parents": "Q20502",
+"influences": "Q170611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q598929",
+"gLabel": "post-punk",
+"parents": "Q25554481"
+},
+{
+"g": "http://www.wikidata.org/entity/Q599099",
+"gLabel": "grand opera",
+"parents": "Q1344|Q207591"
+},
+{
+"g": "http://www.wikidata.org/entity/Q599510",
+"gLabel": "romance",
+"parents": "Q4797274"
+},
+{
+"g": "http://www.wikidata.org/entity/Q601235",
+"gLabel": "hip house",
+"parents": "Q6010|Q11401|Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q602446",
+"gLabel": "lyrics",
+"parents": "Q234460"
+},
+{
+"g": "http://www.wikidata.org/entity/Q726239",
+"gLabel": "noise music",
+"parents": "Q1640319"
+},
+{
+"g": "http://www.wikidata.org/entity/Q727634",
+"gLabel": "ranchera",
+"parents": "Q207628|Q7309098"
+},
+{
+"g": "http://www.wikidata.org/entity/Q727781",
+"gLabel": "music of Latin America",
+"parents": "Q3328669|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q727803",
+"gLabel": "Canterbury scene",
+"parents": "Q49451"
+},
+{
+"g": "http://www.wikidata.org/entity/Q732782",
+"gLabel": "weird fiction",
+"parents": "Q9326077"
+},
+{
+"g": "http://www.wikidata.org/entity/Q5762403",
+"gLabel": "hill country blues",
+"parents": "Q649823"
+},
+{
+"g": "http://www.wikidata.org/entity/Q7972788",
+"gLabel": "Wassoulou music",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8011523",
+"gLabel": "contemporary music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8030395",
+"gLabel": "Wolof music",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q53806314",
+"gLabel": "éntekhno",
+"parents": "Q1465419|Q3211884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q54314590",
+"gLabel": "time travel video game",
+"parents": "Q27670585"
+},
+{
+"g": "http://www.wikidata.org/entity/Q54329757",
+"gLabel": "Latin trap",
+"parents": "Q2913982|Q3827483"
+},
+{
+"g": "http://www.wikidata.org/entity/Q55296418",
+"gLabel": "occult rock",
+"parents": "Q83270",
+"influences": "Q116958268"
+},
+{
+"g": "http://www.wikidata.org/entity/Q55644985",
+"gLabel": "trap metal",
+"parents": "Q966564|Q2913982",
+"influences": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q55648025",
+"gLabel": "Korean ballad",
+"parents": "Q37073|Q6942280"
+},
+{
+"g": "http://www.wikidata.org/entity/Q55841026",
+"gLabel": "Broadway musical",
+"parents": "Q2743"
+},
+{
+"g": "http://www.wikidata.org/entity/Q56342556",
+"gLabel": "classical crossover",
+"parents": "Q373342",
+"influences": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q56351111",
+"gLabel": "classic rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q56353998",
+"gLabel": "Southern metal",
+"parents": "Q12326776"
+},
+{
+"g": "http://www.wikidata.org/entity/Q57261466",
+"gLabel": "social-artistic project",
+"parents": "Q17537576"
+},
+{
+"g": "http://www.wikidata.org/entity/Q59351462",
+"gLabel": "DPRK-pop",
+"parents": "Q37073|Q4306573"
+},
+{
+"g": "http://www.wikidata.org/entity/Q60300344",
+"gLabel": "Crude Humor"
+},
+{
+"g": "http://www.wikidata.org/entity/Q60462608",
+"gLabel": "biker metal",
+"parents": "Q465978",
+"influences": "Q640097|Q2607836|Q55296418"
+},
+{
+"g": "http://www.wikidata.org/entity/Q60548032",
+"gLabel": "humor",
+"parents": "Q17537576"
+},
+{
+"g": "http://www.wikidata.org/entity/Q61340552",
+"gLabel": "stage and screen",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q61360197",
+"gLabel": "Jaranan dangdut",
+"parents": "Q1159539"
+},
+{
+"g": "http://www.wikidata.org/entity/Q61409754",
+"gLabel": "fruit still life",
+"parents": "Q170571"
+},
+{
+"g": "http://www.wikidata.org/entity/Q63214877",
+"gLabel": "psychological drama film",
+"parents": "Q130232|Q108102008|Q122360343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q63412991",
+"gLabel": "YouTube video",
+"parents": "Q2183753|Q2431196|Q2553613|Q110832782"
+},
+{
+"g": "http://www.wikidata.org/entity/Q64055364",
+"gLabel": "ethnic pop",
+"parents": "Q37073|Q205049"
+},
+{
+"g": "http://www.wikidata.org/entity/Q64137792",
+"gLabel": "religious vocal music",
+"parents": "Q685884|Q1065742"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65065491",
+"gLabel": "riddim",
+"parents": "Q20474|Q20903",
+"influences": "Q118798959"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65089257",
+"gLabel": "punk rap",
+"parents": "Q3071|Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65154273",
+"gLabel": "Siberian punk",
+"parents": "Q3071|Q2498201"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65936391",
+"gLabel": "acoustic rock",
+"parents": "Q11399|Q286080"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65937017",
+"gLabel": "atmospheric black metal",
+"parents": "Q132438"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65937845",
+"gLabel": "funk soul",
+"parents": "Q131272|Q164444"
+},
+{
+"g": "http://www.wikidata.org/entity/Q65937946",
+"gLabel": "modern classical music",
+"parents": "Q9730"
+},
+{
+"g": "http://www.wikidata.org/entity/Q67467614",
+"gLabel": "merveilleux scientifique",
+"parents": "Q3238422"
+},
+{
+"g": "http://www.wikidata.org/entity/Q76474827",
+"gLabel": "Game piece",
+"parents": "Q170571"
+},
+{
+"g": "http://www.wikidata.org/entity/Q76825003",
+"gLabel": "folk, world and country"
+},
+{
+"g": "http://www.wikidata.org/entity/Q78528852",
+"gLabel": "contemporary Western film",
+"parents": "Q172980|Q116955088"
+},
+{
+"g": "http://www.wikidata.org/entity/Q79784514",
+"gLabel": "progressive electronic music",
+"parents": "Q7248857|Q11308620"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8253",
+"gLabel": "fiction"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8341",
+"gLabel": "jazz",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8361",
+"gLabel": "Baroque music",
+"parents": "Q9730|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9134",
+"gLabel": "mythology",
+"parents": "Q36192|Q49447"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9730",
+"gLabel": "classical music",
+"parents": "Q1583807"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9734",
+"gLabel": "symphony",
+"parents": "Q207628",
+"influences": "Q377141"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9748",
+"gLabel": "concerto",
+"parents": "Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9759",
+"gLabel": "blues",
+"parents": "Q373342|Q107718737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9764",
+"gLabel": "flamenco",
+"parents": "Q201022|Q964987|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9778",
+"gLabel": "electronic music",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9794",
+"gLabel": "reggae",
+"parents": "Q572717"
+},
+{
+"g": "http://www.wikidata.org/entity/Q82571",
+"gLabel": "linear algebra"
+},
+{
+"g": "http://www.wikidata.org/entity/Q83270",
+"gLabel": "hard rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q83440",
+"gLabel": "country music",
+"parents": "Q373342|Q107718737"
+},
+{
+"g": "http://www.wikidata.org/entity/Q85477",
+"gLabel": "oratorio",
+"parents": "Q207628|Q7777494"
+},
+{
+"g": "http://www.wikidata.org/entity/Q93204",
+"gLabel": "documentary film",
+"parents": "Q4164344|Q24960157"
+},
+{
+"g": "http://www.wikidata.org/entity/Q817138",
+"gLabel": "electronica",
+"parents": "Q9778"
+},
+{
+"g": "http://www.wikidata.org/entity/Q821157",
+"gLabel": "bullet hell",
+"parents": "Q1044478"
+},
+{
+"g": "http://www.wikidata.org/entity/Q822914",
+"gLabel": "Christian metal",
+"parents": "Q38848|Q753520"
+},
+{
+"g": "http://www.wikidata.org/entity/Q823080",
+"gLabel": "no wave",
+"parents": "Q598929|Q1641839"
+},
+{
+"g": "http://www.wikidata.org/entity/Q823560",
+"gLabel": "musique concrète",
+"parents": "Q1326777|Q65937946"
+},
+{
+"g": "http://www.wikidata.org/entity/Q825769",
+"gLabel": "crust punk",
+"parents": "Q10922"
+},
+{
+"g": "http://www.wikidata.org/entity/Q827137",
+"gLabel": "metaphysical poets"
+},
+{
+"g": "http://www.wikidata.org/entity/Q828181",
+"gLabel": "Rock Against Communism",
+"parents": "Q274401|Q121411631"
+},
+{
+"g": "http://www.wikidata.org/entity/Q828243",
+"gLabel": "futurepop",
+"parents": "Q372103|Q1298934"
+},
+{
+"g": "http://www.wikidata.org/entity/Q828305",
+"gLabel": "skate punk",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q829147",
+"gLabel": "protest song",
+"parents": "Q7824869"
+},
+{
+"g": "http://www.wikidata.org/entity/Q830325",
+"gLabel": "horror punk",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q831354",
+"gLabel": "smooth jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q832665",
+"gLabel": "hard trance",
+"parents": "Q170435|Q1033912"
+},
+{
+"g": "http://www.wikidata.org/entity/Q834959",
+"gLabel": "samba rock",
+"parents": "Q11403"
+},
+{
+"g": "http://www.wikidata.org/entity/Q835891",
+"gLabel": "funk rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q837182",
+"gLabel": "impressionism in music"
+},
+{
+"g": "http://www.wikidata.org/entity/Q837389",
+"gLabel": "Latin jazz",
+"parents": "Q8341|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q837837",
+"gLabel": "power pop",
+"parents": "Q484641"
+},
+{
+"g": "http://www.wikidata.org/entity/Q839029",
+"gLabel": "raï",
+"parents": "Q3328583|Q60733114"
+},
+{
+"g": "http://www.wikidata.org/entity/Q840065",
+"gLabel": "new jack swing",
+"parents": "Q850412"
+},
+{
+"g": "http://www.wikidata.org/entity/Q840748",
+"gLabel": "Iranian hip hop",
+"parents": "Q1672398|Q3135793"
+},
+{
+"g": "http://www.wikidata.org/entity/Q841238",
+"gLabel": "chaconne",
+"parents": "Q207628|Q1085001|Q118738876"
+},
+{
+"g": "http://www.wikidata.org/entity/Q842256",
+"gLabel": "musical film",
+"parents": "Q11424"
+},
+{
+"g": "http://www.wikidata.org/entity/Q842324",
+"gLabel": "indie pop",
+"parents": "Q37073|Q42201"
+},
+{
+"g": "http://www.wikidata.org/entity/Q844245",
+"gLabel": "Gypsy jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q846094",
+"gLabel": "Decadent movement"
+},
+{
+"g": "http://www.wikidata.org/entity/Q846119",
+"gLabel": "psychedelic music",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q846224",
+"gLabel": "fighting game",
+"parents": "Q270948"
+},
+{
+"g": "http://www.wikidata.org/entity/Q846784",
+"gLabel": "music of Sweden",
+"parents": "Q110471193"
+},
+{
+"g": "http://www.wikidata.org/entity/Q846833",
+"gLabel": "crossover jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q848399",
+"gLabel": "easy listening",
+"parents": "Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q848852",
+"gLabel": "Eurobeat",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q850130",
+"gLabel": "modern dance",
+"parents": "Q1020618"
+},
+{
+"g": "http://www.wikidata.org/entity/Q850204",
+"gLabel": "cinema of Japan"
+},
+{
+"g": "http://www.wikidata.org/entity/Q850412",
+"gLabel": "contemporary R&B",
+"parents": "Q37073|Q45981"
+},
+{
+"g": "http://www.wikidata.org/entity/Q851213",
+"gLabel": "electronic dance music",
+"parents": "Q9778|Q11787389"
+},
+{
+"g": "http://www.wikidata.org/entity/Q852027",
+"gLabel": "impromptu",
+"parents": "Q9730|Q207628"
+},
+{
+"g": "http://www.wikidata.org/entity/Q852767",
+"gLabel": "Southern rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q853630",
+"gLabel": "slasher film",
+"parents": "Q200092|Q138352963"
+},
+{
+"g": "http://www.wikidata.org/entity/Q853873",
+"gLabel": "cantopop",
+"parents": "Q37073|Q1192110"
+},
+{
+"g": "http://www.wikidata.org/entity/Q854451",
+"gLabel": "Celtic music",
+"parents": "Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q854775",
+"gLabel": "bhajan",
+"parents": "Q762917|Q98528267"
+},
+{
+"g": "http://www.wikidata.org/entity/Q854844",
+"gLabel": "bhangra",
+"parents": "Q98528267"
+},
+{
+"g": "http://www.wikidata.org/entity/Q856872",
+"gLabel": "rap metal",
+"parents": "Q20378|Q877693"
+},
+{
+"g": "http://www.wikidata.org/entity/Q858579",
+"gLabel": "big beat",
+"parents": "Q663519"
+},
+{
+"g": "http://www.wikidata.org/entity/Q860196",
+"gLabel": "bikutsi",
+"parents": "Q10334892"
+},
+{
+"g": "http://www.wikidata.org/entity/Q860372",
+"gLabel": "digital art",
+"parents": "Q378604|Q1224899"
+},
+{
+"g": "http://www.wikidata.org/entity/Q861823",
+"gLabel": "electroclash",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q868855",
+"gLabel": "old-school hip-hop",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q869210",
+"gLabel": "corrido",
+"parents": "Q943929|Q16942070|Q116690343"
+},
+{
+"g": "http://www.wikidata.org/entity/Q870340",
+"gLabel": "chalga",
+"parents": "Q20825943"
+},
+{
+"g": "http://www.wikidata.org/entity/Q871232",
+"gLabel": "editorial",
+"parents": "Q59908"
+},
+{
+"g": "http://www.wikidata.org/entity/Q873000",
+"gLabel": "canzone",
+"parents": "Q7366|Q182659"
+},
+{
+"g": "http://www.wikidata.org/entity/Q873478",
+"gLabel": "enka",
+"parents": "Q257533"
+},
+{
+"g": "http://www.wikidata.org/entity/Q874038",
+"gLabel": "deep house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q876171",
+"gLabel": "East Coast hip-hop",
+"parents": "Q3135787"
+},
+{
+"g": "http://www.wikidata.org/entity/Q877693",
+"gLabel": "rap rock",
+"parents": "Q6010|Q11399|Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q878985",
+"gLabel": "modernism",
+"parents": "Q631931"
+},
+{
+"g": "http://www.wikidata.org/entity/Q885561",
+"gLabel": "blue-eyed soul",
+"parents": "Q37073|Q131272"
+},
+{
+"g": "http://www.wikidata.org/entity/Q888612",
+"gLabel": "deathgrind",
+"parents": "Q188534|Q483251"
+},
+{
+"g": "http://www.wikidata.org/entity/Q890887",
+"gLabel": "Eurotrance",
+"parents": "Q170435|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q892958",
+"gLabel": "boogaloo",
+"parents": "Q11639|Q45981|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q896513",
+"gLabel": "Hamburger Schule",
+"parents": "Q183504"
+},
+{
+"g": "http://www.wikidata.org/entity/Q898709",
+"gLabel": "rave music",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q899116",
+"gLabel": "neoclassical dark wave",
+"parents": "Q3840596"
+},
+{
+"g": "http://www.wikidata.org/entity/Q899215",
+"gLabel": "music of Brazil",
+"parents": "Q727781|Q4958788|Q5645984"
+},
+{
+"g": "http://www.wikidata.org/entity/Q901610",
+"gLabel": "min'yō",
+"parents": "Q106586219"
+},
+{
+"g": "http://www.wikidata.org/entity/Q903735",
+"gLabel": "breakcore",
+"parents": "Q388906"
+},
+{
+"g": "http://www.wikidata.org/entity/Q906647",
+"gLabel": "Dixieland jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q909586",
+"gLabel": "splatter film",
+"parents": "Q200092|Q1067324"
+},
+{
+"g": "http://www.wikidata.org/entity/Q909928",
+"gLabel": "Upper Carniola"
+},
+{
+"g": "http://www.wikidata.org/entity/Q910606",
+"gLabel": "music of Brittany",
+"parents": "Q672134"
+},
+{
+"g": "http://www.wikidata.org/entity/Q915152",
+"gLabel": "progressive house",
+"parents": "Q20502|Q12200830"
+},
+{
+"g": "http://www.wikidata.org/entity/Q916387",
+"gLabel": "exotica",
+"parents": "Q848399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q918542",
+"gLabel": "British blues",
+"parents": "Q640097"
+},
+{
+"g": "http://www.wikidata.org/entity/Q918727",
+"gLabel": "revue",
+"parents": "Q1370345|Q117187901"
+},
+{
+"g": "http://www.wikidata.org/entity/Q928825",
+"gLabel": "garage house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q930592",
+"gLabel": "Italo dance",
+"parents": "Q216961"
+},
+{
+"g": "http://www.wikidata.org/entity/Q930995",
+"gLabel": "queercore",
+"parents": "Q3071"
+},
+{
+"g": "http://www.wikidata.org/entity/Q932977",
+"gLabel": "crossover thrash",
+"parents": "Q10922|Q483352"
+},
+{
+"g": "http://www.wikidata.org/entity/Q934451",
+"gLabel": "Emo subculture"
+},
+{
+"g": "http://www.wikidata.org/entity/Q935586",
+"gLabel": "liturgical music",
+"parents": "Q1065742|Q11787379"
+},
+{
+"g": "http://www.wikidata.org/entity/Q936573",
+"gLabel": "crunk",
+"parents": "Q11401|Q114880124"
+},
+{
+"g": "http://www.wikidata.org/entity/Q936749",
+"gLabel": "literary nonsense",
+"parents": "Q60548032"
+},
+{
+"g": "http://www.wikidata.org/entity/Q936942",
+"gLabel": "post-industrial music",
+"parents": "Q487965"
+},
+{
+"g": "http://www.wikidata.org/entity/Q938118",
+"gLabel": "cantus firmus",
+"parents": "Q833053|Q5396690"
+},
+{
+"g": "http://www.wikidata.org/entity/Q940462",
+"gLabel": "music hall",
+"parents": "Q117187901"
+},
+{
+"g": "http://www.wikidata.org/entity/Q943929",
+"gLabel": "traditional folk song",
+"parents": "Q7366|Q235858|Q109810464"
+},
+{
+"g": "http://www.wikidata.org/entity/Q944250",
+"gLabel": "social science fiction",
+"parents": "Q24925"
+},
+{
+"g": "http://www.wikidata.org/entity/Q944465",
+"gLabel": "jazz rock",
+"parents": "Q11399"
+},
+{
+"g": "http://www.wikidata.org/entity/Q949369",
+"gLabel": "funky house",
+"parents": "Q20502"
+},
+{
+"g": "http://www.wikidata.org/entity/Q956883",
+"gLabel": "Carnatic music",
+"parents": "Q1323698"
+},
+{
+"g": "http://www.wikidata.org/entity/Q959583",
+"gLabel": "schlager music",
+"parents": "Q37073|Q3328676"
+},
+{
+"g": "http://www.wikidata.org/entity/Q959790",
+"gLabel": "crime film",
+"parents": "Q5937792"
+},
+{
+"g": "http://www.wikidata.org/entity/Q963061",
+"gLabel": "highlife",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q963369",
+"gLabel": "vispop",
+"parents": "Q37073|Q110471193"
+},
+{
+"g": "http://www.wikidata.org/entity/Q964658",
+"gLabel": "outlaw country",
+"parents": "Q4490991"
+},
+{
+"g": "http://www.wikidata.org/entity/Q965635",
+"gLabel": "underground hip-hop",
+"parents": "Q6010|Q11401|Q42201|Q1373485"
+},
+{
+"g": "http://www.wikidata.org/entity/Q966564",
+"gLabel": "hardcore hip-hop",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q967654",
+"gLabel": "neurofunk",
+"parents": "Q188994"
+},
+{
+"g": "http://www.wikidata.org/entity/Q968730",
+"gLabel": "industrial rock",
+"parents": "Q11399|Q936942"
+},
+{
+"g": "http://www.wikidata.org/entity/Q969663",
+"gLabel": "political hip-hop",
+"parents": "Q11401|Q132531661"
+},
+{
+"g": "http://www.wikidata.org/entity/Q970409",
+"gLabel": "unblack metal",
+"parents": "Q132438|Q822914"
+},
+{
+"g": "http://www.wikidata.org/entity/Q971480",
+"gLabel": "modernist literature"
+},
+{
+"g": "http://www.wikidata.org/entity/Q972424",
+"gLabel": "old-time music",
+"parents": "Q108743983"
+},
+{
+"g": "http://www.wikidata.org/entity/Q972634",
+"gLabel": "African popular music",
+"parents": "Q369820|Q373342"
+},
+{
+"g": "http://www.wikidata.org/entity/Q973150",
+"gLabel": "mandopop",
+"parents": "Q1192110"
+},
+{
+"g": "http://www.wikidata.org/entity/Q986577",
+"gLabel": "anti-humor"
+},
+{
+"g": "http://www.wikidata.org/entity/Q989478",
+"gLabel": "empfindsamkeit",
+"parents": "Q8361"
+},
+{
+"g": "http://www.wikidata.org/entity/Q997481",
+"gLabel": "bubblegum music",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q998840",
+"gLabel": "word play",
+"parents": "Q11410|Q560311|Q1047050|Q2238195"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8560269",
+"gLabel": "dirty south",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8701407",
+"gLabel": "waltz",
+"parents": "Q118738876"
+},
+{
+"g": "http://www.wikidata.org/entity/Q8812109",
+"gLabel": "church music",
+"parents": "Q935586|Q6452410"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9048261",
+"gLabel": "urbano music",
+"parents": "Q2529400|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9048265",
+"gLabel": "Yoruba music",
+"parents": "Q6942329"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9051097",
+"gLabel": "Nueva ola",
+"parents": "Q7749|Q727781"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9089200",
+"gLabel": "totalism",
+"parents": "Q98528143"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9149801",
+"gLabel": "ambient techno",
+"parents": "Q106521662",
+"influences": "Q193207|Q757143"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9162904",
+"gLabel": "avant-pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9253748",
+"gLabel": "emo violence",
+"parents": "Q11363"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9300624",
+"gLabel": "patriotic music",
+"parents": "Q26897135"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9302696",
+"gLabel": "mafioso rap",
+"parents": "Q753679"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9326077",
+"gLabel": "speculative fiction",
+"parents": "Q8253"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9332634",
+"gLabel": "sacro polo"
+},
+{
+"g": "http://www.wikidata.org/entity/Q9364028",
+"gLabel": "UK funky",
+"parents": "Q851213"
+},
+{
+"g": "http://www.wikidata.org/entity/Q85422949",
+"gLabel": "video game with LGBT character",
+"parents": "Q7889"
+},
+{
+"g": "http://www.wikidata.org/entity/Q85741139",
+"gLabel": "Amapiano",
+"parents": "Q20502|Q4794612"
+},
+{
+"g": "http://www.wikidata.org/entity/Q85765918",
+"gLabel": "hauntology",
+"parents": "Q115484611"
+},
+{
+"g": "http://www.wikidata.org/entity/Q85775929",
+"gLabel": "Latin R&B",
+"parents": "Q850412|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q85785117",
+"gLabel": "Mexican hip-hop",
+"parents": "Q3397325|Q3827483"
+},
+{
+"g": "http://www.wikidata.org/entity/Q89363113",
+"gLabel": "singer-songwriter music",
+"parents": "Q286080|Q373342|Q685884"
+},
+{
+"g": "http://www.wikidata.org/entity/Q90414790",
+"gLabel": "death jazz",
+"parents": "Q16821210"
+},
+{
+"g": "http://www.wikidata.org/entity/Q90568328",
+"gLabel": "phonk",
+"parents": "Q9778|Q11401",
+"influences": "Q2913982"
+},
+{
+"g": "http://www.wikidata.org/entity/Q95440291",
+"gLabel": "fantasy comedy film",
+"parents": "Q157394|Q157443|Q1637212"
+},
+{
+"g": "http://www.wikidata.org/entity/Q95469495",
+"gLabel": "alternative pop",
+"parents": "Q37073|Q1695023"
+},
+{
+"g": "http://www.wikidata.org/entity/Q96376113",
+"gLabel": "deconstructed club",
+"parents": "Q110527222"
+},
+{
+"g": "http://www.wikidata.org/entity/Q96395212",
+"gLabel": "neoperreo",
+"parents": "Q202930|Q132531675"
+},
+{
+"g": "http://www.wikidata.org/entity/Q97216998",
+"gLabel": "Java-pop",
+"parents": "Q37073"
+},
+{
+"g": "http://www.wikidata.org/entity/Q97265899",
+"gLabel": "lofi hip-hop",
+"parents": "Q11401|Q757143",
+"influences": "Q1507298"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528139",
+"gLabel": "tribal ambient",
+"parents": "Q193207|Q106576170"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528141",
+"gLabel": "acoustic Texas blues",
+"parents": "Q649823|Q1271752|Q65936357"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528166",
+"gLabel": "Latin electronic music",
+"parents": "Q9778|Q18345375"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528171",
+"gLabel": "minimal synth",
+"parents": "Q6865341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528195",
+"gLabel": "lăutărească music",
+"parents": "Q1268283|Q6966089|Q12736123|Q106507381"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528204",
+"gLabel": "spiritual jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528206",
+"gLabel": "ECM style jazz",
+"parents": "Q8341"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528277",
+"gLabel": "Celtic folk music",
+"parents": "Q854451|Q98528192"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98528482",
+"gLabel": "abstract hip-hop",
+"parents": "Q11401"
+},
+{
+"g": "http://www.wikidata.org/entity/Q98713658",
+"gLabel": "garden writing"
+}
+]
